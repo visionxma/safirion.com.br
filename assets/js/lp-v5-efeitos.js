@@ -317,9 +317,19 @@
     /* brilho: reflexo que passa pela borda de cima do botão, um botão de cada vez */
     var nBrilho = 0;
     cada(raiz, 'brilho', function (el) {
+      /* o .kv-cta já traz o reflexo do kit: um segundo, infinito, duplicava o efeito */
+      if (el.classList.contains('kv-cta')) return;
       var v = peca(el, 'v5-varre');
       el.insertBefore(v, el.firstChild);
       el.style.setProperty('--v5-i', (nBrilho++) % 4);
+      laco(el);
+    });
+
+    /* borda que gira nos botões das IAs (.pia-b, lp-elevada.css): para fora da tela */
+    var pias = raiz.querySelectorAll ? raiz.querySelectorAll('.pia-b') : [];
+    Array.prototype.forEach.call(pias, function (el) {
+      if (el.__v5Pia) return;
+      el.__v5Pia = 1;
       laco(el);
     });
 

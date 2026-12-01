@@ -97,7 +97,6 @@
 #duvidas-frequentes ~ .ft,body:has(#duvidas-frequentes) .ft{background:transparent}
 
 /* ---------- Pergunte a uma IA (bloco clonado do FINAGRO/FroX) ---------- */
-@property --pia-a{syntax:"<angle>";inherits:false;initial-value:0deg}
 .pia{position:relative;box-sizing:border-box;width:100%;max-width:760px;margin:clamp(28px,4vw,44px) auto 0;padding-top:clamp(24px,3.4vw,36px);display:grid;gap:12px;justify-items:center;text-align:center;font-family:var(--pia-fonte,inherit)}
 .pia[data-alinha=start]{margin-inline:0;justify-items:start;text-align:start}
 .pia::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(var(--pia-linha),.75) 50%,transparent);pointer-events:none}
@@ -106,16 +105,19 @@
 .pia-l{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.4vw,14px);width:100%}
 .pia-l li{margin:0;padding:0;min-width:0}
 .pia-l li::before,.pia-l li::marker{content:none}
-.pia-b{display:block;padding:1px;border-radius:var(--pia-raio);background:conic-gradient(from var(--pia-a),transparent 0 58%,rgba(var(--c),.95) 72%,#fff 77%,rgba(var(--c),.95) 82%,transparent 94%),rgba(var(--c),.34);box-shadow:var(--pia-sombra,0 16px 30px -18px rgba(0,0,0,.9));color:var(--pia-texto);text-decoration:none;-webkit-tap-highlight-color:transparent;animation:pia-gira 4.2s linear var(--d,0s) infinite;transition:transform .2s cubic-bezier(.22,1,.36,1),box-shadow .2s cubic-bezier(.22,1,.36,1)}
-@keyframes pia-gira{to{--pia-a:360deg}}
-.pia-in{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;min-height:60px;padding:0 14px;border-radius:max(0px,calc(var(--pia-raio) - 1px));background:radial-gradient(120% 150% at 50% -40%,rgba(var(--c),.3),transparent 62%),radial-gradient(70% 90% at 50% 140%,rgba(var(--c),.18),transparent 70%),var(--pia-fundo);color:var(--pia-texto);font-size:16px;font-weight:600;line-height:1.2;letter-spacing:-.01em;white-space:nowrap}
+/* borda que gira: o cone fica num ::before quadrado girado por rotate (compositor), não num @property que repintava a cada quadro; o .pia-in opaco cobre o miolo e só a borda de 1px aparece */
+.pia-b{position:relative;isolation:isolate;overflow:hidden;contain:paint;display:block;padding:1px;border-radius:var(--pia-raio);background:rgba(var(--c),.34);box-shadow:var(--pia-sombra,0 16px 30px -18px rgba(0,0,0,.9));color:var(--pia-texto);text-decoration:none;-webkit-tap-highlight-color:transparent;transition:transform .2s cubic-bezier(.22,1,.36,1),box-shadow .2s cubic-bezier(.22,1,.36,1)}
+.pia-b::before{content:"";position:absolute;z-index:0;left:50%;top:50%;width:150%;aspect-ratio:1;translate:-50% -50%;background:conic-gradient(transparent 0 58%,rgba(var(--c),.95) 72%,#fff 77%,rgba(var(--c),.95) 82%,transparent 94%);pointer-events:none;animation:pia-gira 4.2s linear var(--d,0s) infinite}
+.pia-b.v5-parado::before{animation-play-state:paused}
+@keyframes pia-gira{from{rotate:0deg}to{rotate:360deg}}
+.pia-in{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:10px;min-height:60px;padding:0 14px;border-radius:max(0px,calc(var(--pia-raio) - 1px));background:radial-gradient(120% 150% at 50% -40%,rgba(var(--c),.3),transparent 62%),radial-gradient(70% 90% at 50% 140%,rgba(var(--c),.18),transparent 70%),var(--pia-fundo);color:var(--pia-texto);font-size:16px;font-weight:600;line-height:1.2;letter-spacing:-.01em;white-space:nowrap}
 .pia-logo{flex:none;width:22px;height:22px;fill:currentColor;color:var(--l,#fff)}
 .pia-sai{flex:none;width:15px;height:15px;opacity:.6;transition:transform .2s cubic-bezier(.22,1,.36,1),opacity .2s}
 .pia-b:active{transform:scale(.98)}
 .pia-b:focus-visible{outline:2px solid var(--pia-texto);outline-offset:3px}
 @media (hover:hover) and (pointer:fine){.pia-b:hover{transform:translateY(-2px);box-shadow:0 20px 34px -18px rgba(0,0,0,.95)}.pia-b:hover .pia-sai{opacity:1;transform:translate(2px,-2px)}}
 @media (max-width:599px){.pia-in{flex-direction:column;gap:7px;min-height:76px;padding:10px 6px;font-size:14px}.pia-logo{width:24px;height:24px}.pia-sai{position:absolute;top:8px;right:8px;width:12px;height:12px}}
-@media (prefers-reduced-motion:reduce){.pia-b{animation:none;background:rgba(var(--c),.5);transition:none}}
+@media (prefers-reduced-motion:reduce){.pia-b{background:rgba(var(--c),.5);transition:none}.pia-b::before{animation:none;display:none}}
 
 /* ---------- Celular: copy resumida (o computador continua com o texto inteiro) ---------- */
 @media (max-width:600px){
@@ -237,3 +239,11 @@
   #topo .hero__art .hero__app{width:min(72vw,30rem,34svh)}
   #topo .hero__stats{margin-top:14px}
 }
+
+/* Contraste (WCAG 4,5:1 medido no pixel do fundo real, 01/12/2026).
+   Texto que acende: a palavra apagada era #1f2c38 (1,4:1 no fundo #04090f); agora um cinza-azulado legível,
+   e a acesa continua var(--ink) (#e0f1ff), ~3:1 mais clara que a apagada, então o acender segue visível. */
+.lit__txt .wd{color:#7d8b9a}
+@media (prefers-reduced-motion:reduce){.lit__txt .wd{color:var(--ink)}}
+/* O azul da marca (#2389e6) dá 4,2–4,5:1 nas secções de fundo azul-marinho mais claro: lá o em sobe um tom. */
+#pq-titulo em,#cupom-titulo em{color:#409cf0}
