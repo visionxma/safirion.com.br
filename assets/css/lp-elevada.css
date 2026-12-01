@@ -1,0 +1,239 @@
+/* ==========================================================================
+   LP elevada (só pt): composição e efeitos clonados da referência, identidade
+   da Safirion. Tudo preso pelo id da seção para não vazar nos outros idiomas
+   nem nas páginas internas. O grão e o preto são do body; nenhuma seção pinta
+   fundo de ponta a ponta nem prende brilho na própria caixa.
+   ========================================================================== */
+
+/* ---------- Números da hero: 2 colunas no celular (o styles.css empilhava) ---------- */
+@media (max-width:600px){
+  #topo .hero__stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+/* ---------- Par de botões: lado a lado em toda largura ---------- */
+.lp-par{display:flex;flex-wrap:nowrap;justify-content:center;align-items:stretch;gap:12px;width:100%;margin-top:clamp(22px,3vw,34px)}
+.lp-par>.btn{margin-top:0;min-height:56px;display:inline-flex;align-items:center;justify-content:center}
+.lp-par>.btn--ghost{padding-inline:28px;border:1px solid var(--line);border-radius:999px;color:var(--ink)}
+@media (hover:hover) and (pointer:fine){
+  .lp-par>.btn--ghost{transition:border-color .2s cubic-bezier(.22,1,.36,1),transform .2s cubic-bezier(.22,1,.36,1)}
+  .lp-par>.btn--ghost:hover{border-color:var(--brand-400);transform:translateY(-2px)}
+}
+.lp-par>.btn:active{transform:scale(.98)}
+@media (max-width:600px){
+  .lp-par{gap:8px}
+  .lp-par>.btn{flex:1 1 0;min-width:0;min-height:52px;padding-inline:10px;font-size:14px;white-space:normal;text-align:center;line-height:1.2}
+  .lp-par>.kv-cta.kv-cta{flex:1.25 1 0;padding:0 6px 0 12px}
+}
+
+/* ---------- Radar do Mercado: as artes reais do @safirionbroker ---------- */
+#radar .lp-ig__grade{list-style:none;margin:clamp(26px,3.4vw,44px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.2vw,16px)}
+/* v5: 3 artes por linha também no computador (6 em linha deixavam cada arte miúda); 6 = 3+3, sem órfã */
+@media (min-width:1024px){#radar .lp-ig__grade{max-width:min(960px,100%);margin-inline:auto;gap:clamp(16px,1.6vw,24px)}}
+#radar .lp-ig__it{min-width:0;margin:0}
+#radar .lp-ig__it::before,#radar .lp-ig__it::marker{content:none}
+#radar .lp-ig__a{display:block;position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--s1);box-shadow:0 18px 34px -22px rgba(0,0,0,.9);-webkit-tap-highlight-color:transparent;transition:transform .4s cubic-bezier(.22,1,.36,1),border-color .4s cubic-bezier(.22,1,.36,1)}
+#radar .lp-ig__a img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:contain}
+#radar .lp-ig__a::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(130,197,255,0);transition:box-shadow .4s cubic-bezier(.22,1,.36,1);pointer-events:none}
+#radar .lp-ig__a:active{transform:scale(.98)}
+#radar .lp-ig__a:focus-visible{outline:2px solid var(--brand-400);outline-offset:3px}
+@media (hover:hover) and (pointer:fine){
+  #radar .lp-ig__a:hover{transform:translateY(-6px);border-color:rgba(75,163,240,.55)}
+  #radar .lp-ig__a:hover::after{box-shadow:inset 0 0 0 1px rgba(130,197,255,.35)}
+}
+/* escalonamento da revelação entre as artes */
+#radar .lp-ig__it:nth-child(2){transition-delay:60ms}
+#radar .lp-ig__it:nth-child(3){transition-delay:120ms}
+#radar .lp-ig__it:nth-child(4){transition-delay:180ms}
+#radar .lp-ig__it:nth-child(5){transition-delay:240ms}
+#radar .lp-ig__it:nth-child(6){transition-delay:300ms}
+@media (max-width:600px){#radar .lp-ig__a{border-radius:10px}}
+
+/* ---------- Comece agora: o globo é fundo que se apaga antes das bordas
+   (largura até 100% do bloco: mais largo estourava a página no celular) ---------- */
+#comece-agora.cta{overflow:visible}
+#comece-agora.cta::before{display:none}
+#comece-agora .cta__in{isolation:isolate}
+#comece-agora .lp-globo{position:absolute;z-index:-1;left:50%;top:50%;width:min(1180px,calc(100vw - 48px));max-width:none;height:auto;transform:translate(-50%,-40%);opacity:.78;pointer-events:none;
+  -webkit-mask-image:radial-gradient(closest-side,#000 52%,transparent 100%);mask-image:radial-gradient(closest-side,#000 52%,transparent 100%)}
+#comece-agora .cta__in>p:not([class]){color:var(--muted);font-size:clamp(16px,1.4vw,18px);line-height:1.65;max-width:62ch}
+#comece-agora .lp-cupom{margin:0;padding:10px 18px;border:1px dashed rgba(75,163,240,.5);border-radius:14px;background:rgba(9,18,27,.72);color:var(--ink);font-size:16px;line-height:1.5;max-width:60ch}
+#comece-agora .lp-cupom strong{color:var(--brand-300);letter-spacing:.04em}
+#comece-agora .lp-par{max-width:560px}
+#comece-agora .lp-risco{margin:0;color:var(--muted);font-size:13px;line-height:1.55;max-width:66ch;text-shadow:0 1px 2px #000,0 0 10px rgba(0,0,0,.95)}
+/* o arco claro do globo passa atrás do par de botões: o "Entrar" (fantasma, transparente) ganha fundo
+   escuro próprio para o rótulo não cruzar a luz, e o aviso legal ganha sombra para ler sobre as luzes da Terra */
+#comece-agora .lp-par .btn--ghost{background:rgba(4,9,16,.86)}
+/* celular: o arco do globo fica largo atrás dos botões e o contêiner corta só na lateral (overflow-x:clip,
+   sem área rolável); antes ele saía com 100% da coluna e virava um risco fino atrás do cupom */
+@media (max-width:47.99rem){
+  #comece-agora .cta__in{overflow-x:clip}
+  #comece-agora .lp-globo{width:250%;transform:translate(-50%,-22%);opacity:.85}
+}
+
+/* ---------- FAQ escuro: o preto e o grão do body aparecem por trás ---------- */
+#duvidas-frequentes.faq{background:transparent;color:var(--ink)}
+#duvidas-frequentes .faq__title{color:var(--ink)}
+#duvidas-frequentes .faq__sub{color:var(--muted)}
+#duvidas-frequentes .eyebrow,#duvidas-frequentes .faq__n{color:var(--brand-300)}
+#duvidas-frequentes .faq__item{background:var(--s1);border:1px solid var(--line);box-shadow:none}
+@media (hover:hover) and (pointer:fine){
+  #duvidas-frequentes .faq__item:hover{box-shadow:none;border-color:rgba(75,163,240,.45)}
+}
+#duvidas-frequentes .faq__item[open]{border-color:rgba(75,163,240,.5)}
+#duvidas-frequentes .faq__q{color:var(--ink)}
+#duvidas-frequentes .faq__ic{color:var(--brand-300)}
+#duvidas-frequentes .faq__a{color:var(--muted)}
+#duvidas-frequentes .faq__a strong{color:var(--ink)}
+#duvidas-frequentes .faq__link{color:var(--brand-300)}
+#duvidas-frequentes .faq__link:focus-visible,#duvidas-frequentes .faq__q:focus-visible{outline:2px solid var(--brand-400);outline-offset:3px}
+#duvidas-frequentes .faq__mais button{background:var(--s1);border:1px solid var(--line);color:var(--brand-300)}
+@media (hover:hover) and (pointer:fine){
+  #duvidas-frequentes .faq__mais button:hover{border-color:var(--brand-400);color:var(--ink)}
+}
+#duvidas-frequentes .faq__mais.is-aberto button{box-shadow:0 14px 30px -16px rgba(0,0,0,.95);background:var(--s2)}
+#duvidas-frequentes .faq__fonte{color:var(--muted)}
+/* rodapé sem fundo próprio: o degradê #060d17 dele virava degrau na fronteira com o FAQ escuro
+   (portão de encontro: delta 7,8); o preto e o grão do body seguem por baixo */
+#duvidas-frequentes ~ .ft,body:has(#duvidas-frequentes) .ft{background:transparent}
+
+/* ---------- Pergunte a uma IA (bloco clonado do FINAGRO/FroX) ---------- */
+@property --pia-a{syntax:"<angle>";inherits:false;initial-value:0deg}
+.pia{position:relative;box-sizing:border-box;width:100%;max-width:760px;margin:clamp(28px,4vw,44px) auto 0;padding-top:clamp(24px,3.4vw,36px);display:grid;gap:12px;justify-items:center;text-align:center;font-family:var(--pia-fonte,inherit)}
+.pia[data-alinha=start]{margin-inline:0;justify-items:start;text-align:start}
+.pia::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(var(--pia-linha),.75) 50%,transparent);pointer-events:none}
+.pia *,.pia *::before,.pia *::after{box-sizing:border-box}
+.pia-t{margin:0;color:var(--pia-apoio);font-size:16px;line-height:1.4;font-weight:500;text-wrap:balance}
+.pia-l{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.4vw,14px);width:100%}
+.pia-l li{margin:0;padding:0;min-width:0}
+.pia-l li::before,.pia-l li::marker{content:none}
+.pia-b{display:block;padding:1px;border-radius:var(--pia-raio);background:conic-gradient(from var(--pia-a),transparent 0 58%,rgba(var(--c),.95) 72%,#fff 77%,rgba(var(--c),.95) 82%,transparent 94%),rgba(var(--c),.34);box-shadow:var(--pia-sombra,0 16px 30px -18px rgba(0,0,0,.9));color:var(--pia-texto);text-decoration:none;-webkit-tap-highlight-color:transparent;animation:pia-gira 4.2s linear var(--d,0s) infinite;transition:transform .2s cubic-bezier(.22,1,.36,1),box-shadow .2s cubic-bezier(.22,1,.36,1)}
+@keyframes pia-gira{to{--pia-a:360deg}}
+.pia-in{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;min-height:60px;padding:0 14px;border-radius:max(0px,calc(var(--pia-raio) - 1px));background:radial-gradient(120% 150% at 50% -40%,rgba(var(--c),.3),transparent 62%),radial-gradient(70% 90% at 50% 140%,rgba(var(--c),.18),transparent 70%),var(--pia-fundo);color:var(--pia-texto);font-size:16px;font-weight:600;line-height:1.2;letter-spacing:-.01em;white-space:nowrap}
+.pia-logo{flex:none;width:22px;height:22px;fill:currentColor;color:var(--l,#fff)}
+.pia-sai{flex:none;width:15px;height:15px;opacity:.6;transition:transform .2s cubic-bezier(.22,1,.36,1),opacity .2s}
+.pia-b:active{transform:scale(.98)}
+.pia-b:focus-visible{outline:2px solid var(--pia-texto);outline-offset:3px}
+@media (hover:hover) and (pointer:fine){.pia-b:hover{transform:translateY(-2px);box-shadow:0 20px 34px -18px rgba(0,0,0,.95)}.pia-b:hover .pia-sai{opacity:1;transform:translate(2px,-2px)}}
+@media (max-width:599px){.pia-in{flex-direction:column;gap:7px;min-height:76px;padding:10px 6px;font-size:14px}.pia-logo{width:24px;height:24px}.pia-sai{position:absolute;top:8px;right:8px;width:12px;height:12px}}
+@media (prefers-reduced-motion:reduce){.pia-b{animation:none;background:rgba(var(--c),.5);transition:none}}
+
+/* ---------- Celular: copy resumida (o computador continua com o texto inteiro) ---------- */
+@media (max-width:600px){
+  #o-que-e .split__txt>p:not(.eyebrow):nth-of-type(n+4),
+  #seguranca .split__txt>p:not(.eyebrow):nth-of-type(2),
+  #seguranca .split__txt>p:not(.eyebrow):nth-of-type(4),
+  #como-funciona .cols2>p:nth-of-type(n+3),
+  #por-que-escolher .cols2>p:nth-of-type(n+3),
+  #app .prose>p:not(.eyebrow):nth-of-type(n+4){display:none}
+}
+
+/* ---------- v4 · FAQ: pergunta legível (o número conta: é o 1º texto do botão) e resposta em 16px ---------- */
+#duvidas-frequentes .faq__q,#duvidas-frequentes .faq__n{font-size:17px}
+@media (min-width:64rem){#duvidas-frequentes .faq__q,#duvidas-frequentes .faq__n{font-size:18px}}
+#duvidas-frequentes .faq__a,#duvidas-frequentes .faq__a p{font-size:16px}
+/* fechada, a resposta sai do fluxo DEPOIS do deslize (display com allow-discrete): antes ela seguia
+   com altura dentro do ::details-content cortado e contava como aberta */
+#duvidas-frequentes .faq__item>.faq__a{transition:display .3s allow-discrete}
+#duvidas-frequentes .faq__item:not([open])>.faq__a{display:none}
+
+/* ---------- v5 · #app é faixa de ponta a ponta também no computador (era caixa recuada) ---------- */
+#app .panel{background:transparent;border:0;border-radius:0;box-shadow:none;padding-inline:0}
+#app .panel::before,#app .panel::after{display:none}
+
+/* ---------- v4 · Celular: painel vira faixa sem caixa (sem fundo, borda, sombra nem brilho preso) ---------- */
+@media (max-width:47.99rem){
+  #cupom .panel,#por-que-escolher .panel,#app .panel{background:transparent;border:0;border-radius:0;box-shadow:none;padding-inline:0;overflow:visible}
+  #cupom .panel::before,#por-que-escolher .panel::before,#app .panel::before,
+  #cupom .panel::after,#por-que-escolher .panel::after,#app .panel::after{display:none}
+}
+
+/* ================= v5 · Frente A: chamadas entre seções, linha legal e acertos finos ================= */
+/* chamada de cadastro que fecha cada bloco de conteúdo */
+.lp-v5-cta{display:flex;justify-content:center;margin-top:clamp(24px,3vw,36px)}
+#seguranca .split__txt>.kv-cta{margin-top:clamp(20px,2.4vw,32px)}
+/* linha legal no pé da página: 13px, tinta de leitura e link com alvo de 44px */
+.lp-v5-legal{border-top:1px solid rgba(255,255,255,.08);padding-block:20px;color:var(--muted);font-size:13px;line-height:1.6}
+.lp-v5-legal p{margin:0;font-size:13px;line-height:1.6;color:inherit}
+.lp-v5-legal a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere;color:var(--brand-300)}
+/* seta do "ver todas as condições" do cupom com respiro */
+#cupom .sb-cupom__mais span{margin-left:.35em}
+/* título do fecho sem palavra sozinha na última linha */
+#comece-agora h2{text-wrap:balance}
+/* números do hero no celular: a célula tem 107–142px e "Android · Windows · Mac" pede 164px; numa linha só ele
+   estourava cortado (o nowrap anterior também cortava a legenda). Quebra equilibrada, legenda com quebra normal */
+@media (max-width:600px){
+  #topo .hero__stat dd{font-size:clamp(14px,4.2vw,19px);text-wrap:balance}
+  #topo .hero__stat dd small{white-space:normal;text-wrap:pretty}
+}
+
+/* Ticker de vidro: mesma matéria do cabeçalho (base escura + desfoque), o gradiente azul por cima.
+   Sem isto o texto da página aparecia nítido por baixo da frase ao rolar. Altura, letra, animação e z-index não mudam. */
+.ticker{
+  background:
+    linear-gradient(90deg,rgba(35,137,230,.16),rgba(35,137,230,.3) 50%,rgba(35,137,230,.16)),
+    linear-gradient(rgba(6,13,23,.9),rgba(6,13,23,.9));
+  -webkit-backdrop-filter:saturate(170%) blur(18px);
+  backdrop-filter:saturate(170%) blur(18px);
+}
+
+/* Ritmo entre seções no computador (01/12/2026): o padding de baixo de uma seção somava com o de cima
+   da seguinte (129,6 + 129,6 px a 1440) e abria faixas vazias de 250 a 290 px de conteúdo a conteúdo.
+   Folga alvo: ~200 px, perto das seções do meio. Só a partir de 64rem; o celular não muda. */
+@media (min-width:64rem){
+  #cupom{padding-bottom:clamp(44px,3.33vw,48px)}
+  #login-e-cadastro{padding-top:clamp(56px,4.86vw,70px)}
+  #ferramentas{padding-top:clamp(60px,5.28vw,76px)}
+  #recursos{padding-bottom:clamp(72px,6.67vw,96px)}
+  #radar{padding-top:clamp(72px,6.67vw,96px);padding-bottom:clamp(64px,5.56vw,80px)}
+  #app{padding-top:clamp(52px,4.44vw,64px);padding-bottom:clamp(52px,4.44vw,64px)}
+  #comece-agora{padding-top:clamp(60px,5vw,72px);padding-bottom:clamp(72px,6.67vw,96px)}
+  #duvidas-frequentes{padding-top:clamp(72px,6.67vw,96px)}
+}
+
+/* Tablet e 1024 (48rem a 64rem, 01/12/2026): composição própria, não o celular esticado.
+   Herói em duas colunas na tela deitada, 4 números lado a lado, e as três seções de texto + foto lado a lado
+   (cada lado passa de 20rem). Abaixo de 48rem nada muda; a partir de 64,01rem também não. */
+@media (min-width:48rem) and (max-width:64rem) and (orientation:landscape){
+  #topo.hero{padding-top:126px;padding-bottom:24px}
+  #topo .hero__in{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(20px,3vw,36px);align-items:center}
+  /* o touro na escala do computador (65% da largura, como a 1440) e o aparelho no pé da coluna,
+     sobre as patas e o ventre: cabeça, chifres e lombo à vista, a mesma proporção de 1440 e 768 */
+  #topo .cena-quadro{width:150cqw;
+    -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 16%,#000 80%,transparent 100%);
+    mask-image:linear-gradient(180deg,transparent 0,#000 16%,#000 80%,transparent 100%)}
+  /* o véu do computador: o escuro de cima para baixo da hero de uma coluna apagava o lombo */
+  #topo .cena-veu{background-image:
+    linear-gradient(180deg,rgb(4 9 15 / .72) 0%,rgb(4 9 15 / .42) 10%,rgb(4 9 15 / 0) 20%,rgb(4 9 15 / 0) 72%,rgb(4 9 15 / .82) 90%,#04090f 100%),
+    linear-gradient(90deg,rgb(0 7 29 / .92) 0%,rgb(0 7 29 / .88) 34%,rgb(0 7 29 / .72) 46%,rgb(0 7 29 / .28) 56%,rgb(0 7 29 / 0) 65%)}
+  #topo .hero__art{justify-content:flex-start;align-self:end}
+  #topo .hero__art .hero__app{width:min(100%,32vw)}
+  #topo .hero__stats{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:20px}
+}
+@media (min-width:48rem) and (max-width:64rem) and (orientation:portrait){
+  #topo.hero{padding-bottom:24px}
+  #topo .hero__stats{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:20px}
+}
+@media (min-width:48rem) and (max-width:64rem){
+  #topo .hero__stat dd{text-wrap:balance}
+  #topo .hero__stat{padding:16px 18px}
+  #o-que-e .split,#como-se-cadastrar .split{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(28px,4vw,44px)}
+  #seguranca .split{grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:clamp(28px,4vw,44px)}
+  #o-que-e .split--bleed .split__media,#como-se-cadastrar .split--bleed .split__media{min-height:clamp(340px,40vw,420px);margin-block:calc(-1 * var(--section-y));margin-left:0;margin-right:calc(-1 * var(--bleed))}
+  #seguranca .split--bleed.split--rev .split__media{order:-1;min-height:clamp(340px,40vw,420px);margin-block:calc(-1 * var(--section-y));margin-right:0;margin-left:calc(-1 * var(--bleed))}
+  #o-que-e .split--bleed .split__media img,#como-se-cadastrar .split--bleed .split__media img{--foto-lado:linear-gradient(90deg,transparent 0%,rgb(0 0 0 / .14) 12%,#000 52%);--foto-alto:linear-gradient(180deg,transparent 0%,#000 17%,#000 83%,transparent 100%)}
+  #seguranca .split--bleed.split--rev .split__media img{--foto-lado:linear-gradient(270deg,transparent 0%,rgb(0 0 0 / .14) 12%,#000 52%);--foto-alto:linear-gradient(180deg,transparent 0%,#000 17%,#000 83%,transparent 100%)}
+  #o-que-e .split__txt p,#seguranca .split__txt p,#como-se-cadastrar .split__txt p{font-size:16px}
+}
+/* Tela deitada baixa (até 800 px de altura, como 1024 × 768): o selo sai, como no celular de tela baixa
+   (o "+130" já está nos números, que ficam na primeira tela), e a altura dele vai para o título. */
+@media (min-width:48rem) and (max-width:64rem) and (orientation:landscape) and (max-height:800px){
+  #topo .chip{display:none}
+}
+/* Tablet em pé de tela baixa (até 1100 px, como 768 × 1024): o palco do touro e o aparelho encolhem pela
+   altura, para o herói inteiro (números incluídos) caber na primeira tela. */
+@media (min-width:48rem) and (max-width:64rem) and (orientation:portrait) and (max-height:1100px){
+  #topo.hero{--arte-w:min(104vw,44rem,54svh);padding-bottom:12px}
+  #topo .hero__in{gap:16px}
+  #topo .hero__art .hero__app{width:min(72vw,30rem,34svh)}
+  #topo .hero__stats{margin-top:14px}
+}
