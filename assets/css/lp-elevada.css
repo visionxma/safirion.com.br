@@ -64,10 +64,13 @@
    escuro próprio para o rótulo não cruzar a luz, e o aviso legal ganha sombra para ler sobre as luzes da Terra */
 #comece-agora .lp-par .btn--ghost{background:rgba(4,9,16,.86)}
 /* celular: o arco do globo fica largo atrás dos botões e o contêiner corta só na lateral (overflow-x:clip,
-   sem área rolável); antes ele saía com 100% da coluna e virava um risco fino atrás do cupom */
+   sem área rolável); antes ele saía com 100% da coluna e virava um risco fino atrás do cupom.
+   No celular o mesmo arco cruza as duas primeiras linhas do aviso legal (contraste 3,35 a 390): o aviso
+   ganha tinta mais clara só aqui, sem caixa nem véu, e o globo continua inteiro de ponta a ponta */
 @media (max-width:47.99rem){
   #comece-agora .cta__in{overflow-x:clip}
   #comece-agora .lp-globo{width:250%;transform:translate(-50%,-22%);opacity:.85}
+  #comece-agora .lp-risco{color:#d3deec}
 }
 
 /* ---------- FAQ escuro: o preto e o grão do body aparecem por trás ---------- */
@@ -138,9 +141,12 @@
 #duvidas-frequentes .faq__item>.faq__a{transition:display .3s allow-discrete}
 #duvidas-frequentes .faq__item:not([open])>.faq__a{display:none}
 
-/* ---------- v5 · #app é faixa de ponta a ponta também no computador (era caixa recuada) ---------- */
-#app .panel{background:transparent;border:0;border-radius:0;box-shadow:none;padding-inline:0}
-#app .panel::before,#app .panel::after{display:none}
+/* ---------- v5 · #cupom, #por-que-escolher e #app são faixa de ponta a ponta em toda largura (eram caixa
+   recuada: fundo #101F30 com raio de 24px sobre o fundo da página). Sem o padding lateral, o conteúdo do painel
+   alinha na mesma margem do .wrap das outras seções ---------- */
+#cupom .panel,#por-que-escolher .panel,#app .panel{background:transparent;border:0;border-radius:0;box-shadow:none;padding-inline:0}
+#cupom .panel::before,#por-que-escolher .panel::before,#app .panel::before,
+#cupom .panel::after,#por-que-escolher .panel::after,#app .panel::after{display:none}
 
 /* ---------- v4 · Celular: painel vira faixa sem caixa (sem fundo, borda, sombra nem brilho preso) ---------- */
 @media (max-width:47.99rem){
