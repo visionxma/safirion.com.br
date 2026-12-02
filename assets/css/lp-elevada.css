@@ -319,3 +319,6 @@
 @media (prefers-reduced-motion:reduce){.lit__txt .wd{color:var(--ink)}}
 /* O azul da marca (#2389e6) dá 4,2–4,5:1 nas secções de fundo azul-marinho mais claro: lá o em sobe um tom. */
 #pq-titulo em,#cupom-titulo em{color:#409cf0}
+/* Pílula do cabeçalho preso sobre as artes claras do radar: com .72 o menu (#a0b0c5) caía a 4,0:1 (medido a 1440,
+   rolagem 10500, 02/12/2026); com .86 fica acima de 6:1 em qualquer arte. Só a home pt carrega esta folha. */
+.hdr.is-stuck .hdr__in::before{background:rgba(6,13,23,.86)}
