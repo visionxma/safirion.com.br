@@ -1,0 +1,118 @@
+/* lp-rolagem.css — camada de efeitos presos à rolagem, SÓ em CSS (02/12/2026).
+   Roda no compositor: animation-timeline view() animando apenas scale, translate,
+   transform e opacity. Regras da camada:
+   - o estado final (to) de cada animação é o estado natural da página; sem suporte ou com
+     "menos movimento", nada daqui vale e a página fica como sempre foi;
+   - cada peça assenta até ~60% da tela (faixa "cover 0 → cover 40vh" = topo da peça a 60%);
+   - cada efeito usa uma propriedade que NINGUÉM mais mexe naquela peça: o v5 (lp-v5-efeitos)
+     revela por opacity/translate em transição e o GSAP (lp-gsap.js) entra por opacity/
+     translate/scale/transform; aqui só entra opacity onde nenhum dos dois esconde nada;
+   - só encolhe (scale < 1) ou desloca dentro de seção que já recorta (.section--clip),
+     então não abre rolagem lateral nem muda a altura de nada. */
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+
+    /* 1. Topo: ao rolar, o miolo da hero recua e esmaece (profundidade de saída).
+       A linha do tempo é a própria #topo; o estado natural vale com a hero na tela. */
+    #topo { view-timeline: --lpr-topo block; }
+    #topo .hero__in {
+      animation: lpr-recua linear none;
+      animation-timeline: --lpr-topo;
+      animation-range: exit 0% exit 85%;
+      transform-origin: 50% 0;
+    }
+
+    /* 2. Painéis de destaque (cupom e diferenciais): a seção inteira chega de longe e
+       assenta no lugar. O painel é transparente e sem borda (lp-elevada), então o que
+       se vê é o conteúdo crescendo até o tamanho real. */
+    #cupom .panel,
+    #por-que-escolher .panel {
+      animation: lpr-chega linear both;
+      animation-timeline: view();
+      animation-range: cover 0 cover 40vh;
+      transform-origin: 50% 0;
+    }
+
+    /* 3. Fotos sangradas (o que é, segurança, cadastro): paralaxe com zoom que desfaz.
+       transform só (o GSAP usa translate/scale nessa foto). A seção é .section--clip
+       (overflow:hidden = contêiner de rolagem), então view() na foto ficaria preso à seção:
+       a linha do tempo é a da própria seção, que rola com a página. */
+    /* Só com o split lado a lado (acima de 1024px, styles.css empilha abaixo disso): empilhada,
+       a foto vem depois do texto e a faixa da seção assentaria antes de ela aparecer. */
+    @media (min-width: 1025px) {
+      #o-que-e, #seguranca, #como-se-cadastrar { view-timeline: --lpr-secao block; }
+      .split--bleed .split__media img {
+        animation: lpr-foto linear both;
+        animation-timeline: --lpr-secao;
+        animation-range: cover 0 cover 40vh;
+      }
+    }
+
+    /* 4. Cartões (ferramentas e recursos): cada um cresce até o lugar; no computador a
+       linha entra em cascata (a 2ª e a 3ª coluna assentam um pouco depois). */
+    /* Só no computador: no celular (CPU 4x) a ablação mediu ~3 pontos de quadros travados. */
+    @media (min-width: 48rem) {
+      #ferramentas .card,
+      #recursos .card {
+        animation: lpr-cartao linear both;
+        animation-timeline: view();
+        animation-range: cover 0 cover 38vh;
+      }
+    }
+
+    /* 5. Radar: o alvo inteiro abre de longe (o feixe e os anéis seguem girando dentro). */
+    #radar .rd-alvo {
+      animation: lpr-alvo linear both;
+      animation-timeline: view();
+      animation-range: cover 0 cover 42vh;
+    }
+
+    /* 6. App: o aparelho sobe e cresce até o lugar. Vai no contêiner .app__art porque a
+       imagem já tem a animação "flutuar" do v5 (a propriedade animation é dela). */
+    #app .app__art {
+      animation: lpr-app linear both;
+      animation-timeline: view();
+      animation-range: cover 0 cover 40vh;
+    }
+
+    /* No computador o .panel tem overflow:hidden (no celular, lp-elevada o deixa visível):
+       a linha do tempo vem do próprio painel, que rola com a página. */
+    @media (min-width: 48rem) {
+      #app .panel { view-timeline: --lpr-app block; }
+      #app .app__art { animation-timeline: --lpr-app; animation-range: cover 0 cover 40vh; }
+    }
+
+    @media (min-width: 861px) {
+      #ferramentas .card:nth-child(3n+2),
+      #recursos .card:nth-child(3n+2) { animation-range: cover 3vh cover 42vh; }
+      #ferramentas .card:nth-child(3n+3),
+      #recursos .card:nth-child(3n+3) { animation-range: cover 6vh cover 46vh; }
+    }
+
+    @keyframes lpr-recua {
+      from { scale: 1; opacity: 1; }
+      to { scale: .9; opacity: .25; }
+    }
+    @keyframes lpr-chega {
+      from { scale: .9; }
+      to { scale: 1; }
+    }
+    @keyframes lpr-foto {
+      from { transform: translateY(5%) scale(1.14); }
+      to { transform: none; }
+    }
+    @keyframes lpr-cartao {
+      from { scale: .84; }
+      to { scale: 1; }
+    }
+    @keyframes lpr-alvo {
+      from { scale: .82; }
+      to { scale: 1; }
+    }
+    @keyframes lpr-app {
+      from { scale: .78; translate: 0 12%; }
+      to { scale: 1; translate: 0 0; }
+    }
+  }
+}

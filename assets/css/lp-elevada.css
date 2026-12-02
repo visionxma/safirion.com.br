@@ -114,30 +114,56 @@
 }
 @media (max-width:380px){#radar .rd-et{gap:4px;padding:0 5px}#radar .rd-et__ponto{display:none}}
 
-/* ---------- Comece agora: o globo é fundo que se apaga antes das bordas
-   (largura até 100% do bloco: mais largo estourava a página no celular) ---------- */
-#comece-agora.cta{overflow:visible}
+/* ---------- Comece agora: o planeta é um horizonte de ponta a ponta (02/12/2026)
+   O arco claro toca as DUAS bordas da tela em toda largura, como um horizonte, e o corpo do planeta se apaga
+   só para baixo, até o fim da seção, encontrando o rodapé sem linha. Sem degradê lateral.
+   Geometria (medida por ajuste de círculo no globo-azul-celular.webp, 1600x1280): raio do arco = 0,5693 da
+   largura da imagem, topo do arco a 47,58% da altura, e o arco cruza as bordas da imagem a 84%.
+   --globo-r é o raio na tela em cqw (a seção é o contêiner): com 70cqw o arco desce 0,21 da largura
+   até a borda (302px a 1440) e a imagem tem 1,23 da largura, então o arco sai da tela antes de sair da imagem.
+   A imagem mora dentro do .lp-par (position:relative, sem z-index, então não cria contexto de empilhamento e o
+   z-index:-1 continua valendo dentro do .cta__in isolado) com top EXPLÍCITO (--globo-y): o topo do arco fica preso
+   no topo dos botões em qualquer largura e em todo motor (com top automático o WebKit tirava a posição estática do
+   flex de outro jeito). O .lp-par leva data-rv-fora no HTML: o ligarRv não lhe dá opacidade de revelar, que criava
+   contexto de empilhamento e punha o globo por cima do título, do cupom e do aviso durante a transição.
+   O pai não recorta, então o paralaxe do lp-v5-efeitos anda sem a moldura de 10%; quem corta a sobra lateral é a
+   seção (overflow-x:clip, que não cria área rolável). Acima de 1920 o raio para em 1344px (70cqw de 1920): o
+   planeta não cresce para dentro do FAQ. Com menos movimento o paralaxe some e o globo fica parado. ---------- */
+#comece-agora.cta{overflow:visible;overflow-x:clip;container-type:inline-size;--globo-r:min(70cqw,1344px)}
 #comece-agora.cta::before{display:none}
 #comece-agora .cta__in{isolation:isolate}
-#comece-agora .lp-globo{position:absolute;z-index:-1;left:50%;top:50%;width:min(1180px,calc(100vw - 48px));max-width:none;height:auto;transform:translate(-50%,-40%);opacity:.78;pointer-events:none;
-  -webkit-mask-image:radial-gradient(closest-side,#000 52%,transparent 100%);mask-image:radial-gradient(closest-side,#000 52%,transparent 100%)}
-#comece-agora .cta__in>p:not([class]){color:var(--muted);font-size:clamp(16px,1.4vw,18px);line-height:1.65;max-width:62ch}
+#comece-agora .lp-par{position:relative}
+#comece-agora .lp-globo{position:absolute;z-index:-1;left:50%;top:var(--globo-y,-24px);width:calc(var(--globo-r) * 1.7566);max-width:none;height:auto;
+  margin:0;transform:translate(-50%,-47.58%);pointer-events:none;
+  /* máscara só vertical: em cima o espaço preto da foto some antes da auréola; embaixo o corpo apaga depois
+     que o arco já tocou as bordas (com 70cqw o toque fica a 69% da altura da imagem; com 85cqw, a 59%) */
+  -webkit-mask-image:linear-gradient(180deg,transparent 18%,#000 34%,#000 69.5%,rgba(0,0,0,.7) 73%,rgba(0,0,0,.38) 76.5%,rgba(0,0,0,.14) 79.5%,transparent 82%);
+  mask-image:linear-gradient(180deg,transparent 18%,#000 34%,#000 69.5%,rgba(0,0,0,.7) 73%,rgba(0,0,0,.38) 76.5%,rgba(0,0,0,.14) 79.5%,transparent 82%)}
+/* o arco cresce com a largura e o conteúdo não: o corpo do planeta precisa de 0,34 da largura abaixo do arco
+   para se apagar dentro da seção (nada dele por baixo do rodapé). A folga entra no bloco, em cqw da seção */
+/* computador: o corpo apaga em 77,3% da imagem (não 82%), então a folga do bloco cai 83px e o vão entre o
+   "Pergunte a uma IA" e o rodapé fica abaixo do teto de 260px (era 279 de puro planeta a 1920); o arco segue tocando
+   as bordas (toque a 69%, máscara cheia até 69,5%). A folga para de crescer com o raio (min 34cqw, 653px = 1920) e
+   nunca fica abaixo de 20px: de 1024 a 1440 o rabo do corpo precisa dela para apagar antes do rodapé (opaco) */
+@media (min-width:64rem){#comece-agora .cta__in{padding-bottom:max(20px,calc(min(34cqw,653px) - 493px))}
+  #comece-agora .lp-globo{
+    -webkit-mask-image:linear-gradient(180deg,transparent 18%,#000 34%,#000 69.5%,rgba(0,0,0,.7) 71.6%,rgba(0,0,0,.38) 73.8%,rgba(0,0,0,.14) 75.7%,transparent 77.3%);
+    mask-image:linear-gradient(180deg,transparent 18%,#000 34%,#000 69.5%,rgba(0,0,0,.7) 71.6%,rgba(0,0,0,.38) 73.8%,rgba(0,0,0,.14) 75.7%,transparent 77.3%)}}
+/* celular: arco mais aberto (raio 85cqw), horizonte mais reto, tocando as bordas 64px abaixo do topo a 390 */
+@media (max-width:47.99rem){#comece-agora.cta{--globo-r:85cqw}}
+/* classe própria: o ligarRv põe v5-f v5-fon no parágrafo e o :not([class]) deixava de casar */
+#comece-agora .ca-texto{color:var(--muted);font-size:clamp(16px,1.4vw,18px);line-height:1.65;max-width:62ch}
 #comece-agora .lp-cupom{margin:0;padding:10px 18px;border:1px dashed rgba(75,163,240,.5);border-radius:14px;background:rgba(9,18,27,.72);color:var(--ink);font-size:16px;line-height:1.5;max-width:60ch}
 #comece-agora .lp-cupom strong{color:var(--brand-300);letter-spacing:.04em}
 #comece-agora .lp-par{max-width:560px}
-#comece-agora .lp-risco{margin:0;color:var(--muted);font-size:13px;line-height:1.55;max-width:66ch;text-shadow:0 1px 2px #000,0 0 10px rgba(0,0,0,.95)}
-/* o arco claro do globo passa atrás do par de botões: o "Entrar" (fantasma, transparente) ganha fundo
-   escuro próprio para o rótulo não cruzar a luz, e o aviso legal ganha sombra para ler sobre as luzes da Terra */
+#comece-agora .lp-risco{margin:0;color:#d3deec;font-size:13px;line-height:1.55;max-width:66ch;text-shadow:0 1px 2px #000,0 0 10px rgba(0,0,0,.95)}
+/* o arco claro passa logo abaixo dos botões: o "Entrar" (fantasma) tem fundo escuro próprio para o rótulo
+   não cruzar a luz; o aviso legal fica sobre as luzes da Terra, com tinta clara e sombra, sem caixa nem véu */
 #comece-agora .lp-par .btn--ghost{background:rgba(4,9,16,.86)}
-/* celular: o arco do globo fica largo atrás dos botões e o contêiner corta só na lateral (overflow-x:clip,
-   sem área rolável); antes ele saía com 100% da coluna e virava um risco fino atrás do cupom.
-   No celular o mesmo arco cruza as duas primeiras linhas do aviso legal (contraste 3,35 a 390): o aviso
-   ganha tinta mais clara só aqui, sem caixa nem véu, e o globo continua inteiro de ponta a ponta */
-@media (max-width:47.99rem){
-  #comece-agora .cta__in{overflow-x:clip}
-  #comece-agora .lp-globo{width:250%;transform:translate(-50%,-22%);opacity:.85}
-  #comece-agora .lp-risco{color:#d3deec}
-}
+/* a pergunta do bloco Pergunte a uma IA também fica sobre o corpo do planeta: a mesma tinta clara e sombra do aviso */
+#comece-agora .pia-t{color:#d3deec;text-shadow:0 1px 2px #000,0 0 10px rgba(0,0,0,.95)}
+/* o rodapé vem logo depois do planeta: o fio de 1px no topo dele virava linha dura no fim do corpo do globo */
+body:has(#comece-agora) .ft{border-top-color:transparent}
 
 /* ---------- FAQ escuro: o preto e o grão do body aparecem por trás ---------- */
 #duvidas-frequentes.faq{background:transparent;color:var(--ink)}

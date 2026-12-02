@@ -135,15 +135,21 @@ html.v5-js [data-v5].rv{opacity:1;transform:none}
   [data-v5~="paralaxe"].v5-moldura{scale:1.1}}}
 @keyframes v5-paralaxe{from{translate:0 var(--v5-px,22px)}to{translate:0 calc(var(--v5-px,22px) * -1)}}
 
-/* cupom: letras do código sobem uma a uma e depois uma onda de luz passa por elas */
+/* cupom: letras do código sobem uma a uma e param (a onda de luz que vinha depois saiu; ver o bloco de fluidez abaixo) */
 .v5-cl{display:inline-block;white-space:pre}
 .v5-cupom{white-space:nowrap}
 @media (prefers-reduced-motion:no-preference){
   html.v5-js .v5-cupom .v5-cl{transition:translate .5s var(--v5-ease),opacity .4s linear;transition-delay:calc(var(--v5-k,0) * 35ms)}
   html.v5-js [data-v5~="cupom"]:not(.v5-on) .v5-cl{translate:0 .55em;opacity:0}
-  html.v5-js [data-v5~="cupom"].v5-onda:not(.v5-parado) .v5-cl{animation:v5-onda 4.8s ease-in-out infinite;animation-delay:calc(.9s + var(--v5-k,0) * 70ms)}
 }
-@keyframes v5-onda{0%,14%,100%{color:inherit}7%{color:#fff}}
+/* fluidez: a onda de cor (color em laço de 4,8s, recálculo de estilo a cada quadro em 9 letras) saiu: o código já
+   é branco (#fff), então ela não aparecia na tela e só custava quadro */
+
+/* fluidez: zona fora da tela (#topo, .marquee, #cupom, #comece-agora) ganha .v5-fora pelo JS e todo laço dela para,
+   inclusive nos ::before/::after da própria zona e dos filhos. !important porque regra de componente com o atalho
+   `animation:` repõe o play-state em running. Ao voltar a classe sai e o CSS de cada um manda de novo; com menos
+   movimento a duração de .001ms dos arquivos comuns segue valendo (nada é religado por script). */
+.v5-fora,.v5-fora::before,.v5-fora::after,.v5-fora *,.v5-fora *::before,.v5-fora *::after{animation-play-state:paused!important}
 
 /* radar: o feixe varre a grade e cada arte acende quando ele passa. O feixe gira só por rotate num ::before já
    pintado (camada própria, contain:paint no pai, nada de @property). Cada alvo usa o MESMO período do feixe e um

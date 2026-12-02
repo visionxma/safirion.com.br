@@ -61,16 +61,17 @@
     (o.__v5Alvos || []).forEach(function (a) { a.fn(ja); });
   }
   var ioRevela = new IntersectionObserver(function (ents) {
-    var entrou = false;
-    ents.forEach(function (e) {
-      if (!e.isIntersecting) return;
-      entrou = true;
-      revelar(e.target, performance.now() - t0 < 160);
+    /* LER tudo primeiro, ESCREVER depois: revelar() muda classe, e ler o retângulo entre uma escrita e outra
+       forçava estilo e layout a cada item (callback de 45–68 ms a 4× de CPU). */
+    var entrados = [];
+    ents.forEach(function (e) { if (e.isIntersecting) entrados.push(e.target); });
+    if (!entrados.length) return;
+    var acima = pendentes.filter(function (o) {
+      return entrados.indexOf(o) < 0 && o.getBoundingClientRect().bottom < 0;
     });
-    if (!entrou) return;
-    pendentes.slice().forEach(function (o) {
-      if (o.getBoundingClientRect().bottom < 0) revelar(o, true);
-    });
+    var ja = performance.now() - t0 < 160;
+    entrados.forEach(function (o) { revelar(o, ja); });
+    acima.forEach(function (o) { revelar(o, true); });
   }, { rootMargin: '0px', threshold: 0 });
 
   function aoEntrar(el, fn) {
@@ -136,7 +137,9 @@
       if (el.__v5Rv) return;
       el.__v5Rv = true;
       var r = el.getBoundingClientRect();
-      var filhos = [].slice.call(el.children).filter(function (c) { return c.tagName !== 'SCRIPT' && c.tagName !== 'STYLE'; });
+      /* data-rv-fora: filho que não pode ganhar opacidade de revelar (o .lp-par guarda o globo com z-index:-1; a opacidade
+         criava contexto de empilhamento e o globo passava por cima do título durante a transição) */
+      var filhos = [].slice.call(el.children).filter(function (c) { return c.tagName !== 'SCRIPT' && c.tagName !== 'STYLE' && !c.hasAttribute('data-rv-fora'); });
       var alto = r.height > alt * 0.7 && filhos.length > 1;
       var alvos = [el];
       if (alto) {
@@ -422,7 +425,7 @@
       io.observe(el);
     });
 
-    /* cupom: letras do código sobem uma a uma e depois uma onda de luz passa por elas */
+    /* cupom: letras do código sobem uma a uma (sem laço depois: a onda de luz saiu pela fluidez) */
     cada(raiz, 'cupom', function (el) {
       var andar = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null);
       var no, achou = null, m;
@@ -446,11 +449,181 @@
       aoEntrar(el, function (ja) {
         if (ja) el.classList.add('v5-ja');
         el.classList.add('v5-on');
-        setTimeout(function () { el.classList.add('v5-onda'); }, ja ? 0 : 900);
       });
-      laco(el);
     });
   }
+
+
+  /* fluidez: os laços infinitos que vêm dos arquivos comuns (touro do topo, faixa de selos, brilho do cupom, anel do
+     fim) rodavam fora da tela e pesavam em cada quadro da rolagem. Fora da tela a zona ganha .v5-fora e o CSS
+     (lp-v5-efeitos.css) põe animation-play-state:paused nela, nos filhos e nos ::before/::after; ao voltar, a classe
+     sai e vale de novo o que o CSS manda. Sem guardar animação nem dar play() por script: com menos movimento a
+     duração de .001ms dos arquivos comuns continua mandando e nada ressuscita. */
+  function todos(s) { return [].slice.call(document.querySelectorAll(s)); }
+  function pausaFora(sel) {
+    var io = new IntersectionObserver(function (ents) {
+      ents.forEach(function (e) { e.target.classList.toggle('v5-fora', !e.isIntersecting); });
+    }, { rootMargin: '160px 0px' });
+    todos(sel).forEach(function (zona) { io.observe(zona); });
+  }
+  pausaFora('#topo, .marquee, #cupom, #comece-agora');
+
+  /* botão de voltar ao topo (fixo, dos arquivos comuns): no fim da página ele cobria o aviso de risco, o
+     "Pergunte a uma IA" e as respostas do FAQ em 320–390. Mede-se a LINHA de texto (Range.getClientRects), nunca a
+     caixa do bloco: a caixa ocupa a largura toda e escondia o botão em quase todo o fim da página.
+     MAPA: as linhas das zonas do fim que caem na faixa HORIZONTAL do botão viram intervalos verticais em coordenada da
+     PÁGINA, ordenados e fundidos. O mapa só se refaz quando a geometria muda de verdade: resize com outra largura,
+     ResizeObserver do main e do rodapé (imagem preguiçosa, "ver mais", pergunta aberta), fontes prontas e o fim das
+     entradas animadas (evento `lpg:assentou` da camada GSAP, transitionend/animationend nas zonas). Nada de medida
+     periódica: na rolagem, um rAF faz só uma busca binária no mapa (portão de fluidez de 02/12: o mapa refeito a cada
+     200 ms rolando era o bloco de script de 158 ms no celular).
+     HISTERESE: visível, some quando uma linha chega a SAI px do botão; escondido, só volta com LIVRE px de folga dos
+     dois lados. Entre as linhas de um parágrafo ou de uma lista de links ele fica escondido em vez de piscar.
+     Escondido = opacity 0 + visibility hidden (sai do Tab) + pointer-events none. */
+  (function () {
+    var botao = document.getElementById('top');
+    if (!botao || !window.Range || !document.createRange) return;
+    var zonas = todos('#duvidas-frequentes, #comece-agora, .ft');
+    if (!zonas.length) return;
+    /* SAI: cobre também o translateY(10px) de entrada do .top; LIVRE: o vão que devolve o botão tem de ter 44 + 2×52 px */
+    var SAI = 12, LIVRE = 52;
+    var mapa = [], bt = 0, bb = 0, bl = 0, br = 0, largura = -1, pedido = 0, agenda = 0, escondido = false, naTela = 0;
+    /* a caixa do botão sem o transform de entrada (o .top nasce a translateY(10px) e desliza até o lugar) */
+    function caixa() {
+      var b = botao.getBoundingClientRect(), m = getComputedStyle(botao).transform, dy = 0;
+      if (m && m !== 'none') { var v = m.match(/-?[\d.e]+/g); if (v) dy = +v[v.length === 6 ? 5 : 13] || 0; }
+      bl = b.left; br = b.right; bt = b.top - dy; bb = b.bottom - dy;
+    }
+    /* O mapa é feito POR ZONA, em fatias e só das zonas perto da tela (portão de fluidez de 02/12: o mapa inteiro,
+       com TreeWalker em todo o texto, era um bloco de 77 ms no celular a 4× de CPU):
+       - preguiçoso: zona longe da tela (mais de ~1 tela) só fica `sujo`; ao chegar perto, o IO `ioP` a refaz;
+       - em fatias: uma zona por requestIdleCallback (setTimeout sem ele); o `mapa` só é trocado quando as fatias acabam;
+       - poda: o TreeWalker rejeita a subárvore inteira de [hidden], de details fechado (menos o summary) e de caixa
+         que não cruza a faixa horizontal do botão. */
+    var est = zonas.map(function () { return { perto: false, sujo: true, linhas: [] }; });
+    var gen = 0;
+    function ocioso(fn) {
+      if (window.requestIdleCallback) requestIdleCallback(fn, { timeout: 400 }); else setTimeout(fn, 16);
+    }
+    function aceita(n) {
+      if (n.nodeType === 3) return NodeFilter.FILTER_ACCEPT;
+      if (n.hasAttribute('hidden')) return NodeFilter.FILTER_REJECT;
+      var pai = n.parentNode;
+      if (pai && pai.nodeName === 'DETAILS' && !pai.open && n.nodeName !== 'SUMMARY') return NodeFilter.FILTER_REJECT;
+      var r = n.getBoundingClientRect();
+      /* caixa 0×0 (display:contents) não diz nada dos filhos: desce */
+      if ((r.width || r.height) && (r.right <= bl || r.left >= br)) return NodeFilter.FILTER_REJECT;
+      return NodeFilter.FILTER_SKIP;
+    }
+    function medeZona(i) {
+      var z = zonas[i], y0 = window.scrollY || window.pageYOffset || 0, rg = document.createRange(), lin = [];
+      var andar = document.createTreeWalker(z, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, { acceptNode: aceita }), no, pai = null, fora = false;
+      while ((no = andar.nextNode())) {
+        if (!/\S/.test(no.nodeValue)) continue;
+        var p = no.parentElement;
+        if (!p) continue;
+        if (p !== pai) { pai = p; var pr = p.getBoundingClientRect(); fora = pr.right <= bl || pr.left >= br || pr.height === 0; }
+        if (fora) continue;
+        rg.selectNodeContents(no);
+        var rs = rg.getClientRects();
+        for (var k = 0; k < rs.length; k++) {
+          var q = rs[k];
+          if (q.width >= 1 && q.height >= 1 && q.right > bl && q.left < br) lin.push([q.top + y0, q.bottom + y0]);
+        }
+      }
+      est[i].linhas = lin;
+      est[i].sujo = false;
+    }
+    function juntar() {
+      var cru = [];
+      est.forEach(function (e) { if (!e.sujo) cru = cru.concat(e.linhas); });
+      cru.sort(function (a, b) { return a[0] - b[0]; });
+      var novo = [];
+      cru.forEach(function (q) {
+        var u = novo[novo.length - 1];
+        if (u && q[0] <= u[1]) { if (q[1] > u[1]) u[1] = q[1]; } else novo.push([q[0], q[1]]);
+      });
+      mapa = novo;
+      pede();
+    }
+    function remapear() {
+      agenda = 0;
+      caixa();
+      largura = document.documentElement.clientWidth;
+      var fila = [];
+      est.forEach(function (e, i) { if (e.sujo && e.perto) fila.push(i); });
+      var g = ++gen;
+      if (!fila.length) { juntar(); return; }
+      (function passo() {
+        if (g !== gen) return;
+        medeZona(fila.shift());
+        if (fila.length) ocioso(passo); else juntar();
+      })();
+    }
+    /* geometria mudou: tudo fica sujo; só as zonas perto da tela se refazem (150 ms sem novo pedido), fora do quadro de rolagem */
+    function remapa() {
+      est.forEach(function (e) { e.sujo = true; });
+      if (agenda) clearTimeout(agenda);
+      agenda = setTimeout(remapear, 150);
+    }
+    /* existe linha do mapa a menos de `f` px do botão? (busca binária: a 1ª linha cujo pé passa do topo do botão) */
+    function toca(f) {
+      var y0 = window.scrollY || window.pageYOffset || 0, t = bt + y0 - f, b = bb + y0 + f, lo = 0, hi = mapa.length;
+      while (lo < hi) { var m = (lo + hi) >> 1; if (mapa[m][1] <= t) lo = m + 1; else hi = m; }
+      return lo < mapa.length && mapa[lo][0] < b;
+    }
+    function decide() {
+      pedido = 0;
+      var sai = false;
+      /* zona na tela ainda sem medida (refazendo): mantém o estado, a medida chama decide de novo */
+      if (zonas.some(function (z, i) { return z.__v5Fim && est[i].sujo; })) return;
+      if (naTela > 0 && botao.classList.contains('is-on') && mapa.length) sai = escondido ? toca(LIVRE) : toca(SAI);
+      if (sai === escondido) return;
+      escondido = sai;
+      /* ao sair, visibility vira hidden na hora (a transição dos arquivos comuns a seguraria visível e focável por 300 ms) */
+      botao.style.transition = sai ? 'opacity .15s, visibility 0s' : '';
+      botao.style.opacity = sai ? '0' : '';
+      botao.style.visibility = sai ? 'hidden' : '';
+      botao.style.pointerEvents = sai ? 'none' : '';
+    }
+    function pede() { if (!pedido) pedido = requestAnimationFrame(decide); }
+    var ioZ = new IntersectionObserver(function (ents) {
+      ents.forEach(function (e) { e.target.__v5Fim = e.isIntersecting; });
+      naTela = zonas.filter(function (z) { return z.__v5Fim; }).length;
+      pede();
+    }, { rootMargin: '0px' });
+    zonas.forEach(function (z) { ioZ.observe(z); });
+    /* zona a menos de ~1 tela: já pode ser medida; chegou perto e está suja, agenda a medida */
+    var ioP = new IntersectionObserver(function (ents) {
+      var chamar = false;
+      ents.forEach(function (e) {
+        var i = zonas.indexOf(e.target);
+        est[i].perto = e.isIntersecting;
+        if (e.isIntersecting && est[i].sujo) chamar = true;
+      });
+      if (chamar && !agenda) agenda = setTimeout(remapear, 60);
+    }, { rootMargin: '100% 0px 100% 0px' });
+    zonas.forEach(function (z) { ioP.observe(z); });
+    window.addEventListener('scroll', pede, { passive: true });
+    /* resize só com a altura (a barra do navegador do celular entrando e saindo) move o botão, não o texto */
+    window.addEventListener('resize', function () {
+      if (document.documentElement.clientWidth !== largura) remapa(); else { caixa(); pede(); }
+    }, { passive: true });
+    if (window.ResizeObserver) {
+      var ro = new ResizeObserver(remapa);
+      [document.querySelector('main'), document.querySelector('.ft')].forEach(function (el) { if (el) ro.observe(el); });
+    }
+    zonas.forEach(function (z) {
+      z.addEventListener('toggle', remapa, true);
+      z.addEventListener('transitionend', remapa, true);
+      z.addEventListener('animationend', remapa, true);
+    });
+    document.addEventListener('lpg:assentou', remapa);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(remapa);
+    remapa();
+    /* o .is-on dos arquivos comuns entra e sai pela rolagem: ao mudar, decide de novo */
+    if (window.MutationObserver) new MutationObserver(pede).observe(botao, { attributes: true, attributeFilter: ['class'] });
+  })();
 
   window.__v5Ligar = ligar;
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { ligar(document); });
