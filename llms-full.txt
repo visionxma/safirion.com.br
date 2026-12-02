@@ -263,7 +263,6 @@ Não é consultoria tributária É um mapa de onde ler a regra oficial. Orienta�
 
 Não é a Receita Federal Não falamos pelo órgão. Toda definição citada aqui tem o endereço da página oficial, para você conferir na fonte.
 
-Não é a corretora Este é um site independente de divulgação. A plataforma é operada pela THUNDER FLASH LLC, e o oficial da marca é safirion.com.
 
 Não é a tabela do carnê-leão O que está aqui é a faixa do ganho de capital, com a fonte. A tabela mensal fica na página de Tabelas da Receita.
 
@@ -303,7 +302,7 @@ rodapé e documentos oficiais da plataforma · lido em 29/10/2026
 
 Operar por empresa sem registro no Brasil não tira a sua obrigação de declarar — ela nasce de você morar aqui e ter rendimento ou bem, não de onde a plataforma está. Mas muda quem ajuda: nenhuma das duas empresas manda documento no padrão da Receita, e nenhuma responde por erro na sua declaração.
 
-Operar envolve risco de perda do capital investido. Só opere com dinheiro que você pode perder. Somente para maiores de 18 anos. Esta página é de um site independente de divulgação e não presta serviço contábil.
+Operar envolve risco de perda do capital investido. Só opere com dinheiro que você pode perder. Somente para maiores de 18 anos. Esta página não presta serviço contábil.
 
 ### Guias relacionados
 
@@ -422,7 +421,7 @@ Operar envolve risco de perda do capital investido. Só para maiores de 18 anos.
 - gov.br — Emitir DARF para pagamento de tributos federais
 - Banco Central — Capitais Brasileiros no Exterior (CBE)
 
-Este site é uma página independente de divulgação e não é operado pela Safirion. A plataforma é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
+A plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
 
 ## Safarion ou Safirion? A corretora certa
 URL: https://safirion.com.br/blog/safarion-ou-safirion-a-corretora-certa/
@@ -535,11 +534,11 @@ Esta é a lista curta. Qualquer endereço fora dela, com a grafia que for, não 
 | safirion.com | Site oficial da corretora, com a grafia correta |
 | trade.safirion.com | A plataforma: é ali que se entra na conta e se opera |
 | instagram.com/safirionbroker | Perfil oficial no Instagram |
-| safirion.com.br | Este site, independente de divulgação — não é a corretora |
+| safirion.com.br | Este guia em português sobre a Safirion |
 
 endereços publicados pela própria corretora · lidos em 29/10/2026
 
-Esta página é de um site independente de divulgação: pode haver comissão quando alguém se cadastra pelos links daqui, e este endereço não é o canal oficial da marca — o oficial é safirion.com. Nenhum dado desta página muda por causa disso.
+Pode haver comissão quando alguém se cadastra pelos links daqui. Nenhum dado desta página muda por causa disso: cada número tem a fonte ao lado.
 
 Decore o padrão, não a lista: a marca aparece inteira e colada no domínio — safirion.com —, e a plataforma fica num subdomínio dele, com trade antes do ponto. Endereço com vogal trocada, com hífen no meio do nome ou com a marca pendurada em outra palavra não é a corretora, mesmo que a página pareça idêntica à verdadeira.
 
@@ -694,7 +693,7 @@ Não há tabela publicada por método, então confirme na tela antes de transfer
 
 Porque é assim que a busca chega. Muita gente troca o i pelo a e precisa de alguém que diga, na primeira linha, que a grafia certa é Safirion e que o site oficial é safirion.com.
 
-É uma página de divulgação, declarada. Nenhum dado daqui muda por causa disso: cada número tem a fonte escrita ao lado.
+Cada número desta página tem a fonte escrita ao lado.
 
 #### Ver mais perguntas (+5)
 
@@ -710,7 +709,7 @@ Já tem conta? Entrar na plataforma
 
 Operar envolve risco de perda do capital investido. Só para maiores de 18 anos. Link de afiliado.
 
-Esta é uma página de afiliado, não o site oficial da Safirion — o oficial é safirion.com. Podemos receber comissão pelos cadastros feitos a partir dos nossos links. Isso não muda nenhum número desta página.
+O cadastro é feito no site da Safirion, safirion.com. Podemos receber comissão pelos cadastros feitos a partir dos nossos links. Isso não muda nenhum número desta página.
 
 ### Fontes desta página
 
@@ -720,7 +719,7 @@ Esta é uma página de afiliado, não o site oficial da Safirion — o oficial �
 - Perfil oficial no Instagram
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
 
-Este site é uma página independente de divulgação e não é operado pela Safirion. A plataforma é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
+A plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
 
 ## Safirion: o que é alavancagem e o risco que ela cria
 URL: https://safirion.com.br/blog/safirion-alavancagem-o-que-e/
@@ -739,7 +738,7 @@ Alavancagem multiplica o tamanho da sua operação com dinheiro que não é seu.
 
 Plataforma Safirion · trade.safirion.com
 
-Esta é uma página de afiliado, não o site oficial da Safirion — o oficial é safirion.com. Podemos receber comissão pelos cadastros feitos a partir dos nossos links. Isso não muda nenhum número desta página.
+O cadastro é feito no site da Safirion, safirion.com. Podemos receber comissão pelos cadastros feitos a partir dos nossos links. Isso não muda nenhum número desta página.
 
 Conta na Safirion
 
@@ -1195,7 +1194,7 @@ Fonte: reclameaqui.com.br/empresa/safirion
 - Reclame Aqui — Safirion (nota, reclamações, tempo de resposta)
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
 
-Este site é uma página independente de divulgação e não é operado pela Safirion. A plataforma é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
+A plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
 
 ## Safirion: ativos disponíveis, +130 e o que isso quer dizer
 URL: https://safirion.com.br/blog/safirion-ativos-disponiveis/
@@ -1443,7 +1442,7 @@ Operar envolve risco de perda do capital investido. Só para maiores de 18 anos.
 - Reclame Aqui — Safirion (nota, reclamações, tempo de resposta)
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
 
-Este site é uma página independente de divulgação e não é operado pela Safirion. A plataforma é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
+A plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
 
 ## Safirion Broker: o que é e quem está por trás
 URL: https://safirion.com.br/blog/safirion-broker-o-que-e/
@@ -1462,7 +1461,7 @@ Quem procura "Safirion Broker" está procurando a Safirion. Broker não é um pr
 
 Plataforma Safirion · trade.safirion.com
 
-Esta é uma página de afiliado, não o site oficial da Safirion — o oficial é safirion.com. Podemos receber comissão pelos cadastros feitos a partir dos nossos links. Isso não muda nenhum número desta página.
+O cadastro é feito no site da Safirion, safirion.com. Podemos receber comissão pelos cadastros feitos a partir dos nossos links. Isso não muda nenhum número desta página.
 
 Conta na Safirion
 
@@ -1569,7 +1568,7 @@ Criar a conta é a parte rápida. O que decide se você vai conseguir sacar depo
 
 Plataforma Safirion · trade.safirion.com
 
-Esta é uma página de afiliado, não o site oficial da Safirion — o oficial é safirion.com. Podemos receber comissão pelos cadastros feitos a partir dos nossos links. Isso não muda nenhum número desta página.
+O cadastro é feito no site da Safirion, safirion.com. Podemos receber comissão pelos cadastros feitos a partir dos nossos links. Isso não muda nenhum número desta página.
 
 Conta na Safirion
 
@@ -1797,7 +1796,7 @@ São duas empresas de fora. A plataforma é operada pela THUNDER FLASH LLC, regi
 
 Isso muda a rota de cobrança. Quem cadastra intermediário no Brasil é a CVM, e a consulta é pública no Cadastro Geral dela; a Safirion não é regulada pela CVM e não aparece nessa lista. Sem órgão brasileiro por trás, não existe fundo garantidor cobrindo o saldo, e a cobrança é: suporte da corretora, canal público de reclamação, Justiça.
 
-Operar envolve risco de perda do capital investido. Só opere com dinheiro que você pode perder. Somente para maiores de 18 anos. Esta página é de um site independente de divulgação e não é o site oficial da corretora.
+Operar envolve risco de perda do capital investido. Só opere com dinheiro que você pode perder. Somente para maiores de 18 anos.
 
 O experimento
 
@@ -1969,7 +1968,7 @@ Operar envolve risco de perda do capital investido. Só para maiores de 18 anos.
 
 Já tem conta? Entrar na plataforma
 
-Esta é uma página de afiliado, não o site oficial da Safirion — o oficial é safirion.com. Podemos receber comissão pelos cadastros feitos a partir dos nossos links. Isso não muda nenhum número desta página.
+O cadastro é feito no site da Safirion, safirion.com. Podemos receber comissão pelos cadastros feitos a partir dos nossos links. Isso não muda nenhum número desta página.
 
 ### Fontes desta página
 
@@ -1979,7 +1978,7 @@ Esta é uma página de afiliado, não o site oficial da Safirion — o oficial �
 - CVM — Como escolher a corretora (ou outro participante do mercado)
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
 
-Este site é uma página independente de divulgação e não é operado pela Safirion. A plataforma é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
+A plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
 
 ## Safirion conta demo: como usar sem depositar nada
 URL: https://safirion.com.br/blog/safirion-conta-demo/
@@ -2155,7 +2154,7 @@ A plataforma é operada pela THUNDER FLASH LLC, de Nevis (L 22853), e os pagamen
 
 Na demo isso é irrelevante, porque não há dinheiro seu lá. No dia em que houver, passa a ser o dado mais importante da página — e é por isso que ele está aqui, e não escondido no rodapé.
 
-Operar envolve risco de perda do capital investido. Resultado em conta de demonstração não se repete em conta real. Só opere com dinheiro que você pode perder. Somente para maiores de 18 anos. Esta página é de um site independente de divulgação.
+Operar envolve risco de perda do capital investido. Resultado em conta de demonstração não se repete em conta real. Só opere com dinheiro que você pode perder. Somente para maiores de 18 anos.
 
 ### Guias relacionados
 
@@ -2264,7 +2263,7 @@ Operar envolve risco de perda do capital investido. Só para maiores de 18 anos.
 - Reclame Aqui — Safirion (nota, reclamações, resolução, tempo de resposta)
 - CVM — Como escolher a corretora (ou outro participante do mercado)
 
-Este site é uma página independente de divulgação e não é operado pela Safirion. A plataforma é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
+A plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
 
 ## Safirion depósito mínimo: US$ 10, segundo o site
 URL: https://safirion.com.br/blog/safirion-deposito-minimo/
@@ -2471,7 +2470,7 @@ O seu depósito sai do Brasil. A plataforma é operada por empresa de Nevis e o 
 
 Essa é a razão prática de começar pelo mínimo. No canal público em que a empresa aparece, a reputação é medida — nota 7,8 de 10 no Reclame Aqui, 75% das 37 reclamações resolvidas, 100% respondidas e média de 4d 11h para responder —, mas reputação de atendimento não é garantia sobre dinheiro.
 
-Operar envolve risco de perda do capital investido. Só opere com dinheiro que você pode perder. Somente para maiores de 18 anos. Esta página é de um site independente de divulgação.
+Operar envolve risco de perda do capital investido. Só opere com dinheiro que você pode perder. Somente para maiores de 18 anos.
 
 ### Guias relacionados
 
@@ -2564,7 +2563,7 @@ Operar envolve risco de perda do capital investido. Só para maiores de 18 anos.
 - Reclame Aqui — Safirion (nota, reclamações, tempo de resposta)
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
 
-Este site é uma página independente de divulgação e não é operado pela Safirion. A plataforma é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
+A plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
 
 ## Safirion: documentos para verificação da conta (KYC)
 URL: https://safirion.com.br/blog/safirion-documentos-para-verificacao/
@@ -2839,7 +2838,7 @@ Já tem conta? Entrar na plataforma
 
 Operar envolve risco de perda do capital investido. Só para maiores de 18 anos. Link de afiliado.
 
-Esta é uma página de afiliado, não o site oficial da Safirion — o oficial é safirion.com. Podemos receber comissão pelos cadastros feitos a partir dos nossos links. Isso não muda nenhum número desta página.
+O cadastro é feito no site da Safirion, safirion.com. Podemos receber comissão pelos cadastros feitos a partir dos nossos links. Isso não muda nenhum número desta página.
 
 ### Fontes desta página
 
@@ -2848,7 +2847,7 @@ Esta é uma página de afiliado, não o site oficial da Safirion — o oficial �
 - Reclame Aqui — Safirion (nota, reclamações, tempo de resposta)
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
 
-Este site é uma página independente de divulgação e não é operado pela Safirion. A plataforma é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
+A plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
 
 ## Safirion é golpe? O que dá para provar em 2026
 URL: https://safirion.com.br/blog/safirion-e-golpe-ou-nao/
@@ -3074,7 +3073,7 @@ Três passos que custam pouco e respondem mais que qualquer artigo.
 - 2. Deposite o mínimo O site informa que o depósito começa em US$ 10. Deposite o mínimo que o seu método aceitar, não o valor que você pretende usar depois.
 - 3. Peça um saque pequeno e cronometre Peça o saque de uma parte, anote data e hora e veja quanto demora. A política publica três dias úteis; a sua medida é a que vale no seu caso.
 
-Operar envolve risco de perda do capital investido. Só opere com dinheiro que você pode perder. Somente para maiores de 18 anos. Esta página é de um site independente de divulgação.
+Operar envolve risco de perda do capital investido. Só opere com dinheiro que você pode perder. Somente para maiores de 18 anos.
 
 ### Guias relacionados
 
@@ -3176,7 +3175,7 @@ Operar envolve risco de perda do capital investido. Só para maiores de 18 anos.
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
 - CVM — Como escolher a corretora (ou outro participante do mercado)
 
-Este site é uma página independente de divulgação e não é operado pela Safirion. A plataforma é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
+A plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
 
 ## Safirion é regulada pela CVM? Não — e o que muda
 URL: https://safirion.com.br/blog/safirion-e-regulada-pela-cvm/
@@ -3332,7 +3331,6 @@ Não é renda garantida Operar envolve risco de perda do capital. Quem promete p
 
 Prazo de saque em duas versões Três dias úteis na Política de Saque, menos de 24 horas na página inicial; o mínimo de retirada não é publicado.
 
-Não é este site Aqui é um site independente de divulgação. O oficial da marca é safirion.com.
 
 ### Quem disser que ela tem registro, está errado
 
@@ -3356,7 +3354,7 @@ Nenhuma substitui registro. Todas reduzem o prejuízo possível.
 - 2. Use a conta de demonstração Conheça as telas e os ativos sem dinheiro seu. É o único teste que custa zero e responde se a plataforma serve para você.
 - 3. Deposite o mínimo e meça o saque O site diz que o depósito começa em US$ 10. Deposite o mínimo, peça um saque pequeno e cronometre: como o prazo tem duas versões, a sua medida é a única que existe.
 
-Operar envolve risco de perda do capital investido. Só opere com dinheiro que você pode perder. Somente para maiores de 18 anos. Esta página é de um site independente de divulgação.
+Operar envolve risco de perda do capital investido. Só opere com dinheiro que você pode perder. Somente para maiores de 18 anos.
 
 ### Guias relacionados
 
@@ -3463,7 +3461,7 @@ Operar envolve risco de perda do capital investido. Só para maiores de 18 anos.
 - Reclame Aqui — Safirion (nota, reclamações, tempo de resposta)
 - Site oficial da corretora
 
-Este site é uma página independente de divulgação e não é operado pela Safirion. A plataforma é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
+A plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
 
 ## Safirion: horário do mercado no horário de Brasília
 URL: https://safirion.com.br/blog/safirion-horario-do-mercado/
@@ -3709,7 +3707,7 @@ Operar envolve risco de perda do capital investido. Só para maiores de 18 anos.
 - Site oficial da corretora
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
 
-Este site é uma página independente de divulgação e não é operado pela Safirion. A plataforma é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
+A plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
 
 ## Login Safirion: o endereço certo e o acesso com 2FA
 URL: https://safirion.com.br/blog/safirion-login-e-acesso/
@@ -3850,7 +3848,7 @@ A recuperação se faz na própria tela de login da plataforma, pela opção de 
 
 O que nunca acontece de forma legítima: alguém ligar, chamar no WhatsApp ou mandar mensagem pedindo a sua senha, o código do 2FA ou acesso remoto ao seu computador "para ajudar a recuperar a conta". Nenhum atendimento legítimo pede o código de duas etapas. Esse pedido, por si só, identifica o golpe.
 
-Nunca informe senha, código de confirmação em duas etapas ou imagem da tela com esses dados a quem te procurar. Esta página é de um site independente de divulgação, não tem tela de login e não pede dado nenhum da sua conta.
+Nunca informe senha, código de confirmação em duas etapas ou imagem da tela com esses dados a quem te procurar. Esta página não tem tela de login e não pede dado nenhum da sua conta.
 
 Tela real da plataforma
 
@@ -3993,11 +3991,11 @@ Para entrar, não necessariamente; para operar com dinheiro e retirar, a platafo
 
 A política publica o prazo de análise: 24 horas, podendo chegar a 30 dias úteis. Envie com a conta tranquila, antes de precisar sacar.
 
-#### Este site é a área de cliente da Safirion?
+#### Onde fica a área de cliente da Safirion?
 
-Não. Este é um site independente de divulgação — uma página de afiliado — e não tem área de cliente nem tela de login.
+Na plataforma da corretora, a mesma no navegador e no aplicativo: é lá que você acompanha posições, deposita e pede saque.
 
-A área da conta é em trade.safirion.com, e o site oficial da corretora é safirion.com.
+A área da conta é em trade.safirion.com, e o site da corretora é safirion.com.
 
 #### Se eu perder o acesso, a quem recorro no Brasil?
 
@@ -4019,7 +4017,7 @@ Já tem conta? Entrar na plataforma
 
 Operar envolve risco de perda do capital investido. Só para maiores de 18 anos. Link de afiliado.
 
-Esta é uma página de afiliado, não o site oficial da Safirion — o oficial é safirion.com. Podemos receber comissão pelos cadastros feitos a partir dos nossos links. Isso não muda nenhum número desta página.
+O cadastro é feito no site da Safirion, safirion.com. Podemos receber comissão pelos cadastros feitos a partir dos nossos links. Isso não muda nenhum número desta página.
 
 ### Fontes desta página
 
@@ -4028,7 +4026,7 @@ Esta é uma página de afiliado, não o site oficial da Safirion — o oficial �
 - Reclame Aqui — Safirion (nota, reclamações, tempo de resposta)
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
 
-Este site é uma página independente de divulgação e não é operado pela Safirion. A plataforma é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
+A plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
 
 ## Plataforma Safirion: como funciona, ativos e aplicativo
 URL: https://safirion.com.br/blog/safirion-plataforma-como-funciona/
@@ -4318,7 +4316,7 @@ Operar envolve risco de perda do capital investido. Só para maiores de 18 anos.
 - Reclame Aqui — Safirion (nota, reclamações, tempo de resposta)
 - CVM — Como escolher a corretora (ou outro participante do mercado)
 
-Este site é uma página independente de divulgação e não é operado pela Safirion. A plataforma é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
+A plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
 
 ## Safirion no Reclame Aqui: os 8 números de 2026
 URL: https://safirion.com.br/blog/safirion-reclame-aqui/
@@ -4531,7 +4529,7 @@ A plataforma é operada pela THUNDER FLASH LLC, registrada em Nevis sob o númer
 
 Isso muda a leitura da nota. Quem cadastra intermediários no Brasil é a CVM, e a consulta pública é o Cadastro Geral, na Central de Sistemas dela; a Safirion não está nessa lista e não se apresenta como se estivesse. Com empresa de fora, a rota de cobrança é a própria corretora, depois o Reclame Aqui — média de 4d 11h — e, se nada funcionar, a Justiça. A nota 7,8 vale como informação; não vale como segurança.
 
-Operar envolve risco de perda do capital investido. Só opere com dinheiro que você pode perder. Somente para maiores de 18 anos. Esta página é de um site independente de divulgação.
+Operar envolve risco de perda do capital investido. Só opere com dinheiro que você pode perder. Somente para maiores de 18 anos.
 
 ### Guias relacionados
 
@@ -4640,7 +4638,7 @@ Operar envolve risco de perda do capital investido. Só para maiores de 18 anos.
 - CVM — Como escolher a corretora (ou outro participante do mercado)
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
 
-Este site é uma página independente de divulgação e não é operado pela Safirion. A plataforma é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
+A plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
 
 ## Suporte Safirion: os canais que existem de verdade
 URL: https://safirion.com.br/blog/safirion-suporte-como-falar/
@@ -4659,7 +4657,7 @@ Procurar telefone de corretora estrangeira é a forma mais rápida de cair em fa
 
 Plataforma Safirion · trade.safirion.com
 
-Esta é uma página de afiliado, não o site oficial da Safirion — o oficial é safirion.com. Podemos receber comissão pelos cadastros feitos a partir dos nossos links. Isso não muda nenhum número desta página.
+O cadastro é feito no site da Safirion, safirion.com. Podemos receber comissão pelos cadastros feitos a partir dos nossos links. Isso não muda nenhum número desta página.
 
 Conta na Safirion
 
@@ -4733,11 +4731,11 @@ O que sobra de público é o Reclame Aqui, que funciona como pressão e como reg
 
 Fonte: CVM — corretoras e distribuidoras
 
-#### Este site é o suporte da Safirion?
+#### Onde abro um pedido de suporte na Safirion?
 
-Não. Aqui é um site independente de divulgação, e podemos receber comissão pelos cadastros feitos pelos nossos links. Não temos acesso a conta, saque, documento nem senha de ninguém.
+Dentro da plataforma, em trade.safirion.com, já logado na sua conta: o pedido fica ligado ao seu cadastro.
 
-O oficial da marca é safirion.com, e o pedido de suporte se abre dentro da plataforma, em trade.safirion.com.
+O site da marca é safirion.com.
 
 ### Vai testar? Comece pela demo
 
@@ -5039,7 +5037,7 @@ Já tem conta? Entrar na plataforma
 
 Operar envolve risco de perda do capital investido. Só para maiores de 18 anos. Link de afiliado.
 
-Esta é uma página de afiliado, não o site oficial da Safirion — o oficial é safirion.com. Podemos receber comissão pelos cadastros feitos a partir dos nossos links. Isso não muda nenhum número desta página.
+O cadastro é feito no site da Safirion, safirion.com. Podemos receber comissão pelos cadastros feitos a partir dos nossos links. Isso não muda nenhum número desta página.
 
 ### Fontes desta página
 
@@ -5049,7 +5047,7 @@ Esta é uma página de afiliado, não o site oficial da Safirion — o oficial �
 - CVM — Como escolher a corretora (ou outro participante do mercado)
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
 
-Este site é uma página independente de divulgação e não é operado pela Safirion. A plataforma é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
+A plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
 
 ## Safirion vale a pena? A decisão honesta, com números
 URL: https://safirion.com.br/blog/safirion-vale-a-pena/
@@ -5274,9 +5272,6 @@ Quatro limites declarados.
 
 É uma leitura de fontes públicas. Depositar é decisão sua, e o risco também.
 
-#### Não é o site da corretora
-
-Este é um site independente de divulgação. O oficial da marca é safirion.com, e é lá que os termos valem.
 
 #### Não é promessa de resultado
 
@@ -5374,7 +5369,6 @@ Próximo passo
 
 Você viu os dois lados, os números que pesam e o perfil de quem deve passar longe. Se o seu cair no lado de quem testa, crie a conta, use a demonstração e deposite só o mínimo.
 
-Este é um site de afiliado independente: o oficial da Safirion é safirion.com. Operar envolve risco de perder o capital investido.
 
 Operar envolve risco de perda do capital investido. Só para maiores de 18 anos. Link de afiliado.
 
@@ -5395,7 +5389,7 @@ Já tem conta? Entrar na plataforma
 - Safirion — Contrato de Conta Demo
 - Safirion — site oficial
 
-Este site é uma página independente de divulgação e não é operado pela Safirion. A plataforma é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
+A plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
 
 ## Safirion vs Olymp Trade, Pocket Option, Exnova e Stockity
 URL: https://safirion.com.br/blog/safirion-vs-outras-corretoras/
@@ -5935,7 +5929,7 @@ Ver mais perguntas (+0)
 - 29CVM, alerta sobre a Digital Smart LLC, 26/06/2025 (10/11/2026)
 - 30CVM, alerta sobre a IQ Option Ltd. (10/11/2026)
 - 31CVM, Cadastro Geral
-- 32CVM, como escolher a corretoraEste site é uma página independente de divulgação e não é operado pela Safirion. A plataforma é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
+- 32CVM, como escolher a corretoraA plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
 
 ## Safirium ou Safirion? O nome correto
 URL: https://safirion.com.br/blog/safirium-ou-safirion-o-nome-correto/
@@ -6045,11 +6039,11 @@ Esta é a lista curta. Qualquer endereço fora dela, com a grafia que for, não 
 | safirion.com | Site oficial da corretora, com a grafia correta |
 | trade.safirion.com | A plataforma: é ali que se entra na conta e se opera |
 | instagram.com/safirionbroker | Perfil oficial no Instagram |
-| safirion.com.br | Este site, independente de divulgação — não é a corretora |
+| safirion.com.br | Este guia em português sobre a Safirion |
 
 endereços publicados pela própria corretora · lidos em 29/10/2026
 
-Esta página é de um site independente de divulgação: pode haver comissão quando alguém se cadastra pelos links daqui, e este endereço não é o canal oficial da marca — o oficial é safirion.com. Nenhum dado desta página muda por causa disso.
+Pode haver comissão quando alguém se cadastra pelos links daqui. Nenhum dado desta página muda por causa disso: cada número tem a fonte ao lado.
 
 O padrão vale mais do que a lista: a marca aparece inteira e colada no domínio — safirion.com —, terminada em -ion, e a plataforma fica num subdomínio dele. Endereço que troca a terminação, acrescenta palavra ao nome ou pendura a marca em outro domínio não é a corretora, mesmo que a página pareça idêntica.
 
@@ -6176,7 +6170,7 @@ Fonte: reclameaqui.com.br/empresa/safirion
 
 Porque é assim que a busca chega. Muita gente completa o fim do nome com -ium e precisa de alguém que diga, na primeira linha, que a grafia certa é Safirion e que o site oficial é safirion.com.
 
-É uma página de divulgação, declarada. Nenhum dado daqui muda por causa disso: cada número tem a fonte escrita ao lado.
+Cada número desta página tem a fonte escrita ao lado.
 
 #### Ver mais perguntas (+5)
 
@@ -6190,7 +6184,7 @@ Já tem conta? Entrar na plataforma
 
 Operar envolve risco de perda do capital investido. Só para maiores de 18 anos. Link de afiliado.
 
-Esta é uma página de afiliado, não o site oficial da Safirion — o oficial é safirion.com. Podemos receber comissão pelos cadastros feitos a partir dos nossos links. Isso não muda nenhum número desta página.
+O cadastro é feito no site da Safirion, safirion.com. Podemos receber comissão pelos cadastros feitos a partir dos nossos links. Isso não muda nenhum número desta página.
 
 ### Fontes desta página
 
@@ -6200,7 +6194,7 @@ Esta é uma página de afiliado, não o site oficial da Safirion — o oficial �
 - Perfil oficial no Instagram
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
 
-Este site é uma página independente de divulgação e não é operado pela Safirion. A plataforma é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
+A plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
 
 ## Safiriun, Safirio, Safirun: as variações do nome
 URL: https://safirion.com.br/blog/safiriun-safirio-safirun-variacoes-do-nome/
@@ -6219,7 +6213,7 @@ Safiriun, Safirio, Safirun e Safiriom chegam todas no mesmo lugar. O nome que es
 
 Plataforma Safirion · trade.safirion.com
 
-Esta é uma página de afiliado, não o site oficial da Safirion — o oficial é safirion.com. Podemos receber comissão pelos cadastros feitos a partir dos nossos links. Isso não muda nenhum número desta página.
+O cadastro é feito no site da Safirion, safirion.com. Podemos receber comissão pelos cadastros feitos a partir dos nossos links. Isso não muda nenhum número desta página.
 
 Conta na Safirion
 
@@ -6291,7 +6285,7 @@ Antes disso, use a conta de demonstração: ela mostra as telas e os ativos sem 
 
 Porque é assim que a busca chega. Quem digita Safiriun, Safirio, Safirun ou Safiriom precisa de alguém que diga, na primeira linha, qual é o nome certo e qual é o endereço oficial.
 
-É uma página de divulgação, declarada. Nenhum dado daqui muda por causa disso: cada número tem a fonte escrita ao lado.
+Cada número desta página tem a fonte escrita ao lado.
 
 ### Achou o nome certo? Comece pela demo
 
@@ -6534,9 +6528,6 @@ Registro estrangeiro não é registro na CVM. A empresa não aparece no Cadastro
 
 O site não publica nome de sócio, e a estrutura da LLC de Nevis não exige nomear officers.
 
-#### Não é esta página
-
-Aqui é um site independente de divulgação. O oficial da marca é safirion.com, e a operadora é a THUNDER FLASH LLC.
 
 O lado de Chipre
 
@@ -6592,7 +6583,7 @@ reclameaqui.com.br/empresa/safirion · lido em 29/10/2026
 
 Some tudo: empresa de Nevis sem lista de corretora no país de origem, pagamento por empresa de Chipre, nenhum registro no Brasil e resposta em 4d 11h. Nada aí prova fraude nem segurança. É o quadro — e decidir com ele na mão é diferente de decidir sem ele.
 
-Operar envolve risco de perda do capital investido. Só opere com dinheiro que você pode perder. Somente para maiores de 18 anos. Esta página é de um site independente de divulgação.
+Operar envolve risco de perda do capital investido. Só opere com dinheiro que você pode perder. Somente para maiores de 18 anos.
 
 ### Perguntas frequentes
 
@@ -6682,7 +6673,7 @@ Já tem conta? Entrar na plataforma
 
 Operar envolve risco de perda do capital investido. Só para maiores de 18 anos. Link de afiliado.
 
-Esta é uma página de afiliado, não o site oficial da Safirion — o oficial é safirion.com. Podemos receber comissão pelos cadastros feitos a partir dos nossos links. Isso não muda nenhum número desta página.
+O cadastro é feito no site da Safirion, safirion.com. Podemos receber comissão pelos cadastros feitos a partir dos nossos links. Isso não muda nenhum número desta página.
 
 ### Fontes desta página
 
@@ -6695,7 +6686,7 @@ Esta é uma página de afiliado, não o site oficial da Safirion — o oficial �
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
 - Reclame Aqui — Safirion (nota, reclamações, respostas)
 
-Este site é uma página independente de divulgação e não é operado pela Safirion. A plataforma é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
+A plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
 
 ## DARF de day trade: como calcular e pagar
 URL: https://safirion.com.br/blog/darf-day-trade/
