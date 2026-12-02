@@ -25,10 +25,15 @@
 
     /* 2. Painéis de destaque (cupom e diferenciais): a seção inteira chega de longe e
        assenta no lugar. O painel é transparente e sem borda (lp-elevada), então o que
-       se vê é o conteúdo crescendo até o tamanho real. */
+       se vê é o conteúdo crescendo até o tamanho real.
+       Preenchimento só para a frente (forwards), nunca both: com both o painel ficava em
+       scale .9 desde o carregamento, enquanto ainda está abaixo da tela, e os botões de criar
+       conta dele (o do bilhete e o "Quero minha conta") mediam 47px em vez de 52 no celular
+       (50 em vez de 56 no computador). Antes da faixa o painel está todo abaixo da tela, então
+       o tamanho real ali não se vê; a entrada de .9 a 1 continua igual. */
     #cupom .panel,
     #por-que-escolher .panel {
-      animation: lpr-chega linear both;
+      animation: lpr-chega linear forwards;
       animation-timeline: view();
       animation-range: cover 0 cover 40vh;
       transform-origin: 50% 0;
