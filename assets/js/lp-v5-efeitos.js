@@ -514,6 +514,20 @@
       }, { rootMargin: '0px' });
       io.observe(el);
 
+      /* longe da tela (mais de uma tela de distância) a aquisição pela rolagem sai (.rd-longe): com preenchimento
+         "both" as animações ligadas à rolagem ficam ativas na página inteira e mantinham ~20 camadas do compositor
+         vivas em todo quadro, o que travava a rolagem no computador (fluidez, 02/12/2026). Uma tela de folga: a
+         primeira volta começa com o radar já 12% dentro da tela, então nada muda no que se vê. */
+      if (rolagem) {
+        var ioL = new IntersectionObserver(function (ents) {
+          ents.forEach(function (e) {
+            if (el.classList.contains('rd-vivo')) { el.classList.remove('rd-longe'); ioL.disconnect(); return; }
+            el.classList.toggle('rd-longe', !e.isIntersecting);
+          });
+        }, { rootMargin: '100% 0px' });
+        ioL.observe(el);
+      }
+
       /* fim da aquisição pela rolagem: o centro do escopo passou do meio da tela (ou já estava acima ao carregar) */
       var centro = el.querySelector('[data-rd-centro]');
       if (rolagem && centro) {

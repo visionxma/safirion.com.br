@@ -177,13 +177,13 @@
 
 /* aquisição pela rolagem: a 1ª volta do feixe anda com a página; cada alvo acende quando o feixe chega no seu
    ângulo (12% + 38% × fração da volta) e o contador sobe um por um. Termina com o centro do escopo no meio da tela,
-   onde o script liga a varredura contínua (.rd-vivo). */
+   onde o script liga a varredura contínua (.rd-vivo). Longe da tela (.rd-longe, posta pelo script com uma tela de folga) elas saem, para não manter camadas do compositor vivas na página inteira. */
 @supports (animation-timeline:view()){
   @media (prefers-reduced-motion:no-preference){
-    html.v5-js #radar .rd-campo:not(.rd-vivo) .rd-feixe::after{animation:rd-aq-gira linear both;animation-timeline:--rd-aq;animation-range:cover 12% cover 50%}
-    html.v5-js #radar .rd-campo:not(.rd-vivo) .rd-cor:not(.rd-cor--fixa){animation:rd-aq-acende linear both;animation-timeline:--rd-aq;animation-range:cover calc(12% + 38% * var(--rd-f)) cover calc(14% + 38% * var(--rd-f))}
-    html.v5-js #radar .rd-campo:not(.rd-vivo) .rd-ping{animation:rd-aq-ping linear both;animation-timeline:--rd-aq;animation-range:cover calc(12% + 38% * var(--rd-f)) cover calc(19% + 38% * var(--rd-f))}
-    html.v5-js #radar .rd-campo:not(.rd-vivo) .rd-conta{animation:rd-aq-conta linear both;animation-timeline:--rd-aq;animation-range:cover 12% cover 50%}
+    html.v5-js #radar .rd-campo:not(.rd-vivo):not(.rd-longe) .rd-feixe::after{animation:rd-aq-gira linear both;animation-timeline:--rd-aq;animation-range:cover 12% cover 50%}
+    html.v5-js #radar .rd-campo:not(.rd-vivo):not(.rd-longe) .rd-cor:not(.rd-cor--fixa){animation:rd-aq-acende linear both;animation-timeline:--rd-aq;animation-range:cover calc(12% + 38% * var(--rd-f)) cover calc(14% + 38% * var(--rd-f))}
+    html.v5-js #radar .rd-campo:not(.rd-vivo):not(.rd-longe) .rd-ping{animation:rd-aq-ping linear both;animation-timeline:--rd-aq;animation-range:cover calc(12% + 38% * var(--rd-f)) cover calc(19% + 38% * var(--rd-f))}
+    html.v5-js #radar .rd-campo:not(.rd-vivo):not(.rd-longe) .rd-conta{animation:rd-aq-conta linear both;animation-timeline:--rd-aq;animation-range:cover 12% cover 50%}
     html.v5-js #radar .rd-conta{counter-reset:rdn var(--rd-n)}
     html.v5-js #radar .rd-conta__n{display:none}
     html.v5-js #radar .rd-conta::before{content:counter(rdn)}
