@@ -378,6 +378,50 @@
       el.style.setProperty('--v5-px', px + 'px');
     });
 
+    /* radar: cada arte é um alvo. O atraso da animação de cada uma = ângulo do alvo (medido do centro da grade, a
+       partir do 000, no sentido do feixe) / 360 x período do feixe; recalcula no resize. A contagem do topo é a
+       quantidade real de alvos. O feixe só começa depois da entrada (anéis e cruz), e tudo pausa fora da tela. */
+    cada(raiz, 'radar', function (el) {
+      var alvo = el.querySelector('.rd-alvo') || el;
+      var itens = [].slice.call(el.querySelectorAll('.lp-ig__it'));
+      var conta = el.querySelector('[data-rd-conta]');
+      if (conta) conta.textContent = ('0' + itens.length).slice(-2);
+      var periodo = function () { return parseFloat(getComputedStyle(el).getPropertyValue('--rd-p')) || 6; };
+      var sincroniza = function () {
+        var r = alvo.getBoundingClientRect();
+        var cx = r.left + r.width / 2, cy = r.top + r.height / 2, p = periodo();
+        itens.forEach(function (it) {
+          var q = it.getBoundingClientRect();
+          var ang = (Math.atan2(q.left + q.width / 2 - cx, -(q.top + q.height / 2 - cy)) * 180 / Math.PI + 360) % 360;
+          if (ang > 359.5) ang = 0;
+          it.style.setProperty('--rd-atraso', (ang / 360 * p).toFixed(3) + 's');
+        });
+      };
+      sincroniza();
+      var tRz;
+      window.addEventListener('resize', function () { clearTimeout(tRz); tRz = setTimeout(sincroniza, 120); }, { passive: true });
+      if (!('IntersectionObserver' in window)) { el.classList.add('rd-entra', 'rd-ja'); return; }
+      if (reduz()) {
+        /* menos movimento: escopo parado e visível; só um esmaecer curto quando a seção entra na tela */
+        var ioR = new IntersectionObserver(function (ents) {
+          if (ents[0].isIntersecting) { el.classList.add('rd-entra'); ioR.disconnect(); }
+        }, { rootMargin: '0px' });
+        ioR.observe(el);
+        return;
+      }
+      var io = new IntersectionObserver(function (ents) {
+        ents.forEach(function (e) {
+          if (e.isIntersecting && !el.__rdEntrou) {
+            el.__rdEntrou = true;
+            el.classList.add('rd-entra');
+            setTimeout(function () { sincroniza(); el.classList.add('rd-vivo'); }, 1150);
+          }
+          el.classList.toggle('rd-parado', !e.isIntersecting);
+        });
+      }, { rootMargin: '0px' });
+      io.observe(el);
+    });
+
     /* cupom: letras do código sobem uma a uma e depois uma onda de luz passa por elas */
     cada(raiz, 'cupom', function (el) {
       var andar = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null);

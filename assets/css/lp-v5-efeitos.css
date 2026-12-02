@@ -145,7 +145,46 @@ html.v5-js [data-v5].rv{opacity:1;transform:none}
 }
 @keyframes v5-onda{0%,14%,100%{color:inherit}7%{color:#fff}}
 
+/* radar: o feixe varre a grade e cada arte acende quando ele passa. O feixe gira só por rotate num ::before já
+   pintado (camada própria, contain:paint no pai, nada de @property). Cada alvo usa o MESMO período do feixe e um
+   atraso = ângulo do alvo / 360 x período (o JS mede e põe em --rd-atraso), então acende na hora em que o feixe
+   chega. Entrada: os anéis abrem do centro, a cruz se desenha, e só depois o feixe começa (.rd-vivo).
+   Fora da tela, .rd-parado pausa tudo junto. Sem JS ou com menos movimento: escopo parado, artes visíveis. */
+#radar .rd-feixe::before{content:"";position:absolute;inset:0;border-radius:50%;opacity:0;
+  background:conic-gradient(from 0deg,transparent 0deg 286deg,rgba(35,137,230,0) 286deg,rgba(35,137,230,.07) 320deg,rgba(75,163,240,.17) 348deg,rgba(130,197,255,.3) 357deg,rgba(214,236,255,.62) 359.6deg,transparent 360deg);
+  -webkit-mask-image:radial-gradient(closest-side,#000 0 58%,rgba(0,0,0,.55) 86%,transparent 100%);mask-image:radial-gradient(closest-side,#000 0 58%,rgba(0,0,0,.55) 86%,transparent 100%)}
+@media (prefers-reduced-motion:no-preference){
+  html.v5-js #radar .rd-campo:not(.rd-entra) :is(.rd-anel,.rd-cruz,.rd-centro,.rd-grau,.rd-escopo__marcas){opacity:0}
+  html.v5-js #radar .rd-entra .rd-anel{animation:rd-abre .9s var(--v5-ease) both}
+  html.v5-js #radar .rd-entra .rd-anel:nth-child(2){animation-delay:.12s}
+  html.v5-js #radar .rd-entra .rd-anel:nth-child(3){animation-delay:.24s}
+  html.v5-js #radar .rd-entra .rd-anel:nth-child(4){animation-delay:.36s}
+  html.v5-js #radar .rd-entra .rd-cruz--h{animation:rd-traca-h .8s var(--v5-ease) .3s both}
+  html.v5-js #radar .rd-entra .rd-cruz--v{animation:rd-traca-v .8s var(--v5-ease) .3s both}
+  html.v5-js #radar .rd-entra :is(.rd-centro,.rd-grau,.rd-escopo__marcas){animation:rd-surge .6s linear .55s both}
+  html.v5-js #radar .rd-feixe::before{will-change:transform;transition:opacity .7s linear}
+  html.v5-js #radar .rd-vivo .rd-feixe::before{opacity:1;animation:rd-gira var(--rd-p) linear infinite}
+  html.v5-js #radar .rd-vivo .rd-trava{animation:rd-trava var(--rd-p) linear var(--rd-atraso,0s) infinite}
+  html.v5-js #radar .rd-vivo .rd-trava i{animation:rd-cantos var(--rd-p) linear var(--rd-atraso,0s) infinite}
+  html.v5-js #radar .rd-vivo .rd-ping{animation:rd-ping var(--rd-p) linear var(--rd-atraso,0s) infinite}
+  html.v5-js #radar .rd-vivo .rd-et__ponto::after{animation:rd-trava var(--rd-p) linear var(--rd-atraso,0s) infinite}
+  html.v5-js #radar .rd-vivo .rd-leitura__luz{animation:rd-pisca 1.6s ease-in-out infinite}
+  html.v5-js #radar .rd-parado :is(.rd-trava,.rd-trava i,.rd-ping,.rd-leitura__luz){animation-play-state:paused}
+  html.v5-js #radar .rd-parado .rd-feixe::before,html.v5-js #radar .rd-parado .rd-et__ponto::after{animation-play-state:paused}
+}
+@media (prefers-reduced-motion:reduce){html.v5-js #radar .rd-campo.rd-entra:not(.rd-ja){animation:v5-fade .22s linear both}}
+@keyframes rd-abre{from{transform:scale(0);opacity:0}to{transform:none;opacity:1}}
+@keyframes rd-traca-h{from{transform:scaleX(0)}to{transform:none}}
+@keyframes rd-traca-v{from{transform:scaleY(0)}to{transform:none}}
+@keyframes rd-surge{from{opacity:0}to{opacity:1}}
+@keyframes rd-gira{to{transform:rotate(360deg)}}
+@keyframes rd-trava{0%,5%{opacity:1}42%,100%{opacity:0}}
+@keyframes rd-cantos{0%{transform:translate(var(--dx),var(--dy))}7%,100%{transform:none}}
+@keyframes rd-ping{0%{transform:scale(.18);opacity:.95}24%{transform:scale(1.55);opacity:0}100%{transform:scale(1.55);opacity:0}}
+@keyframes rd-pisca{0%,100%{opacity:1}50%{opacity:.35}}
+
 @media print{
   html.v5-js [data-v5]{opacity:1!important;translate:none!important;animation:none!important}
   html.v5-js [data-v5] .v5-pi,html.v5-js [data-v5] .v5-cl{opacity:1!important;translate:none!important}
+  #radar .rd-feixe{display:none}
 }
