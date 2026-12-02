@@ -381,48 +381,149 @@
       el.style.setProperty('--v5-px', px + 'px');
     });
 
-    /* radar: cada arte é um alvo. O atraso da animação de cada uma = ângulo do alvo (medido do centro da grade, a
-       partir do 000, no sentido do feixe) / 360 x período do feixe; recalcula no resize. A contagem do topo é a
-       quantidade real de alvos. O feixe só começa depois da entrada (anéis e cruz), e tudo pausa fora da tela. */
+    /* radar (02/12/2026): quadrantes = mercados, anéis = tempo gráfico. O atraso de cada alvo sai do CSS
+       (--rd-f = azimute/360, fixo no HTML), então nada é medido por quadro. Com animation-timeline, a 1ª volta do
+       feixe anda com a rolagem e a varredura contínua (.rd-vivo) liga quando o centro do escopo cruza o meio da
+       tela (IntersectionObserver, nunca evento de scroll); sem suporte, liga 1150 ms depois da entrada, como antes.
+       Tocar num alvo abre o visor (dialog não modal) com a arte grande e o cadastro; Esc, fechar ou tocar fora
+       fecham e o foco volta ao alvo. A faixa de cotações pede à Binance só com a seção e a aba visíveis, no
+       máximo a cada 30 s; sem resposta válida mostra só os nomes (nunca número inventado). */
     cada(raiz, 'radar', function (el) {
-      var alvo = el.querySelector('.rd-alvo') || el;
-      var itens = [].slice.call(el.querySelectorAll('.lp-ig__it'));
-      var conta = el.querySelector('[data-rd-conta]');
-      if (conta) conta.textContent = ('0' + itens.length).slice(-2);
-      var periodo = function () { return parseFloat(getComputedStyle(el).getPropertyValue('--rd-p')) || 6; };
-      var sincroniza = function () {
-        var r = alvo.getBoundingClientRect();
-        var cx = r.left + r.width / 2, cy = r.top + r.height / 2, p = periodo();
-        itens.forEach(function (it) {
-          var q = it.getBoundingClientRect();
-          var ang = (Math.atan2(q.left + q.width / 2 - cx, -(q.top + q.height / 2 - cy)) * 180 / Math.PI + 360) % 360;
-          if (ang > 359.5) ang = 0;
-          it.style.setProperty('--rd-atraso', (ang / 360 * p).toFixed(3) + 's');
+      var bts = [].slice.call(el.querySelectorAll('.rd-bt'));
+      var total = el.querySelector('[data-rd-total]');
+      if (total) total.textContent = bts.length;
+      var rolagem = !reduz() && !!(window.CSS && CSS.supports && CSS.supports('animation-timeline: view()'));
+      var vivo = function () { if (!reduz()) el.classList.add('rd-vivo'); };
+
+      /* visor */
+      var v = el.querySelector('#rd-visor');
+      if (v && typeof v.show === 'function') {
+        var vImg = v.querySelector('[data-rd-v-img]'), vN = v.querySelector('[data-rd-v-n]');
+        var vLer = v.querySelector('[data-rd-v-ler]'), vT = v.querySelector('[data-rd-v-t]');
+        var vIg = v.querySelector('[data-rd-v-ig]'), vFechar = v.querySelector('[data-rd-fechar]');
+        var atual = null;
+        var fecha = function (devolve) {
+          if (!v.open) return;
+          v.close();
+          if (atual) {
+            atual.setAttribute('aria-expanded', 'false');
+            if (devolve) atual.focus({ preventScroll: true });
+            atual = null;
+          }
+        };
+        var abre = function (bt) {
+          if (atual) atual.setAttribute('aria-expanded', 'false');
+          atual = bt;
+          var cor = bt.querySelector('.rd-cor');
+          vImg.src = cor.currentSrc || cor.src;
+          vImg.alt = cor.alt;
+          vN.textContent = 'Alvo ' + bt.getAttribute('data-rd-n');
+          vLer.textContent = bt.getAttribute('data-rd-ler');
+          vT.textContent = bt.getAttribute('data-rd-titulo');
+          vIg.href = bt.getAttribute('data-rd-ig');
+          bt.setAttribute('aria-expanded', 'true');
+          if (!v.open) v.show();
+          vFechar.focus({ preventScroll: true });
+        };
+        bts.forEach(function (bt) {
+          bt.setAttribute('aria-expanded', 'false');
+          bt.addEventListener('click', function () { if (atual === bt && v.open) fecha(true); else abre(bt); });
         });
-      };
-      sincroniza();
-      var tRz;
-      window.addEventListener('resize', function () { clearTimeout(tRz); tRz = setTimeout(sincroniza, 120); }, { passive: true });
-      if (!('IntersectionObserver' in window)) { el.classList.add('rd-entra', 'rd-ja'); return; }
-      if (reduz()) {
-        /* menos movimento: escopo parado e visível; só um esmaecer curto quando a seção entra na tela */
-        var ioR = new IntersectionObserver(function (ents) {
-          if (ents[0].isIntersecting) { el.classList.add('rd-entra'); ioR.disconnect(); }
-        }, { rootMargin: '0px' });
-        ioR.observe(el);
-        return;
+        vFechar.addEventListener('click', function () { fecha(true); });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && v.open) fecha(true); });
+        document.addEventListener('click', function (e) {
+          if (v.open && !v.contains(e.target) && !(e.target.closest && e.target.closest('.rd-bt'))) fecha(false);
+        });
       }
+
+      /* faixa de cotações */
+      var fita = el.querySelector('.rd-fita'), trilho = el.querySelector('[data-rd-fita]');
+      var pede = function () {};
+      if (fita && trilho && window.fetch) {
+        var itens = [].slice.call(trilho.children);
+        var fonte = el.querySelector('[data-rd-fonte]');
+        var url = 'https://api.binance.com/api/v3/ticker/24hr?symbols=' +
+          encodeURIComponent(JSON.stringify(itens.map(function (li) { return li.getAttribute('data-rd-s'); })));
+        var fmt = function (n, c) { return n.toLocaleString('pt-BR', { minimumFractionDigits: c, maximumFractionDigits: c }); };
+        var ultima = 0, pedindo = false;
+        var limpa = function () {
+          [].slice.call(trilho.querySelectorAll('.rd-fita__copia')).forEach(function (c) { c.remove(); });
+        };
+        var espelha = function () {
+          limpa();
+          var set = trilho.scrollWidth, jan = trilho.parentNode.clientWidth;
+          if (!set) return;
+          var vezes = Math.max(1, Math.ceil(jan / set));
+          for (var k = 0; k < vezes; k++) {
+            itens.forEach(function (li) {
+              var c = li.cloneNode(true);
+              c.classList.add('rd-fita__copia');
+              c.setAttribute('aria-hidden', 'true');
+              trilho.appendChild(c);
+            });
+          }
+          trilho.style.setProperty('--rd-fita-w', set + 'px');
+          trilho.style.setProperty('--rd-fita-t', Math.max(18, set / 34).toFixed(1) + 's');
+        };
+        var mostra = function (dados) {
+          var por = {}, ok = 0;
+          if (Array.isArray(dados)) dados.forEach(function (d) { if (d && d.symbol) por[d.symbol] = d; });
+          itens.forEach(function (li) {
+            var s = li.getAttribute('data-rd-s'), d = por[s];
+            var p = li.querySelector('.rd-fita__p'), vv = li.querySelector('.rd-fita__v');
+            var preco = d ? parseFloat(d.lastPrice) : NaN, varia = d ? parseFloat(d.priceChangePercent) : NaN;
+            if (!(preco > 0) || !isFinite(varia)) { p.textContent = ''; vv.textContent = ''; vv.className = 'rd-fita__v'; return; }
+            ok++;
+            var eur = s === 'EURUSDT';
+            p.textContent = (eur ? '' : 'US$ ') + fmt(preco, eur ? 4 : preco >= 1000 ? 0 : preco >= 1 ? 2 : 4);
+            vv.textContent = (varia > 0 ? '+' : varia < 0 ? '−' : '') + fmt(Math.abs(varia), 2) + '%';
+            vv.className = 'rd-fita__v' + (varia > 0 ? ' sobe' : varia < 0 ? ' desce' : '');
+          });
+          fita.classList.toggle('rd-fita--ok', ok > 0);
+          if (fonte) fonte.textContent = ok > 0 ? 'Binance · ao vivo' : 'Binance';
+          if (ok > 0) espelha(); else limpa();
+        };
+        pede = function () {
+          if (pedindo || document.hidden || !el.__rdVisivel) return;
+          if (ultima && performance.now() - ultima < 29000) return;
+          pedindo = true;
+          ultima = performance.now();
+          var ctl = window.AbortController ? new AbortController() : null;
+          var tm = setTimeout(function () { if (ctl) ctl.abort(); }, 8000);
+          fetch(url, { signal: ctl ? ctl.signal : undefined, cache: 'no-store', credentials: 'omit' })
+            .then(function (r) { if (!r.ok) throw new Error('binance ' + r.status); return r.json(); })
+            .then(mostra, function () { mostra(null); })
+            .then(function () { clearTimeout(tm); pedindo = false; });
+        };
+        setInterval(pede, 30000);
+        document.addEventListener('visibilitychange', pede);
+      }
+
+      /* entrada, pausa fora da tela e o pedido da faixa */
       var io = new IntersectionObserver(function (ents) {
         ents.forEach(function (e) {
+          el.__rdVisivel = e.isIntersecting;
+          el.classList.toggle('rd-parado', !e.isIntersecting);
           if (e.isIntersecting && !el.__rdEntrou) {
             el.__rdEntrou = true;
             el.classList.add('rd-entra');
-            setTimeout(function () { sincroniza(); el.classList.add('rd-vivo'); }, 1150);
+            if (!rolagem) setTimeout(vivo, 1150);
           }
-          el.classList.toggle('rd-parado', !e.isIntersecting);
+          if (e.isIntersecting) pede();
         });
       }, { rootMargin: '0px' });
       io.observe(el);
+
+      /* fim da aquisição pela rolagem: o centro do escopo passou do meio da tela (ou já estava acima ao carregar) */
+      var centro = el.querySelector('[data-rd-centro]');
+      if (rolagem && centro) {
+        var ioC = new IntersectionObserver(function (ents) {
+          ents.forEach(function (e) {
+            if (e.isIntersecting || e.boundingClientRect.bottom < 0) { vivo(); ioC.disconnect(); }
+          });
+        }, { rootMargin: '0px 0px -50% 0px' });
+        ioC.observe(centro);
+      }
     });
 
     /* cupom: letras do código sobem uma a uma (sem laço depois: a onda de luz saiu pela fluidez) */
