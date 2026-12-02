@@ -1,0 +1,199 @@
+/* Radar do Mercado (02/12/2026). As 6 artes do @safirionbroker viram os alvos de uma tela de radar de verdade:
+   quadrantes = mercados (Câmbio, Ações, Índices, Commodities), anéis = tempo gráfico (M5 no centro, D1 na borda).
+   Cada arte tem três camadas no mesmo quadro: o eco de fósforo pré-gerado (-eco.webp, monocromático), a cor cheia
+   que acende quando o feixe passa e esmaece com rastro, e a cor "fixa" do lock-on (mouse ou foco). A troca é só
+   por opacity; nenhum filter é animado. A primeira volta do feixe é conduzida pela rolagem (animation-timeline,
+   linha nomeada --rd-aq) e o contador ALVOS 0/6 → 6/6 é um inteiro registrado (@property) mostrado por counter().
+   Depois a varredura segue sozinha (classes .rd-entra/.rd-vivo/.rd-parado, efeitos em lp-v5-efeitos.css).
+   Sem suporte a animation-timeline: entrada + varredura por tempo, como antes. Menos movimento: tudo em cor
+   cheia e parado, contador 6/6. Antes no bloco do radar de lp-elevada.css (movido para cá). */
+
+@property --rd-n{syntax:'<integer>';inherits:true;initial-value:0}
+
+#radar .rd-campo{--rd-p:6s;position:relative;timeline-scope:--rd-aq}
+
+/* ---------- faixa de cotações (Binance, ao vivo; preenchida pelo script, nunca número escrito à mão) ---------- */
+#radar .rd-fita{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:14px;height:42px;margin:clamp(18px,2.6vw,30px) 0 0;border-block:1px solid var(--line);font-size:13px;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+#radar .rd-fita__fonte{display:inline-flex;align-items:center;gap:8px;margin:0;color:var(--muted)}
+#radar .rd-fita__luz{width:7px;height:7px;border-radius:50%;background:rgba(160,176,197,.5)}
+#radar .rd-fita--ok .rd-fita__luz{background:#3ddc97;box-shadow:0 0 0 3px rgba(61,220,151,.16),0 0 10px rgba(61,220,151,.7)}
+#radar .rd-fita__janela{min-width:0;overflow:clip;-webkit-mask-image:linear-gradient(90deg,transparent,#000 28px,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,transparent,#000 28px,#000 calc(100% - 28px),transparent)}
+#radar .rd-fita__trilho{display:flex;width:max-content;margin:0;padding:0;list-style:none}
+#radar .rd-fita__it{display:inline-flex;align-items:baseline;gap:8px;margin:0;padding:0 30px 0 0}
+#radar .rd-fita__it::before,#radar .rd-fita__it::marker{content:none}
+#radar .rd-fita__it b{color:var(--ink,#eaf2fb);font-weight:600;letter-spacing:.01em}
+#radar .rd-fita__p{color:var(--ink,#eaf2fb)}
+#radar .rd-fita__v{font-weight:600}
+#radar .rd-fita__v.sobe{color:#3ddc97}
+#radar .rd-fita__v.desce{color:#ff6b6b}
+#radar .rd-fita__p:empty,#radar .rd-fita__v:empty{display:none}
+@media (prefers-reduced-motion:no-preference){
+  #radar .rd-fita--ok .rd-fita__trilho{animation:rd-fita var(--rd-fita-t,40s) linear infinite;will-change:transform}
+  #radar .rd-parado .rd-fita__trilho{animation-play-state:paused}
+}
+@keyframes rd-fita{to{transform:translateX(calc(-1 * var(--rd-fita-w,0px)))}}
+
+/* ---------- leitura do topo ---------- */
+#radar .rd-leitura{position:relative;z-index:4;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 18px;margin:clamp(14px,2vw,22px) 0 0;color:var(--muted);font-size:14px;line-height:1.4;font-variant-numeric:tabular-nums}
+#radar .rd-leitura__a{display:inline-flex;align-items:center;gap:9px}
+#radar .rd-leitura__luz{width:8px;height:8px;border-radius:50%;background:var(--brand-400);box-shadow:0 0 0 3px rgba(75,163,240,.18),0 0 12px rgba(75,163,240,.7)}
+#radar .rd-leitura__b{padding-left:18px;border-left:1px solid var(--line)}
+#radar .rd-leitura__b b{display:inline-block;min-width:1ch;color:var(--brand-300);font-weight:600;text-align:right}
+
+/* ---------- o escopo: um quadrado que vai até 4px da borda da tela no celular e até 880px no computador ---------- */
+#radar .rd-alvo{--rd-lado:min(calc(100% + 2 * var(--gutter) - 8px),880px);position:relative;isolation:isolate;container-type:inline-size;width:var(--rd-lado);aspect-ratio:1;margin:clamp(10px,2vw,22px) 0 0 calc((100% - var(--rd-lado)) / 2);view-timeline:--rd-aq block}
+#radar .rd-escopo,#radar .rd-vidro,#radar .rd-feixe{position:absolute;inset:0;border-radius:50%;pointer-events:none}
+#radar .rd-escopo{z-index:0;background:radial-gradient(closest-side,rgba(35,137,230,.15),rgba(35,137,230,.065) 58%,rgba(35,137,230,.03) 86%,transparent 100%)}
+#radar .rd-escopo__marcas{position:absolute;inset:0;border-radius:50%;
+  background:repeating-conic-gradient(from -.4deg,rgba(130,197,255,.55) 0deg .8deg,transparent .8deg 30deg),repeating-conic-gradient(from -.25deg,rgba(130,197,255,.28) 0deg .5deg,transparent .5deg 5deg);
+  -webkit-mask-image:radial-gradient(closest-side,transparent 94.5%,#000 95%,#000 99.4%,transparent 99.6%);mask-image:radial-gradient(closest-side,transparent 94.5%,#000 95%,#000 99.4%,transparent 99.6%)}
+#radar .rd-vidro{z-index:2}
+#radar .rd-anel{position:absolute;border-radius:50%;border:1px solid rgba(130,197,255,.17)}
+#radar .rd-anel:nth-child(1){inset:37.5%}
+#radar .rd-anel:nth-child(2){inset:25%}
+#radar .rd-anel:nth-child(3){inset:12.5%}
+#radar .rd-anel:nth-child(4){inset:0;border-color:rgba(130,197,255,.28)}
+#radar .rd-cruz{position:absolute;background:rgba(130,197,255,.13)}
+#radar .rd-cruz--h{left:0;right:0;top:50%;height:1px;margin-top:-.5px}
+#radar .rd-cruz--v{top:0;bottom:0;left:50%;width:1px;margin-left:-.5px}
+#radar .rd-centro{position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--brand-300);box-shadow:0 0 0 4px rgba(130,197,255,.16),0 0 16px rgba(130,197,255,.8)}
+#radar .rd-grau,#radar .rd-tf,#radar .rd-q{position:absolute;padding:1px 5px;border-radius:4px;background:var(--bg);color:var(--muted);font-size:11px;line-height:1.2;font-variant-numeric:tabular-nums;letter-spacing:.02em;white-space:nowrap}
+#radar .rd-grau--n{top:0;left:50%;translate:-50% -50%}
+#radar .rd-grau--s{display:none}
+#radar .rd-grau--l{right:0;top:50%;translate:0 -50%}
+#radar .rd-grau--o{left:0;top:50%;translate:0 -50%}
+/* anéis com nome: o tempo gráfico, escrito no eixo sul (o norte fica com as artes) */
+#radar .rd-tf{left:50%;translate:-50% -50%;color:var(--brand-300);background:rgba(4,9,15,.88)}
+#radar .rd-tf--1{top:62.5%}
+#radar .rd-tf--2{top:75%}
+#radar .rd-tf--3{top:87.5%}
+#radar .rd-tf--4{top:100%}
+/* quadrantes com nome: o mercado, nos cantos do quadrado (fora do círculo) */
+#radar .rd-q{background:none;padding:0;color:var(--ink,#eaf2fb);font-size:12px;font-weight:600;letter-spacing:.04em}
+#radar .rd-q::before{content:"";display:inline-block;width:6px;height:6px;margin-right:6px;border:1px solid var(--brand-300);border-radius:1px;vertical-align:1px}
+#radar .rd-q--no{left:1%;top:1%}
+#radar .rd-q--ne{right:1%;top:1%}
+#radar .rd-q--se{right:1%;bottom:1%}
+#radar .rd-q--so{left:1%;bottom:1%}
+#radar .rd-feixe{z-index:3;contain:paint}
+#radar .rd-feixe::after{content:"";position:absolute;inset:0;border-radius:50%;opacity:0;
+  background:conic-gradient(from 0deg,transparent 0deg 286deg,rgba(35,137,230,0) 286deg,rgba(35,137,230,.07) 320deg,rgba(75,163,240,.17) 348deg,rgba(130,197,255,.3) 357deg,rgba(214,236,255,.62) 359.6deg,transparent 360deg);
+  -webkit-mask-image:radial-gradient(closest-side,#000 0 58%,rgba(0,0,0,.55) 86%,transparent 100%);mask-image:radial-gradient(closest-side,#000 0 58%,rgba(0,0,0,.55) 86%,transparent 100%)}
+#radar .lp-par{position:relative;z-index:4}
+
+/* ---------- os alvos: cada arte no ponto polar do seu mercado e do seu tempo gráfico ---------- */
+#radar .rd-grade{position:absolute;inset:0;z-index:1;margin:0;padding:0;list-style:none}
+#radar .rd-it{position:absolute;left:calc(var(--x) - 11%);top:calc(var(--y) - 13.75%);width:22%;margin:0;--rd-atraso:calc(var(--rd-f) * var(--rd-p))}
+#radar .rd-it::before,#radar .rd-it::marker{content:none}
+#radar .rd-it:hover,#radar .rd-it:focus-within{z-index:2}
+#radar .rd-bt{all:unset;box-sizing:border-box;display:block;position:relative;width:100%;cursor:pointer;-webkit-tap-highlight-color:transparent;border-radius:12px}
+#radar .rd-bt:focus-visible{outline:2px solid var(--brand-400);outline-offset:4px}
+#radar .rd-quadro{display:block;position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:12px 12px 0 0;border:1px solid rgba(130,197,255,.2);border-bottom:0;background:#040b14;box-shadow:0 18px 34px -22px rgba(0,0,0,.9);transition:transform .4s cubic-bezier(.22,1,.36,1)}
+#radar .rd-quadro img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+#radar .rd-cor--fixa{opacity:0;transition:opacity .25s linear}
+#radar .rd-bt:active .rd-quadro{transform:scale(.98)}
+#radar .rd-ping{position:absolute;left:50%;top:50%;width:46%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;border:1.5px solid var(--brand-300);box-shadow:0 0 18px rgba(130,197,255,.45);opacity:0;pointer-events:none}
+/* etiqueta: barra própria abaixo da arte (nunca cobre o texto das artes) */
+#radar .rd-et{display:flex;align-items:center;gap:7px;height:30px;padding:0 10px;border:1px solid rgba(130,197,255,.2);border-top-color:rgba(130,197,255,.12);border-radius:0 0 12px 12px;background:#071320;color:var(--ink,#eaf2fb);font-size:13px;line-height:1;white-space:nowrap}
+#radar .rd-et__ponto{position:relative;flex:none;width:6px;height:6px;border-radius:50%;background:rgba(130,197,255,.38)}
+#radar .rd-et__ponto::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--brand-300);box-shadow:0 0 8px rgba(130,197,255,.9);opacity:0}
+#radar .rd-et__n{flex:none;color:var(--brand-300);font-weight:600;font-variant-numeric:tabular-nums}
+#radar .rd-et__t{min-width:0;overflow:hidden;text-overflow:ellipsis}
+/* lock-on: cantoneiras que se fecham sobre a arte + leitura do alvo (quadrante · tempo · azimute) */
+#radar .rd-mira{position:absolute;inset:-6px -6px -6px -6px;z-index:2;pointer-events:none;opacity:0;transition:opacity .2s linear}
+#radar .rd-mira i{position:absolute;width:14px;height:14px;border:0 solid var(--brand-100,#d6ecff);transition:transform .35s cubic-bezier(.22,1,.36,1)}
+#radar .rd-mira i:nth-child(1){top:0;left:0;border-width:2px 0 0 2px;transform:translate(-8px,-8px)}
+#radar .rd-mira i:nth-child(2){top:0;right:0;border-width:2px 2px 0 0;transform:translate(8px,-8px)}
+#radar .rd-mira i:nth-child(3){bottom:0;right:0;border-width:0 2px 2px 0;transform:translate(8px,8px)}
+#radar .rd-mira i:nth-child(4){bottom:0;left:0;border-width:0 0 2px 2px;transform:translate(-8px,8px)}
+#radar .rd-ler{position:absolute;left:50%;bottom:calc(100% + 10px);translate:-50% 4px;padding:4px 8px;border:1px solid rgba(130,197,255,.35);border-radius:6px;background:rgba(4,9,15,.92);color:var(--brand-300);font-size:12px;line-height:1.2;font-variant-numeric:tabular-nums;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s linear,translate .3s cubic-bezier(.22,1,.36,1)}
+#radar .rd-bt:focus-visible :is(.rd-mira,.rd-cor--fixa,.rd-ler),#radar .rd-bt[aria-expanded="true"] :is(.rd-mira,.rd-cor--fixa){opacity:1}
+#radar .rd-bt:focus-visible .rd-mira i,#radar .rd-bt[aria-expanded="true"] .rd-mira i{transform:none}
+#radar .rd-bt:focus-visible .rd-ler{translate:-50% 0}
+@media (hover:hover) and (pointer:fine){
+  #radar .rd-bt:hover :is(.rd-mira,.rd-cor--fixa,.rd-ler){opacity:1}
+  #radar .rd-bt:hover .rd-mira i{transform:none}
+  #radar .rd-bt:hover .rd-ler{translate:-50% 0}
+  #radar .rd-bt:hover .rd-quadro{transform:translateY(-4px)}
+}
+
+/* ---------- visor: a arte grande no centro do escopo, com o cadastro ao lado (lado a lado também no celular) ---------- */
+#radar .rd-visor{position:absolute;inset:auto;left:50%;top:50%;translate:-50% -50%;z-index:6;box-sizing:border-box;width:min(94%,700px);max-height:94%;margin:0;padding:clamp(10px,2.4cqi,22px);border:1px solid rgba(130,197,255,.32);border-radius:16px;background:rgba(4,9,15,.95);color:var(--ink,#eaf2fb);box-shadow:0 30px 80px -30px rgba(0,0,0,.95),0 0 0 1px rgba(4,9,15,.6),0 0 60px -20px rgba(75,163,240,.45);overflow:auto;overscroll-behavior:contain}
+#radar .rd-visor[open]{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1fr);gap:clamp(10px,2.6cqi,24px);align-items:center}
+#radar .rd-visor__arte{position:relative;margin:4px}
+#radar .rd-visor__arte img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;border-radius:10px;background:#040b14}
+#radar .rd-mira--visor{opacity:1}
+#radar .rd-mira--visor i{transform:none}
+#radar .rd-visor__info{min-width:0;display:grid;gap:clamp(8px,1.6cqi,14px);padding-right:clamp(30px,4cqi,40px)}
+#radar .rd-visor__ler{margin:0;color:var(--brand-300);font-size:clamp(12px,2cqi,14px);line-height:1.3;font-variant-numeric:tabular-nums}
+#radar .rd-visor__t{margin:0;font-size:clamp(15px,3.4cqi,26px);line-height:1.2;font-weight:700;letter-spacing:-.01em;text-wrap:balance}
+#radar .rd-visor__acoes{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+#radar .rd-visor .btn{width:100%;min-height:44px;justify-content:center;padding-inline:12px;font-size:clamp(13px,2.2cqi,15px)}
+#radar .rd-visor__fechar{all:unset;box-sizing:border-box;position:absolute;top:6px;right:6px;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;color:var(--muted);cursor:pointer}
+#radar .rd-visor__fechar svg{width:20px;height:20px}
+#radar .rd-visor__fechar:focus-visible{outline:2px solid var(--brand-400);outline-offset:-4px}
+@media (hover:hover) and (pointer:fine){#radar .rd-visor__fechar:hover{color:#fff;background:rgba(130,197,255,.1)}}
+@media (prefers-reduced-motion:no-preference){
+  #radar .rd-visor[open]{animation:rd-visor-abre .32s cubic-bezier(.22,1,.36,1) both}
+}
+@keyframes rd-visor-abre{from{opacity:0;scale:.94}to{opacity:1;scale:1}}
+#radar .rd-legenda{position:relative;z-index:4;max-width:62ch;margin:clamp(14px,2vw,22px) auto 0;color:var(--muted);font-size:13px;line-height:1.5;text-align:center}
+
+/* ---------- celular: a mesma tela de radar, com etiqueta curta e letras menores ---------- */
+@media (max-width:600px){
+  #radar .rd-quadro{border-radius:8px 8px 0 0}
+  #radar .rd-et{gap:4px;height:24px;padding:0 6px;border-radius:0 0 8px 8px;font-size:11px}
+  #radar .rd-et__t{display:none}
+  #radar .rd-et__ponto{width:5px;height:5px}
+  #radar .rd-mira{inset:-4px}
+  #radar .rd-mira i{width:10px;height:10px}
+  #radar .rd-grau--l,#radar .rd-grau--o{display:none}
+  #radar .rd-grau,#radar .rd-tf{font-size:10px;padding:1px 4px}
+  #radar .rd-q{font-size:10px;letter-spacing:.02em}
+  #radar .rd-q::before{width:5px;height:5px;margin-right:4px}
+  #radar .rd-leitura{font-size:12.5px;gap:4px 12px}
+  #radar .rd-leitura__b{padding-left:12px}
+  #radar .rd-fita{gap:10px;height:38px;font-size:12px}
+  #radar .rd-fita__it{padding-right:22px}
+  #radar .rd-legenda{font-size:12.5px}
+  /* a leitura do alvo encosta no lado do centro: nos alvos da borda, centrada, ela passava 1px da tela em 390 */
+  #radar .rd-it--o .rd-ler{left:0;translate:0 4px}
+  #radar .rd-it--l .rd-ler{left:auto;right:0;translate:0 4px}
+  #radar .rd-it .rd-bt:is(:focus-visible,:hover) .rd-ler{translate:0 0}
+}
+
+/* ---------- repouso, varredura e aquisição (só com movimento) ---------- */
+@media (prefers-reduced-motion:no-preference){
+  /* com o script, a arte descansa como eco; a cor cheia só aparece quando o feixe passa */
+  html.v5-js #radar .rd-cor:not(.rd-cor--fixa){opacity:0}
+  /* varredura contínua: o feixe chega no ângulo do alvo em --rd-atraso; acende cheio e esmaece com rastro.
+     Antes da 1ª passada (fill backwards) o alvo fica aceso: é o "adquirido" que a rolagem deixou. */
+  html.v5-js #radar .rd-vivo .rd-cor:not(.rd-cor--fixa){animation:rd-acende var(--rd-p) linear var(--rd-atraso) infinite both}
+  html.v5-js #radar .rd-vivo .rd-mira:not(.rd-mira--visor){animation:rd-trava var(--rd-p) linear var(--rd-atraso) infinite}
+  html.v5-js #radar .rd-parado :is(.rd-cor,.rd-mira){animation-play-state:paused}
+  html.v5-js #radar .rd-bt:is(:hover,:focus-visible,[aria-expanded="true"]) .rd-mira{animation:none;opacity:1}
+}
+@keyframes rd-acende{0%,3%{opacity:1}48%,100%{opacity:0}}
+
+/* aquisição pela rolagem: a 1ª volta do feixe anda com a página; cada alvo acende quando o feixe chega no seu
+   ângulo (12% + 38% × fração da volta) e o contador sobe um por um. Termina com o centro do escopo no meio da tela,
+   onde o script liga a varredura contínua (.rd-vivo). Longe da tela (.rd-longe, posta pelo script com uma tela de folga) elas saem, para não manter camadas do compositor vivas na página inteira. */
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    html.v5-js #radar .rd-campo:not(.rd-vivo):not(.rd-longe) .rd-feixe::after{animation:rd-aq-gira linear both;animation-timeline:--rd-aq;animation-range:cover 12% cover 50%}
+    html.v5-js #radar .rd-campo:not(.rd-vivo):not(.rd-longe) .rd-cor:not(.rd-cor--fixa){animation:rd-aq-acende linear both;animation-timeline:--rd-aq;animation-range:cover calc(12% + 38% * var(--rd-f)) cover calc(14% + 38% * var(--rd-f))}
+    html.v5-js #radar .rd-campo:not(.rd-vivo):not(.rd-longe) .rd-ping{animation:rd-aq-ping linear both;animation-timeline:--rd-aq;animation-range:cover calc(12% + 38% * var(--rd-f)) cover calc(19% + 38% * var(--rd-f))}
+    html.v5-js #radar .rd-campo:not(.rd-vivo):not(.rd-longe) .rd-conta{animation:rd-aq-conta linear both;animation-timeline:--rd-aq;animation-range:cover 12% cover 50%}
+    html.v5-js #radar .rd-conta{counter-reset:rdn var(--rd-n)}
+    html.v5-js #radar .rd-conta__n{display:none}
+    html.v5-js #radar .rd-conta::before{content:counter(rdn)}
+    html.v5-js #radar .rd-vivo .rd-conta{--rd-n:6}
+  }
+}
+@keyframes rd-aq-gira{0%{opacity:1;transform:rotate(0deg)}96%{opacity:1}100%{opacity:1;transform:rotate(360deg)}}
+@keyframes rd-aq-acende{from{opacity:0}to{opacity:1}}
+@keyframes rd-aq-ping{0%{transform:scale(.18);opacity:.95}100%{transform:scale(1.55);opacity:0}}
+/* passos do contador nas frações ordenadas da volta: .089 .206 .403 .606 .794 .911 */
+@keyframes rd-aq-conta{0%,8.8%{--rd-n:0}8.9%,20.5%{--rd-n:1}20.6%,40.2%{--rd-n:2}40.3%,60.5%{--rd-n:3}60.6%,79.3%{--rd-n:4}79.4%,91%{--rd-n:5}91.1%,100%{--rd-n:6}}
+
+@media print{#radar .rd-feixe,#radar .rd-visor{display:none}}

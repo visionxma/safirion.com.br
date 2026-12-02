@@ -1,0 +1,36 @@
+/* Safirion: camada GSAP da home pt (lp-gsap.js). Só estiliza as peças que o script injeta; nada aqui esconde conteúdo
+   antes do script rodar. Sem GSAP (falha de rede) nenhuma destas peças existe e a página fica como está. */
+
+/* barra de leitura: 2px no topo, enche com a rolagem (ScrollTimeline, no compositor) */
+.lpg-barra{position:fixed;left:0;right:0;top:0;height:2px;z-index:90;pointer-events:none;transform-origin:0 50%;
+  transform:scaleX(0);background:linear-gradient(90deg,var(--brand,#1fb6ff),#7ad7ff 60%,#fff)}
+
+/* costura de luz entre seções: camada de altura zero entre duas seções, com uma linha que se desenha do centro para
+   as bordas quando a seção de baixo chega (scaleX por linha do tempo de vista, a ViewTimeline, no compositor; a linha
+   se apaga antes das bordas, nunca vira caixa) */
+.lpg-costura{position:relative;height:0;pointer-events:none;z-index:2}
+.lpg-costura>i{position:absolute;left:0;right:0;top:-.5px;height:1px;transform:scaleX(0);
+  background:linear-gradient(90deg,transparent,rgba(31,182,255,0) 8%,rgba(31,182,255,.55) 35%,rgba(170,228,255,.9) 50%,
+  rgba(31,182,255,.55) 65%,rgba(31,182,255,0) 92%,transparent)}
+.lpg-costura>b{position:absolute;left:50%;top:-1.5px;width:6px;height:3px;margin-left:-3px;border-radius:3px;opacity:0;
+  background:#bfe9ff;box-shadow:0 0 10px 2px rgba(31,182,255,.55)}
+
+/* frases do lead reveladas por linha: a máscara do SplitText recorta sem tirar da rolagem */
+.lpg-linha-mask{padding-bottom:.08em;margin-bottom:-.08em}
+
+/* números do topo: contam sem a linha mudar de largura */
+.lpg-num{display:inline-block;font-variant-numeric:tabular-nums;text-align:left;white-space:nowrap}
+
+/* cartões com cursor fino: luz que segue o ponteiro (só a peça injetada repinta) e inclinação pela propriedade
+   individual `rotate`, que compõe com o `transform` da camada v5 sem disputar com ele */
+@media (hover:hover) and (pointer:fine){
+  .lpg-persp{perspective:1100px}
+  .lpg-luzpai{position:relative}
+  .lpg-luz{position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s cubic-bezier(.22,1,.36,1);
+    background:radial-gradient(260px circle at var(--lx,50%) var(--ly,50%),rgba(31,182,255,.16),rgba(31,182,255,.05) 45%,transparent 70%)}
+  .lpg-luzpai:hover>.lpg-luz{opacity:1}
+}
+/* menos movimento: as costuras nem nascem (o script só as cria com movimento); a luz do cursor some */
+@media (prefers-reduced-motion:reduce){
+  .lpg-luz{display:none}
+}
