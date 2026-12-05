@@ -751,3 +751,41 @@ strong,b{font-weight:600;color:var(--ink-strong)}
   .hero__acts .btn{flex:1 1 100%}
   .ft__cols{grid-template-columns:1fr}
 }
+
+/* ===== INICIO PISO DE LETRA (gerado por aplicar-piso-chassi-antigo.sh) ===== */
+/* PISO DE LETRA DO CHASSI ANTIGO — safirion.com.br e safiron.net (30/10/2026)
+
+   Este arquivo é o PONTO SÓ do piso de letra nessas duas homes: as 17 cópias de
+   cada uma (idiomas em subpasta) carregam `assets/css/styles.css` por último, e
+   o script `aplicar-piso-chassi-antigo.sh` anexa este bloco ali e troca a versão
+   no endereço. Regra do Victor (doutrina, "letra de monitor"): nenhum texto de
+   conteúdo abaixo de 13px — o que era 12–13 vira 14, o que era menor vira 13,
+   e texto todo em MAIÚSCULAS tem piso de 13. O piso entra num ponto só do
+   sistema, nunca tela a tela.
+
+   Cada seletor abaixo foi MEDIDO no navegador em 390 e 1440px
+   (`~/.jarvis/design-engine/medir-piso.mjs`) e tem o alcance conferido: nenhum
+   bate em mais elementos do que os listados. O valor antigo está no comentário. */
+
+/* faixa rolante do topo: 12px em 390, 13px em 1440 — fica 13 em toda largura */
+div.ticker a.ticker__link span.ticker__msg{font-size:13px}               /* era 12 / 13 */
+
+/* LOGIN e CRIAR CONTA do cabeçalho: maiúsculas, piso de 13. Fica no piso (e não
+   em 14) porque os dois botões dividem a linha com a marca em 390px. */
+div.hdr__in div.hdr__side a.btn{font-size:13px}                          /* era 12 / 13,5 */
+
+/* rótulo dos 4 números da hero (ATIVOS, SEGURANÇA...): maiúsculas com rastreio */
+dl.hero__stats div.hero__stat dt{font-size:14px}                         /* era 12,5 */
+
+/* título de coluna do rodapé (PLATAFORMA, CONTA, LEGAL) */
+nav.ft__cols div.ft__col h3{font-size:14px}                              /* era 12 */
+
+/* linha de direitos autorais do rodapé */
+footer.ft div.ft__copy span{font-size:14px}                              /* era 12,8 */
+
+/* seletor de idioma do cabeçalho ("pt") */
+details.lng summary span{font-size:14px}                                 /* era 12,5 */
+
+/* selo "Promoção" do popup — era o menor da página, vai para o piso */
+div.pp__cx div.pp__fig span.pp__selo{font-size:13px}                     /* era 10,5 */
+/* ===== FIM PISO DE LETRA ===== */
