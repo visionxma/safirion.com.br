@@ -1,2 +1,5 @@
 .DS_Store
 Thumbs.db
+
+# Anotação não vai ao repositório (pedido do Victor, 13/12/2026)
+*.md
