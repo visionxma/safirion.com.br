@@ -12,20 +12,20 @@
     "Einloggen"
   ],
   "ticker": [
-    "Eröffnen Sie Ihr Konto in wenigen Minuten und beginnen Sie zu handeln.",
-    "Handeln Sie <b>über 130 Assets</b> – einfach und unkompliziert.",
-    "Sicherheit mit <b>2FA</b> und fortschrittlicher Verschlüsselung.",
-    "Professioneller, persönlicher Support – immer wenn Sie ihn brauchen."
+    "<b>Informations- und Affiliate-Portal</b> zu Safirion.",
+    "Die Registrierung erfolgt auf der Plattform selbst.",
+    "Die Plattform nennt <b>über 130 Assets</b> für den Handel.",
+    "Das Konto bietet laut Broker <b>2FA</b>."
   ],
   "popup": {
     "selo": "Aktion",
     "fechar": "Schließen",
     "tit": "Risikofreier Trade über US$ 10",
     "p1": "Verwenden Sie bei Ihrer Einzahlung den Aktionscode <strong>RISKFREE10</strong>, um einen risikofreien Trade zu erhalten.",
-    "p2": "Endet Ihr nächster echter Optionshandel mit einem Verlust, erstatten wir Ihnen bis zu US$ 10 Ihres Einsatzes.",
+    "p2": "Endet Ihr nächster echter Optionshandel mit einem Verlust, erstattet der Broker bis zu US$ 10 Ihres Einsatzes.",
     "nota": "Der erste nach der Aktivierung eröffnete Trade gilt als risikofrei.",
     "btn": "Konto eröffnen",
-    "mini": "Es gelten die Aktionsbedingungen. Der Handel mit Hebelprodukten birgt ein Verlustrisiko.",
+    "mini": "Aktion des Brokers. Dies ist ein Affiliate-Portal. Es gelten die Aktionsbedingungen. Der Handel mit Hebelprodukten birgt ein Verlustrisiko.",
     "conta": "Schon ein Konto?",
     "entrar": "Anmelden"
   }

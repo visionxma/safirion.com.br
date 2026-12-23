@@ -12,19 +12,19 @@
     "Faça login"
   ],
   "ticker": [
-    "Crie sua conta em poucos minutos e comece a operar.",
-    "Trabalhe com <b>+de 130 ativos</b> de forma simples e fácil.",
-    "Segurança com <b>2FA</b> e criptografia avançada.",
-    "Suporte profissional e humanizado, quando você precisar."
+    "<b>Portal informativo e afiliado</b> da Safirion.",
+    "O cadastro é feito no ambiente da plataforma.",
+    "A plataforma informa <b>+de 130 ativos</b> para operar.",
+    "A conta tem <b>2FA</b>, segundo a corretora."
   ],
   "popup": {
     "selo": "Promoção",
     "fechar": "Fechar",
     "tit": "Negociação sem risco de US$ 10",
     "p1": "Use o código promocional <strong>RISKFREE10</strong> ao depositar para obter uma negociação sem risco.",
-    "p2": "Se sua próxima negociação real de Opções resultar em perda, reembolsamos até US$ 10 do seu investimento.",
+    "p2": "Se a sua próxima operação real em Opções resultar em perda, a corretora reembolsa até US$ 10 do seu investimento.",
     "nota": "A primeira negociação aberta após a ativação será considerada livre de risco.",
     "btn": "Criar conta",
-    "mini": "Sujeito às condições da promoção. Operar produtos alavancados envolve risco de perda."
+    "mini": "Promoção da corretora. Este é um portal afiliado. Sujeito às condições da promoção. Operar produtos alavancados envolve risco de perda."
   }
 }

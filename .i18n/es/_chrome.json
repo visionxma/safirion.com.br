@@ -12,20 +12,20 @@
     "Inicia sesión"
   ],
   "ticker": [
-    "Crea tu cuenta en pocos minutos y empieza a operar.",
-    "Opera con <b>más de 130 activos</b> de forma simple y fácil.",
-    "Seguridad con <b>2FA</b> y cifrado avanzado.",
-    "Soporte profesional y humano, cuando lo necesites."
+    "<b>Portal informativo y afiliado</b> de Safirion.",
+    "El registro se hace en el entorno de la plataforma.",
+    "La plataforma informa <b>más de 130 activos</b> para operar.",
+    "La cuenta tiene <b>2FA</b>, según el bróker."
   ],
   "popup": {
     "selo": "Promoción",
     "fechar": "Cerrar",
     "tit": "Operación sin riesgo de US$ 10",
     "p1": "Usa el código promocional <strong>RISKFREE10</strong> al depositar para obtener una operación sin riesgo.",
-    "p2": "Si tu próxima operación real de Opciones resulta en pérdida, reembolsamos hasta US$ 10 de tu inversión.",
+    "p2": "Si tu próxima operación real de Opciones resulta en pérdida, el bróker reembolsa hasta US$ 10 de tu inversión.",
     "nota": "La primera operación abierta tras la activación se considera libre de riesgo.",
     "btn": "Crear cuenta",
-    "mini": "Sujeto a las condiciones de la promoción. Operar productos apalancados implica riesgo de pérdida.",
+    "mini": "Promoción del bróker. Este es un portal afiliado. Sujeto a las condiciones de la promoción. Operar productos apalancados implica riesgo de pérdida.",
     "conta": "¿Ya tienes cuenta?",
     "entrar": "Entrar"
   }

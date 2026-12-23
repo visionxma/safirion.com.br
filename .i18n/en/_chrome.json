@@ -12,20 +12,20 @@
     "Log in"
   ],
   "ticker": [
-    "Create your account in a few minutes and start trading.",
-    "Trade <b>130+ assets</b> simply and easily.",
-    "Security with <b>2FA</b> and advanced encryption.",
-    "Professional, personal support whenever you need it."
+    "<b>Informational affiliate portal</b> about Safirion.",
+    "Registration takes place on the platform.",
+    "The platform lists <b>130+ assets</b> to trade.",
+    "Accounts have <b>2FA</b>, according to the broker."
   ],
   "popup": {
     "selo": "Promotion",
     "fechar": "Close",
     "tit": "Risk-free trade of US$ 10",
     "p1": "Use promo code <strong>RISKFREE10</strong> when you deposit to get a risk-free trade.",
-    "p2": "If your next real Options trade results in a loss, we refund up to US$ 10 of your investment.",
+    "p2": "If your next real Options trade results in a loss, the broker refunds up to US$ 10 of your investment.",
     "nota": "The first trade opened after activation is considered risk-free.",
     "btn": "Create account",
-    "mini": "Subject to the promotion terms. Trading leveraged products involves risk of loss.",
+    "mini": "Promotion offered by the broker. This is an affiliate portal. Subject to the promotion terms. Trading leveraged products involves risk of loss.",
     "conta": "Already have an account?",
     "entrar": "Log in"
   }

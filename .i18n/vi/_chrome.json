@@ -12,20 +12,20 @@
     "Đăng nhập"
   ],
   "ticker": [
-    "Mở tài khoản chỉ trong vài phút và bắt đầu giao dịch.",
-    "Giao dịch <b>hơn 130 tài sản</b> một cách đơn giản và dễ dàng.",
-    "Bảo mật với <b>2FA</b> và mã hóa nâng cao.",
-    "Hỗ trợ chuyên nghiệp và tận tâm, bất cứ khi nào bạn cần."
+    "<b>Cổng thông tin liên kết</b> về Safirion.",
+    "Việc đăng ký được thực hiện trên chính nền tảng.",
+    "Nền tảng cho biết có <b>hơn 130 tài sản</b> để giao dịch.",
+    "Tài khoản có <b>2FA</b>, theo thông tin từ sàn."
   ],
   "popup": {
     "selo": "Khuyến mãi",
     "fechar": "Đóng",
     "tit": "Giao dịch không rủi ro trị giá US$ 10",
     "p1": "Dùng mã khuyến mãi <strong>RISKFREE10</strong> khi nạp tiền để nhận một giao dịch không rủi ro.",
-    "p2": "Nếu giao dịch Quyền chọn thật tiếp theo của bạn thua lỗ, chúng tôi sẽ hoàn lại tối đa US$ 10 từ khoản đầu tư của bạn.",
+    "p2": "Nếu giao dịch Quyền chọn thật tiếp theo của bạn thua lỗ, sàn sẽ hoàn lại tối đa US$ 10 từ khoản đầu tư của bạn.",
     "nota": "Giao dịch đầu tiên được mở sau khi kích hoạt sẽ được coi là không rủi ro.",
     "btn": "Mở tài khoản",
-    "mini": "Áp dụng theo điều kiện của chương trình khuyến mãi. Giao dịch các sản phẩm có đòn bẩy tiềm ẩn rủi ro thua lỗ.",
+    "mini": "Khuyến mãi của sàn. Trang này là cổng thông tin liên kết. Áp dụng theo điều kiện của chương trình khuyến mãi. Giao dịch các sản phẩm có đòn bẩy tiềm ẩn rủi ro thua lỗ.",
     "conta": "Đã có tài khoản?",
     "entrar": "Đăng nhập"
   }

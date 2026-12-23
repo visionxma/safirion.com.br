@@ -12,20 +12,20 @@
     "Giriş yapın"
   ],
   "ticker": [
-    "Hesabınızı birkaç dakikada oluşturun ve işlem yapmaya başlayın.",
-    "<b>130’dan fazla varlıkla</b> basit ve kolay şekilde işlem yapın.",
-    "<b>2FA</b> ve gelişmiş şifrelemeyle güvenlik.",
-    "İhtiyaç duyduğunuz her an profesyonel ve insan odaklı destek."
+    "Safirion hakkında <b>bilgilendirme ve ortaklık portalı</b>.",
+    "Kayıt, platformun kendi ortamında yapılır.",
+    "Platform, işlem için <b>130’dan fazla varlık</b> bildiriyor.",
+    "Aracı kuruma göre hesapta <b>2FA</b> var."
   ],
   "popup": {
     "selo": "Kampanya",
     "fechar": "Kapat",
     "tit": "US$ 10 değerinde risksiz işlem",
     "p1": "Risksiz bir işlem elde etmek için para yatırırken <strong>RISKFREE10</strong> promosyon kodunu kullanın.",
-    "p2": "Bir sonraki gerçek Opsiyon işleminiz zararla sonuçlanırsa, yatırımınızın US$ 10’a kadar olan kısmını iade ediyoruz.",
+    "p2": "Bir sonraki gerçek Opsiyon işleminiz zararla sonuçlanırsa aracı kurum, yatırımınızın US$ 10’a kadar olan kısmını iade eder.",
     "nota": "Etkinleştirmeden sonra açılan ilk işlem risksiz sayılır.",
     "btn": "Hesap oluştur",
-    "mini": "Kampanya koşullarına tabidir. Kaldıraçlı ürünlerle işlem yapmak zarar riski içerir.",
+    "mini": "Aracı kurumun kampanyasıdır. Bu site bir ortaklık portalıdır. Kampanya koşullarına tabidir. Kaldıraçlı ürünlerle işlem yapmak zarar riski içerir.",
     "conta": "Zaten hesabın var mı?",
     "entrar": "Giriş yap"
   }
