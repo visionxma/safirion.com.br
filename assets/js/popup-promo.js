@@ -29,11 +29,11 @@
       selo: "Promoção", fechar: "Fechar",
       tit: "Negociação sem risco de US$ 10",
       p1: 'Use o código promocional <strong>RISKFREE10</strong> ao depositar para obter uma negociação sem risco.',
-      p2: "Se sua próxima negociação real de Opções resultar em perda, reembolsamos até US$ 10 do seu investimento.",
+      p2: "Se sua próxima negociação real de Opções resultar em perda, a corretora reembolsa até US$ 10 do seu investimento.",
       nota: "A primeira negociação aberta após a ativação será considerada livre de risco.",
       btn: "Criar conta",
       conta: "Já tem conta?", entrar: "Entrar",
-      mini: "Sujeito às condições da promoção. Operar produtos alavancados envolve risco de perda."
+      mini: "Promoção da corretora, sujeita às condições dela. Este é um portal afiliado. Operar produtos alavancados envolve risco de perda."
     },
     en: {
       selo: "Promotion", fechar: "Close",
