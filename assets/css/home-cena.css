@@ -2,6 +2,10 @@
    1. primeira tela: três planos (mapa, touro, aparelho) com inércia, brilho na tela e a luz do casco;
    2. o fio de luz que desce pela página; 3. cenas juntadas por intenção (abas); 4. o fim com o touro.
    Nada aqui depende do texto: as homes de idioma usam o mesmo arquivo. */
+/* não herdadas: mexer nelas recalcula só os quatro planos, nunca a árvore da primeira tela */
+@property --hx{syntax:"<number>";inherits:false;initial-value:0}
+@property --hy{syntax:"<number>";inherits:false;initial-value:0}
+@property --hr{syntax:"<number>";inherits:false;initial-value:0}
 #topo{--hx:0;--hy:0;--hr:0}
 
 /* ===== 1. PRIMEIRA TELA ===== */
@@ -20,7 +24,7 @@
   background:linear-gradient(90deg,transparent,rgb(200 232 255 / .3) 45%,rgb(255 255 255 / .42) 52%,transparent);
   transform:translateX(-140%) skewX(-18deg)}
 .hc-vidro::before{animation:hc-varre 6.5s 1.1s cubic-bezier(.45,.05,.3,1) infinite}
-.hc-vidro::after{width:52%;opacity:.55;background:linear-gradient(90deg,transparent,rgb(160 214 255 / .26),transparent);
+.hc-vidro::after{--hx:inherit;width:52%;opacity:.55;background:linear-gradient(90deg,transparent,rgb(160 214 255 / .26),transparent);
   transform:translateX(calc(48% + var(--hx)*110%)) skewX(-18deg)}
 @keyframes hc-varre{0%{transform:translateX(-140%) skewX(-18deg)}38%,100%{transform:translateX(340%) skewX(-18deg)}}
 
@@ -109,7 +113,6 @@ main>section>.wrap,.hc-grupo>*{position:relative;z-index:1}
   .hc-fio path{animation:hc-fio linear both;animation-timeline:--hc-fio;animation-range:entry 35% exit 25%}
 }
 @keyframes hc-fio{to{stroke-dashoffset:0}}
-main .eyebrow{transition:color .5s,text-shadow .5s}
 main .eyebrow.hc-aceso{color:var(--brand-300);text-shadow:0 0 18px rgb(75 163 240 / .75)}
 @media (prefers-reduced-motion:reduce){.hc-fio path{animation:none;stroke-dashoffset:0}}
 
@@ -120,10 +123,11 @@ main .eyebrow.hc-aceso{color:var(--brand-300);text-shadow:0 0 18px rgb(75 163 24
 .hc-graf svg{display:block;width:100%;height:100%;overflow:visible}
 .hc-graf__grade{stroke:rgb(130 197 255 / .1);stroke-width:1}
 .hc-graf g[data-t]{opacity:0;transition:opacity .35s}
+/* uma revelação só para o grupo inteiro, da esquerda para a direita: 60 velas não custam 60 transições */
+.hc-graf g:is([data-t=velas],[data-t=barras]){clip-path:inset(-20px 100% -20px -20px);transition:opacity .35s,clip-path 1s cubic-bezier(.3,.1,.3,1)}
+.hc-graf.hc-viva g:is([data-t=velas],[data-t=barras]){clip-path:inset(-20px)}
 .hc-graf[data-tipo=velas] g[data-t=velas],.hc-graf[data-tipo=linha] g[data-t=linha],.hc-graf[data-tipo=barras] g[data-t=barras],.hc-graf[data-tipo=area] g[data-t=area]{opacity:1}
 .hc-graf .s{fill:var(--hc-sobe);stroke:var(--hc-sobe)}.hc-graf .d{fill:var(--hc-desce);stroke:var(--hc-desce)}
-.hc-graf .v{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);opacity:0;transition:transform .55s var(--hc-mola),opacity .3s;transition-delay:calc(var(--i)*16ms)}
-.hc-graf.hc-viva .v{transform:none;opacity:1}
 .hc-graf .l{fill:none;stroke:var(--brand-300);stroke-width:2.4;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.1s cubic-bezier(.4,0,.2,1)}
 .hc-graf.hc-viva .l{stroke-dashoffset:0}
 .hc-graf .a{stroke:none;transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(.2);opacity:0;transition:transform .8s var(--hc-mola),opacity .6s}
@@ -215,8 +219,7 @@ main .eyebrow.hc-aceso{color:var(--brand-300);text-shadow:0 0 18px rgb(75 163 24
 }
 
 /* ----- cadastro: os cinco passos avançam com a rolagem ----- */
-.hc-pronto .steps li{transition:opacity .45s}
-.hc-pronto .steps li::before{transition:background-color .45s,color .45s,box-shadow .45s,transform .45s var(--hc-mola)}
+.hc-pronto .steps li::before{transition:transform .45s var(--hc-mola)}
 .hc-pronto .steps li.hc-ok::before{background:var(--brand);color:#fff;box-shadow:0 0 0 5px rgb(35 137 230 / .2),0 0 22px rgb(75 163 240 / .7);transform:scale(1.06)}
 .hc-pronto .steps li::after{transform-origin:50% 0}
 @media (max-width:1024px){

@@ -10,14 +10,18 @@
   /* ===== 1. Primeira tela: três planos com inércia (mouse, dedo e rolagem) ===== */
   var topo = $('#topo');
   if (topo && !calmo.matches) (function () {
-    var alvo = { x: 0, y: 0, r: 0 }, at = { x: 0, y: 0, r: 0 }, vivo = 0, visto = true, volta;
+    var alvo = { x: 0, y: 0, r: 0 }, at = { x: 0, y: 0, r: 0 }, vivo = 0, visto = true, volta, rolou = false, alt = innerHeight, dito = {},
+      andam = $$('.cena-quadro .cena-arte,.cena-quadro .touro,.touro-palco,.hero__art>.hero__app', topo);
+    addEventListener('resize', function () { alt = innerHeight; }, { passive: true });
     function passo() {
       vivo = 0;
       var mexe = false;
+      if (rolou) { rolou = false; alvo.r = Math.min(1, scrollY / alt); }
       ['x', 'y', 'r'].forEach(function (k) {
         var f = alvo[k] - at[k];
         if (Math.abs(f) > 0.0015) { at[k] += f * (k === 'r' ? 0.16 : 0.075); mexe = true; } else at[k] = alvo[k];
-        topo.style.setProperty('--h' + k, at[k].toFixed(4));
+        var q = at[k].toFixed(3); /* grava só nos planos que andam, e só quando o valor mudou */
+        if (dito[k] !== q) { dito[k] = q; andam.forEach(function (e) { e.style.setProperty('--h' + k, q); }); }
       });
       if (mexe && visto) vivo = requestAnimationFrame(passo);
     }
@@ -31,8 +35,8 @@
     topo.addEventListener('pointerleave', function () { alvo.x = alvo.y = 0; acorda(); }, { passive: true });
     topo.addEventListener('touchmove', function (e) { var t = e.touches[0]; mira(t.clientX, t.clientY); clearTimeout(volta); }, { passive: true });
     topo.addEventListener('touchend', function () { volta = setTimeout(function () { alvo.x = alvo.y = 0; acorda(); }, 500); }, { passive: true });
-    addEventListener('scroll', function () { if (visto) { alvo.r = Math.min(1, scrollY / innerHeight); acorda(); } }, { passive: true });
-    new IntersectionObserver(function (v) { visto = v[0].isIntersecting; if (visto) acorda(); }).observe(topo);
+    addEventListener('scroll', function () { if (visto) { rolou = true; acorda(); } }, { passive: true });
+    new IntersectionObserver(function (v) { visto = v[0].isIntersecting; if (visto) { rolou = true; acorda(); } }).observe(topo);
     /* chegada: a cena entra pela direita e assenta (quem não toca também vê a profundidade) */
     at.x = 0.7; at.y = -0.35; acorda();
 
@@ -98,8 +102,8 @@
       var velas = '', barras = '', lin = ''; pontos = [];
       serie.forEach(function (o, k) {
         var x = (k + 0.5) * p, c = o.f >= o.a ? 's' : 'd', w = Math.max(3, p * 0.56), t = y(Math.max(o.a, o.f)), b = Math.max(2, Math.abs(y(o.a) - y(o.f)));
-        velas += '<g class="v ' + c + '" style="--i:' + k + '"><path d="M' + f(x) + ' ' + f(y(o.x)) + 'V' + f(y(o.m)) + '" stroke-width="1.4"/><rect stroke="none" x="' + f(x - w / 2) + '" y="' + f(t) + '" width="' + f(w) + '" height="' + f(b) + '" rx="1.5"/></g>';
-        barras += '<g class="v ' + c + '" style="--i:' + k + '"><path fill="none" stroke-width="2" d="M' + f(x) + ' ' + f(y(o.x)) + 'V' + f(y(o.m)) + 'M' + f(x - w / 2) + ' ' + f(y(o.a)) + 'H' + f(x) + 'M' + f(x) + ' ' + f(y(o.f)) + 'H' + f(x + w / 2) + '"/></g>';
+        velas += '<g class="v ' + c + '"><path d="M' + f(x) + ' ' + f(y(o.x)) + 'V' + f(y(o.m)) + '" stroke-width="1.4"/><rect stroke="none" x="' + f(x - w / 2) + '" y="' + f(t) + '" width="' + f(w) + '" height="' + f(b) + '" rx="1.5"/></g>';
+        barras += '<g class="v ' + c + '"><path fill="none" stroke-width="2" d="M' + f(x) + ' ' + f(y(o.x)) + 'V' + f(y(o.m)) + 'M' + f(x - w / 2) + ' ' + f(y(o.a)) + 'H' + f(x) + 'M' + f(x) + ' ' + f(y(o.f)) + 'H' + f(x + w / 2) + '"/></g>';
         lin += (k ? 'L' : 'M') + f(x) + ' ' + f(y(o.f)); pontos.push([x, y(o.f)]);
       });
       var fecha = lin + 'V' + A + 'H' + f(p / 2) + 'Z';
@@ -247,16 +251,17 @@
   /* ===== 7. Voltar ao topo: cede a vez a tudo o que se toca ===== */
   var subir = d.getElementById('top');
   if (subir) {
-    var pousa = 0, estreita = matchMedia('(max-width:1024px)'), TOCA = 'a[href],button,input,select,textarea,summary,label,[role=button],[role=tab]';
+    var pousa = 0, cede = false, largo = matchMedia('(max-width:1024px)'), estreita = largo.matches, TOCA = 'a[href],button,input,select,textarea,summary,label,[role=button],[role=tab]';
     var confere = function () {
-      pousa = 0; subir.classList.add('hc-cede'); /* escondido, ele não entra na própria conta */
+      pousa = 0; if (!cede) subir.classList.add('hc-cede'); /* escondido, ele não entra na própria conta */
       var W = subir.offsetWidth, H = subir.offsetHeight, x = subir.offsetLeft, y = subir.offsetTop, cobre = false, i, j, e;
       for (i = 0; i < 3 && !cobre; i++) for (j = 0; j < 3 && !cobre; j++) {
         e = d.elementFromPoint(x + W * i / 2, y + H * j / 2); cobre = !!(e && e.closest(TOCA) && !subir.contains(e));
       }
-      subir.classList.toggle('hc-cede', cobre);
+      cede = cobre; if (!cobre) subir.classList.remove('hc-cede');
     };
-    var agenda = function () { if (estreita.matches && !pousa) subir.classList.add('hc-cede'); clearTimeout(pousa); pousa = setTimeout(confere, 160); };
+    var agenda = function () { if (estreita && !cede) { cede = true; subir.classList.add('hc-cede'); } clearTimeout(pousa); pousa = setTimeout(confere, 160); };
+    largo.addEventListener('change', function () { estreita = largo.matches; });
     addEventListener('scroll', agenda, { passive: true }); addEventListener('resize', agenda); d.addEventListener('click', agenda);
   }
   var acende = new IntersectionObserver(function (v) { v.forEach(function (o) { o.target.classList.toggle('hc-aceso', o.isIntersecting); }); }, { rootMargin: '-8% 0px -38% 0px' });
