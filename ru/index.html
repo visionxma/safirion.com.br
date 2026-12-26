@@ -376,6 +376,7 @@
 }
 </script>
 <style>.ft__legal{border-top:1px solid var(--line-soft);padding-block:20px;color:var(--muted-2);font-size:13px;line-height:1.65}.ft__legal p{margin:0}.ft__legal p+p{margin-top:6px}</style>
+<link rel="stylesheet" href="/assets/css/home-cena.css?v=754c11f8">
 <link id="kv-cta-css" rel="stylesheet" href="/_ext/kv-cta.css?v=0b2a1199"><style id="kv-cta-site">/* molde Safirion Broker (safirion.com.br): ajustes do kv-cta (25/11/2026, medidos no kv-cta-medir) */
 /* par da hero: o LOGIN/plataforma (btn--lg, 17px de respiro + linha de 25px) dava 61px e esticava o kv-cta junto;
    o secundário acompanha a altura do botão (56 no computador, 52 no celular), sem mudar cor nem texto */
@@ -485,7 +486,7 @@
             <source data-src="/assets/video/touro-galope-1600.webm?v=deb5f019" type="video/webm" data-largura="1600">
             <source data-src="/assets/video/touro-galope-800.mp4?v=0654c9d1" type="video/mp4" data-largura="800">
             <source data-src="/assets/video/touro-galope-800.webm?v=68b82381" type="video/webm" data-largura="800">
-          </video>
+          </video><script>(function(v){if(Math.min(innerWidth,screen.width)>600)return;v.querySelectorAll("source").forEach(function(s){if(s.dataset.largura==="1600")s.remove();else{var c=s.cloneNode();c.dataset.largura="1600";v.appendChild(c)}})})(document.currentScript.previousElementSibling)</script>
           <span class="touro__brilho"></span>
           <canvas class="touro__efeitos"></canvas>
         </div>
@@ -520,10 +521,9 @@
         <p class="hero__claim">Используйте каждое движение <span class="az">рынка</span></p>
         <p class="hero__text">Узнайте, как работает платформа, потренируйтесь на демо-счёте с виртуальным балансом и активируйте реальный счёт с депозитом от <strong>US$ 10</strong>.</p>
         <div class="hero__acts">
-          <a class="btn btn--primary btn--lg kv-cta kv-cta--hero" href="https://trade.safirion.com/en/register?aff=836698&amp;aff_model=revenue&amp;afftrack=safirion.com.br/ru/"><span class="kv-cta__luz" aria-hidden="true"></span><span class="kv-cta__txt">Открыть счёт у брокера</span><span class="kv-cta__seta" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-          <a class="btn btn--ghost btn--lg" href="#o-que-e">Узнать о платформе</a>
+          <a class="btn btn--primary btn--lg kv-cta kv-cta--hero" href="https://trade.safirion.com/en/register?aff=836698&amp;aff_model=revenue&amp;afftrack=safirion.com.br/ru/"><span class="kv-cta__luz" aria-hidden="true"></span><span class="kv-cta__txt">Открыть счёт</span><span class="kv-cta__seta" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+          <a class="btn btn--ghost btn--lg hc-entrar" href="https://trade.safirion.com/pwa/oauth/login?aff=836698&amp;aff_model=revenue&amp;afftrack=safirion.com.br/ru/%23login&amp;aff_track=safirion.com.br/ru/%23login&amp;redirect_url=https%3A%2F%2Ftrade.safirion.com%2Ftraderoom">Войти</a>
         </div>
-        <p class="hero__afiliado" style="order:99;margin-top:16px;font-size:13px;line-height:1.5;color:var(--muted);max-width:46ch">Регистрация и вход в счёт выполняются на самой платформе.</p>
       </div>
 
       <div class="hero__art rv">
@@ -534,12 +534,12 @@
               <source data-src="/assets/video/touro-galope-1600.webm?v=deb5f019" type="video/webm" data-largura="1600">
               <source data-src="/assets/video/touro-galope-800.mp4?v=0654c9d1" type="video/mp4" data-largura="800">
               <source data-src="/assets/video/touro-galope-800.webm?v=68b82381" type="video/webm" data-largura="800">
-            </video>
+            </video><script>(function(v){if(Math.min(innerWidth,screen.width)>600)return;v.querySelectorAll("source").forEach(function(s){if(s.dataset.largura==="1600")s.remove();else{var c=s.cloneNode();c.dataset.largura="1600";v.appendChild(c)}})})(document.currentScript.previousElementSibling)</script>
             <span class="touro__brilho"></span>
             <canvas class="touro__efeitos"></canvas>
           </div>
         </div>
-        <img class="hero__app" src="/assets/img/app/safirion-app-celular-1400.webp?v=67e1f112" srcset="/assets/img/app/safirion-app-celular-800.webp?v=43298d4f 800w, /assets/img/app/safirion-app-celular-1400.webp?v=67e1f112 1400w" sizes="(orientation: portrait) 84vw, (max-width: 1024px) 60vw, 46vw" alt="Приложение Safirion на смартфоне: тренды дня и график в реальном времени" width="1400" height="677" fetchpriority="high" decoding="async">
+        <img class="hero__app" src="/assets/img/app/safirion-app-celular-1400.webp?v=67e1f112" srcset="/assets/img/app/safirion-app-celular-800.webp?v=43298d4f 800w, /assets/img/app/safirion-app-celular-1400.webp?v=67e1f112 1400w" sizes="(orientation: portrait) 84vw, (max-width: 1024px) 60vw, 46vw" alt="Приложение Safirion на смартфоне: тренды дня и график в реальном времени" width="1400" height="677" fetchpriority="high" decoding="async"><span class="hero__app hc-vidro" aria-hidden="true"></span>
       </div>
     </div>
 
@@ -551,6 +551,7 @@
         <div class="hero__stat"><dt>Поддержка</dt><dd>Живая<small>команда технических специалистов</small></dd></div>
       </dl>
     </div>
+    <div class="wrap hc-pe"><p class="hero__afiliado" style="order:99;margin-top:16px;font-size:13px;line-height:1.5;color:var(--muted);max-width:46ch">Регистрация и вход в счёт выполняются на самой платформе.</p><a class="hc-desce" href="#o-que-e">Узнать о платформе<i aria-hidden="true"></i></a></div>
   </section>
 
     <div class="marquee" aria-hidden="true">
@@ -582,7 +583,12 @@
     <div class="wrap">
       <div class="section-head section-head--center rv">
         <p class="eyebrow">Что предлагает Safirion</p>
-        <h2 class="h2" id="fer-titulo">Инструменты, которые есть <em>на платформе</em></h2>
+        <h2 class="h2" id="fer-titulo">Инструменты Safirion Broker <em>на платформе</em></h2>
+      </div>
+
+      <div class="hc-graf" data-hc-graf data-tipo="velas">
+        <div class="hc-graf__tela"></div>
+        <div class="hc-graf__pe"><div class="hc-troca" role="group" aria-label="Тип графика"><button type="button" data-t="velas" aria-pressed="true">Свечи</button><button type="button" data-t="linha" aria-pressed="false">Линия</button><button type="button" data-t="barras" aria-pressed="false">Бары</button><button type="button" data-t="area" aria-pressed="false">Область</button></div><p class="hc-graf__nota">Иллюстрация</p></div>
       </div>
 
       <div class="bento">
@@ -627,7 +633,8 @@
     </div>
   </section>
 
-    <section class="section section--clip" id="o-que-e" aria-labelledby="oq-titulo">
+  <div class="hc-grupo" id="hc-conheca" aria-label="Узнать о платформе"><div class="hc-paineis">
+  <section class="section section--clip" id="o-que-e" aria-labelledby="oq-titulo">
     <div class="wrap split split--bleed">
       <div class="split__txt rv">
         <p class="eyebrow">О платформе</p>
@@ -642,9 +649,10 @@
     </div>
   </section>
 
-    <section class="section section--alt" id="como-funciona" aria-labelledby="cf-titulo">
+  <section class="section section--alt" id="como-funciona" aria-labelledby="cf-titulo">
     <div class="aura" aria-hidden="true"></div>
     <div class="wrap" style="position:relative">
+      <img class="hc-fundo" src="/assets/img/fer/plataforma-janela-700.webp?v=4406efbf" srcset="/assets/img/fer/plataforma-janela-700.webp?v=4406efbf 700w, /assets/img/fer/plataforma-janela-1200.webp?v=515f02e8 1200w" sizes="(max-width:1024px) 280px, 50vw" alt="" width="1200" height="640" loading="lazy" decoding="async">
       <div class="section-head section-head--center rv">
         <p class="eyebrow">Как работает</p>
         <h2 class="h2" id="cf-titulo">Как работает <em>Safirion?</em></h2>
@@ -661,7 +669,7 @@
     </div>
   </section>
 
-    <section class="section section--clip" id="seguranca" aria-labelledby="sg-titulo">
+  <section class="section section--clip" id="seguranca" aria-labelledby="sg-titulo">
     <div class="wrap split split--rev split--bleed">
       <div class="split__txt rv">
         <p class="eyebrow">Безопасность</p>
@@ -676,9 +684,10 @@
     </div>
   </section>
 
-    <section class="section section--tight" id="por-que-escolher" aria-labelledby="pq-titulo">
+  <section class="section section--tight" id="por-que-escolher" aria-labelledby="pq-titulo">
     <div class="wrap">
       <div class="panel rv">
+        <img class="hc-fundo" src="/assets/img/fer/ativos-tablet-560.webp?v=b734c8cf" srcset="/assets/img/fer/ativos-tablet-560.webp?v=b734c8cf 560w, /assets/img/fer/ativos-tablet-900.webp?v=f77d8bf2 900w" sizes="(max-width:1024px) 280px, 50vw" alt="" width="900" height="716" loading="lazy" decoding="async">
         <div class="section-head section-head--center" style="margin-bottom:clamp(28px,3.4vw,42px)">
           <p class="eyebrow">Преимущества</p>
           <h2 class="h2" id="pq-titulo">Почему стоит узнать о <em>Safirion?</em></h2>
@@ -692,8 +701,10 @@
       </div>
     </div>
   </section>
+</div></div>
 
-    <section class="section section--clip" id="como-se-cadastrar" aria-labelledby="cc-titulo">
+  <div class="hc-grupo" id="hc-comece" aria-label="Начните здесь"><div class="hc-paineis">
+  <section class="section section--clip" id="como-se-cadastrar" aria-labelledby="cc-titulo">
     <div class="wrap split split--top split--bleed">
       <div class="split__txt rv">
         <p class="eyebrow">Регистрация</p>
@@ -719,8 +730,9 @@
       <div class="split__media rv"><img src="/assets/img/safirion-04-1368.webp?v=7c1e568a" srcset="/assets/img/safirion-04-800.webp?v=6ebac244 800w, /assets/img/safirion-04-1368.webp?v=7c1e568a 1368w" sizes="(max-width: 1024px) 100vw, 48vw" alt="safirion" width="1368" height="2052" loading="lazy" decoding="async"></div>
     </div>
   </section>
+</div></div>
 
-    <section class="section section--alt" id="recursos" aria-labelledby="rc-titulo">
+  <section class="section section--alt" id="recursos" aria-labelledby="rc-titulo">
     <div class="wrap">
       <div class="section-head section-head--center rv">
         <p class="eyebrow">Возможности</p>
@@ -786,7 +798,7 @@
     </div>
   </section>
 
-    <section class="section section--tight" id="app" aria-labelledby="app-titulo">
+  <section class="section section--tight" id="app" aria-labelledby="app-titulo">
     <div class="wrap">
       <div class="panel rv">
         <div class="panel-grid">
@@ -811,6 +823,7 @@
   </section>
 
     <section class="section cta" id="comece-agora" aria-labelledby="ca-titulo">
+    <picture class="hc-fim" aria-hidden="true"><source media="(max-width:1024px)" srcset="/assets/img/touro/touro-retrato-1100.webp?v=a13e2b5e"><img src="/assets/img/touro/touro-largo-1920.webp?v=b7617c80" srcset="/assets/img/touro/touro-largo-960.webp?v=80c67062 960w, /assets/img/touro/touro-largo-1920.webp?v=b7617c80 1920w" sizes="100vw" alt="" width="1920" height="640" loading="lazy" decoding="async"></picture>
     <div class="wrap cta__in rv">
       <div class="cta__mark" aria-hidden="true"><img src="/assets/icons/safirion-icon.svg?v=fc1d510b" alt="" width="36" height="36"></div>
       <h2 class="h2" id="ca-titulo">Начните <em>сейчас</em></h2>
@@ -936,7 +949,7 @@
 <div class="pia-faixa" role="region" aria-labelledby="pia-titulo" style="--pia-fonte:Mazzard,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,sans-serif;--pia-luz:35,137,230;--pia-fundo:#09121b;--pia-texto:#eef6ff;--pia-apoio:#b9c8da;--pia-tinta:185,200,218;--pia-acao:#0d63b0;--pia-raio:14px;--pia-larg:1200px;--pia-resp:32px">
   <div class="pia-w">
     <div class="pia-e">
-    <h2 class="pia-t" id="pia-titulo">Нужно второе мнение? Спросите ИИ</h2>
+    <h2 class="pia-t" id="pia-titulo">Нужно второе мнение о Safirion Broker? Спросите ИИ</h2>
     <p class="pia-q">Что такое Safirion Broker, как проходят регистрация и вход и есть ли у компании лицензия? Сравни данные safirion.com.br со списком Банка России и отзывами клиентов и приведи ссылки на источники.</p>
     <ul class="pia-l">
       <li><a class="pia-a" href="https://chatgpt.com/?q=%D0%A7%D1%82%D0%BE%20%D1%82%D0%B0%D0%BA%D0%BE%D0%B5%20Safirion%20Broker%2C%20%D0%BA%D0%B0%D0%BA%20%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B4%D1%8F%D1%82%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%B8%20%D0%B2%D1%85%D0%BE%D0%B4%20%D0%B8%20%D0%B5%D1%81%D1%82%D1%8C%20%D0%BB%D0%B8%20%D1%83%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8%20%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F%3F%20%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B8%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5%20safirion.com.br%20%D1%81%D0%BE%20%D1%81%D0%BF%D0%B8%D1%81%D0%BA%D0%BE%D0%BC%20%D0%91%D0%B0%D0%BD%D0%BA%D0%B0%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8%20%D0%B8%20%D0%BE%D1%82%D0%B7%D1%8B%D0%B2%D0%B0%D0%BC%D0%B8%20%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82%D0%BE%D0%B2%20%D0%B8%20%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D0%B4%D0%B8%20%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B8%20%D0%BD%D0%B0%20%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8." data-ia="chatgpt" data-base="https://chatgpt.com/?q=" target="_blank" rel="noopener nofollow" aria-label="Спросить ChatGPT (откроется в новой вкладке)" style="--c:16,163,127"><span class="pia-m"><svg class="pia-i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></svg><span>ChatGPT</span><svg class="pia-sai" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li>
@@ -1043,5 +1056,6 @@
 <script src="/assets/js/main.js?v=10" defer></script>
 <script src="/assets/js/popup-promo.js?v=7f558924" defer></script>
 <script src="/assets/js/touro-vivo.js?v=5" defer></script>
-<script id="kv-cta-js" src="/_ext/kv-cta.js?v=22467d10" data-dinamico=".pp__btn=&gt;popup" defer></script></body>
+<script id="kv-cta-js" src="/_ext/kv-cta.js?v=22467d10" data-dinamico=".pp__btn=&gt;popup" defer></script><script src="/assets/js/home-cena.js?v=294d98c5" defer></script>
+</body>
 </html>
