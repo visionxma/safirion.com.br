@@ -95,6 +95,7 @@
     f.addEventListener('submit', function (ev) {
       ev.preventDefault();
       var t = campo.value.trim(); if (!t) { campo.focus(); return; }
+      if (matchMedia('(hover:none)').matches) campo.blur(); // recolhe o teclado para a resposta aparecer
       carrega().then(function (j) {
         var rs = busca(j.ix, t);
         if (rs.length) return mostra(j, rs[0].x, rs.slice(1, 3).map(function (r) { return r.x; }));
