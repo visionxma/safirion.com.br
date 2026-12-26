@@ -91,6 +91,6 @@ html.p-foco .cheio{box-shadow:0 0 0 1px rgb(120 190 255/.6),0 0 130px rgb(35 137
 @keyframes p-brilho{from{background-position:100% 0}to{background-position:0 0}}
 @keyframes p-pulsa{from{opacity:.65}to{opacity:1}}
 @keyframes p-chega{from{transform:translateY(18px)}}
-@keyframes p-sobe{from{opacity:0;transform:translateY(22px)}}
+@keyframes p-sobe{from{transform:translateY(22px)}}
 @media (prefers-reduced-motion:reduce){.p-cena *,.p-san summary::after,.p-botao{transition:none}.p-mapa,.p-luz,.p-touro{translate:none}}
 @media (max-width:959px){.kvf .kvf__grid{grid-template-columns:repeat(2,var(--c1));gap:28px 16px}.kvf__grid>:first-child{grid-column:1/-1}}
