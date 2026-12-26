@@ -1,75 +1,130 @@
-/* ===== popup de promocao Safirion ===== */
-.pp{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;
- padding:20px;background:rgba(6,11,24,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
- opacity:0;transition:opacity .28s ease}
-.pp[data-aberto]{display:flex}
-.pp[data-visivel]{opacity:1}
-.pp__cx{position:relative;width:100%;max-width:940px;max-height:calc(100vh - 40px);overflow:auto;
- display:grid;grid-template-columns:1fr;background:var(--pp-bg,#0b1324);color:var(--pp-tx,#fff);
- border:1px solid var(--pp-bd,rgba(255,255,255,.12));border-radius:22px;
- box-shadow:0 30px 90px rgba(0,0,0,.55);transform:translateY(14px) scale(.985);
- transition:transform .32s cubic-bezier(.2,.8,.2,1)}
+/* ===== janela de promocao Safirion — v8 (26/12/2026) =====
+   Cartão no canto (600 px ou mais) e folha baixa (celular), de até 28% da altura: título, cupom que se copia, os dois
+   botões e o risco em uma linha; o resto do texto abre em Condições. Sem véu e sem travar a página: o que a pessoa
+   estava lendo continua à vista e continua rolando. Só transform e opacity se mexem.
+   Cores por variável (--pp-*), como antes, para o site ajustar sem reescrever. */
+.pp{position:fixed;z-index:9999;inset:auto 24px 24px auto;width:min(388px,calc(100vw - 48px));outline:0;
+ opacity:0;pointer-events:none;transition:opacity .24s ease}
+[dir=rtl] .pp{inset:auto auto 24px 24px}
+.pp[data-visivel]{opacity:1;pointer-events:auto}
+.pp__cx{position:relative;display:flex;flex-direction:column;max-height:calc(100vh - 48px);max-height:calc(100svh - 48px);
+ overflow:hidden;padding:20px 22px 18px;gap:12px;color:var(--pp-tx,#fff);background:var(--pp-bg,#0b1324);
+ background-image:radial-gradient(120% 60% at 50% 100%,rgba(35,137,230,.16),transparent 72%);
+ border:1px solid var(--pp-bd,rgba(150,205,255,.2));border-radius:24px;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 2px 6px rgba(0,4,16,.5),0 34px 80px -18px rgba(0,4,16,.9),0 0 60px -20px rgba(35,137,230,.5);
+ transform:translateY(28px) scale(.97);transform-origin:100% 100%;transition:transform .42s cubic-bezier(.22,1,.36,1)}
 .pp[data-visivel] .pp__cx{transform:none}
-@media(min-width:800px){.pp__cx{grid-template-columns:.85fr 1fr}}
-.pp__fig{position:relative;display:none;background:#060b18}
-@media(min-width:800px){.pp__fig{display:block}}
-.pp__fig img{width:100%;height:100%;object-fit:cover;object-position:50% 34%;display:block}
-.pp__selo{position:absolute;top:18px;left:18px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
- font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#fff;
- background:#1a72c8;padding:7px 13px;border-radius:999px}
-.pp__cont{padding:clamp(26px,4vw,42px);display:flex;flex-direction:column;gap:15px;justify-content:center}
-.pp__cont::before{content:"";width:34px;height:4px;border-radius:999px;background:#2389e6;margin-bottom:3px}
-.pp__cont h2{margin:0;font-size:clamp(22px,3vw,31px);font-weight:600;line-height:1.14;letter-spacing:-.02em}
-.pp__cont p{margin:0;font-size:15.5px;line-height:1.62;color:var(--pp-tx2,#a1b8c3)}
-.pp__cont .pp__nota{margin:4px 0 0;padding:14px 17px;border-left:3px solid #2389e6;border-radius:0 10px 10px 0;
- background:var(--pp-sup,rgba(35,137,230,.10));font-size:14.5px;line-height:1.55;color:#fff;font-weight:700}
-.pp__btn{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:8px;padding:16px 24px;
- border-radius:999px;background:#1a72c8;color:#fff;font-size:15.5px;font-weight:700;text-decoration:none;
- box-shadow:0 0 30px rgba(35,137,230,.34);transition:background-color .2s ease,transform .2s ease}
-.pp__btn:hover{background:#1667b8;transform:translateY(-1px)}
-.pp__mini{margin:0;font-size:12.5px;line-height:1.5;color:var(--pp-tx3,#6f818f)}
-.pp__x{position:absolute;top:14px;right:14px;width:38px;height:38px;display:flex;align-items:center;
- justify-content:center;border:0;cursor:pointer;border-radius:10px;font-size:19px;line-height:1;
- background:var(--pp-xbg,rgba(255,255,255,.10));color:var(--pp-tx,#fff);transition:background .2s ease}
-.pp__x:hover{background:var(--pp-xbg2,rgba(255,255,255,.20))}
-.pp__x:focus-visible,.pp__btn:focus-visible{outline:2px solid #4ba3f0;outline-offset:3px}
-body.pp-travado{overflow:hidden}
-@media(prefers-reduced-motion:reduce){.pp,.pp__cx,.pp__btn{transition:none}}
+.pp__alca{display:none}
 
-/* v2: destaque do codigo promocional dentro do texto */
-.pp__cont p strong{color:#7cc0ff;font-weight:700;letter-spacing:.04em;
-  background:rgba(35,137,230,.14);border:1px solid rgba(35,137,230,.3);
-  border-radius:6px;padding:1px 7px;white-space:nowrap}
+.pp__cx h2,.pp__cx p{margin:0}
+.pp__selo{align-self:flex-start;font-size:13px;font-weight:600;line-height:1;color:#fff;background:#1a72c8;padding:8px 13px;
+ border-radius:999px;box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
+.pp__cx h2{font-size:23px;font-weight:600;line-height:1.16;letter-spacing:-.02em;text-wrap:balance}
+.pp__rol{display:flex;flex-direction:column;gap:9px;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.pp__rol[data-rola]{padding-bottom:14px;-webkit-mask-image:linear-gradient(180deg,#000 calc(100% - 20px),transparent);
+ mask-image:linear-gradient(180deg,#000 calc(100% - 20px),transparent)}
+.pp__rol p{font-size:15px;line-height:1.5;color:var(--pp-tx2,#b3c7d3)}
+.pp__rol p strong{color:#8fcaff;font-weight:700;letter-spacing:.03em;white-space:nowrap}
+.pp__rol .pp__nota{font-size:14px;line-height:1.45;font-weight:600;color:var(--pp-tx,#fff)}
+.pp__rol .pp__mini{font-size:13px;line-height:1.4;color:var(--pp-tx3,#93a6b4)}
 
-/* v3: titulo nao passa por baixo do x no celular (07/11/2026) */
-@media(max-width:799px){.pp__cont h2{padding-right:48px}}
+/* cupom: a peça de destaque do cartão. O botão inteiro copia, e o retorno troca de lugar com o "Copiar" */
+.pp__linha{display:flex;flex:0 0 auto;gap:8px}
+.pp__cod,.pp__cond{font:inherit;cursor:pointer;touch-action:manipulation;transition:background-color .2s ease,transform .16s ease}
+.pp__cod{display:flex;flex:1 1 auto;align-items:center;justify-content:space-between;gap:12px;min-width:0;min-height:68px;padding:0 18px;
+ border:1.5px dashed rgba(143,202,255,.55);border-radius:16px;color:var(--pp-tx,#fff);background:rgba(35,137,230,.16)}
+.pp__cod-n{font-size:27px;font-weight:700;line-height:1;letter-spacing:.03em;white-space:nowrap;direction:ltr;user-select:all;-webkit-user-select:all}
+.pp__cod-r{display:grid;justify-items:end;font-size:15px;font-weight:600;line-height:1.2;color:#8fcaff;white-space:nowrap}
+.pp__cod-r>*{grid-area:1/1;transition:opacity .18s ease,transform .18s ease}
+.pp__cod-ok{color:#7be3b0;opacity:0;transform:translateY(5px)}
+.pp__cod[data-ok] .pp__cod-r>:first-child{opacity:0;transform:translateY(-5px)}
+.pp__cod[data-ok] .pp__cod-ok{opacity:1;transform:none}
+.pp__cod:active,.pp__cond:active{transform:scale(.98)}
+.pp__cond{display:none}
+.pp__diz{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
-/* v4: botao e selo em azul escurecido (#1a72c8, o --brand-600 do site) para o texto
-   branco dar 4,9:1 (antes 3,63 e 4,19); o hover escurece, nunca clareia (24/11/2026) */
+.pp__acoes{display:flex;flex-direction:column;gap:4px;flex:0 0 auto}
+.pp__entrar-m,.pp__risco{display:none}
 
-/* v5: "Já tem conta? Entrar" logo abaixo do Criar conta (24/11/2026). O popup abre aos 2 s por cima do
-   "Entrar" do topo; quem já tem conta entra por aqui, com alvo de 44 px. */
-.pp__entrar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;column-gap:.4em;min-height:44px;
- margin:-6px 0 0;padding:4px 12px;border-radius:999px;font-size:14.5px;line-height:1.35;text-align:center;
- color:var(--pp-tx2,#a1b8c3);text-decoration:none;transition:background-color .2s ease}
-.pp__entrar-acao{color:var(--pp-tx,#fff);font-weight:700;text-decoration:underline;text-decoration-thickness:1px;
- text-underline-offset:3px}
-@media(hover:hover) and (pointer:fine){.pp__entrar:hover{background:var(--pp-xbg,rgba(255,255,255,.08))}
- .pp__entrar:hover .pp__entrar-acao{color:#7cc0ff}}
-.pp__entrar:active{transform:scale(.98)}
-.pp__entrar:focus-visible{outline:2px solid #4ba3f0;outline-offset:3px}
-@media(prefers-reduced-motion:reduce){.pp__entrar{transition:none}}
+/* botão de reserva, só quando o kit kv-cta não está na página; azul em que o branco dá 4,9:1, e o hover escurece */
+.pp__btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;
+ background:#1a72c8;color:#fff;font-size:16px;font-weight:700;text-decoration:none;touch-action:manipulation}
+.pp__btn:active{transform:scale(.97)}
+.pp .pp__btn.kv-cta.kv-cta.kv-cta{margin:0}
+.pp__entrar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;column-gap:.4em;min-height:46px;
+ padding:4px 12px;border-radius:999px;font-size:15px;line-height:1.3;text-align:center;color:var(--pp-tx2,#b3c7d3);text-decoration:none;
+ transition:background-color .2s ease,transform .16s ease}
+.pp__entrar-acao{color:var(--pp-tx,#fff);font-weight:700;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.pp__entrar:active{transform:scale(.97)}
 
-/* v6: celular baixo (SE, 360x640) cabe Criar conta E Entrar na 1ª tela do popup (24/11/2026): menos vão, mesma copy */
-@media(max-width:799px) and (max-height:700px){
- .pp{padding:12px}
- .pp__cx{max-height:calc(100vh - 24px);max-height:calc(100svh - 24px)}
- .pp__cont{padding:20px 18px 18px;gap:10px}
- .pp__cont::before{margin-bottom:0}
- .pp__cont h2{font-size:21px}
- .pp__cont p{font-size:14.5px;line-height:1.5}
- .pp__cont .pp__nota{margin-top:2px;padding:10px 13px;font-size:13.5px;line-height:1.45}
- .pp__btn{margin-top:4px;padding:13px 20px}
- .pp__entrar{margin-top:-4px}
- .pp__mini{font-size:12px}
+.pp__x{position:absolute;z-index:2;top:10px;right:10px;width:44px;height:44px;display:grid;place-items:center;padding:0;
+ border:1px solid rgba(255,255,255,.16);cursor:pointer;border-radius:50%;color:var(--pp-tx,#fff);
+ background:var(--pp-xbg,rgba(6,14,32,.72));transition:background-color .2s ease,transform .16s ease}
+[dir=rtl] .pp__x{right:auto;left:10px}
+.pp__x:active{transform:scale(.92)}
+@media (hover:hover) and (pointer:fine){
+ .pp__x:hover{background:var(--pp-xbg2,rgba(40,70,120,.9))}
+ .pp__btn:not(.kv-cta):hover{background:#1667b8}
+ .pp__cod:hover{background:rgba(35,137,230,.26)}
+ .pp__cond:hover,.pp__entrar:hover{background:rgba(255,255,255,.07)}
+ .pp__entrar:hover .pp__entrar-acao{color:#8fcaff}
+}
+.pp__x:focus-visible,.pp__btn:not(.kv-cta):focus-visible,.pp__entrar:focus-visible,
+.pp__cod:focus-visible,.pp__cond:focus-visible{outline:3px solid #8fd3ff;outline-offset:2px}
+.pp__entrar:focus-visible,.pp__x:focus-visible,.pp__cod:focus-visible,.pp__cond:focus-visible{outline-offset:-3px}
+
+/* computador baixo */
+@media (min-width:600px) and (max-height:640px){
+ .pp__cx{gap:9px;padding-top:16px}
+ .pp__cod{min-height:54px}
+ .pp__cod-n{font-size:23px}
+}
+
+/* celular: folha presa no pé. Linha do título e do X, linha do cupom e das condições, linha dos dois botões, risco */
+@media (max-width:599.98px){
+ .pp,[dir=rtl] .pp{inset:auto 0 0 0;width:auto}
+ .pp__cx{--l:48px;--v:10px;gap:0;max-height:72vh;max-height:72svh;padding:0 16px max(12px,env(safe-area-inset-bottom));
+  border-radius:20px 20px 0 0;border-width:1px 0 0;transform:translateY(102%);touch-action:none;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 -18px 50px -10px rgba(0,4,16,.85)}
+ .pp__alca{display:block;position:absolute;top:5px;left:50%;width:36px;height:4px;margin-left:-18px;border-radius:9px;background:rgba(190,220,255,.42)}
+ .pp__selo,.pp__entrar-q,.pp__entrar-acao{display:none}
+ .pp__x,[dir=rtl] .pp__x{top:2px}
+ .pp__x{right:4px;border-color:transparent;background:none}
+ [dir=rtl] .pp__x{left:4px}
+ .pp__cx h2{flex:0 0 auto;padding-top:6px;padding-inline-end:32px;font-size:18px;line-height:var(--l);white-space:nowrap;letter-spacing:-.015em}
+ .pp__rol{display:none;gap:7px;padding-bottom:12px}
+ .pp__cx[data-cond] .pp__rol{display:flex}
+ .pp__rol[data-rola]{touch-action:pan-y;padding-bottom:20px}
+ .pp__rol p{font-size:15px;line-height:1.42}
+ .pp__cod{min-height:var(--l);gap:8px;padding:0 13px;border-width:1px;border-radius:12px}
+ .pp__cod-n{font-size:17px}
+ .pp__cod-r{font-size:14px}
+ .pp__cond{display:flex;flex:0 0 auto;align-items:center;gap:5px;min-height:var(--l);padding:0 8px;border:0;border-radius:12px;background:none;
+  color:var(--pp-tx2,#b3c7d3);font-size:14px;font-weight:600;white-space:nowrap}
+ .pp__cond svg{flex:0 0 auto;transition:transform .24s cubic-bezier(.22,1,.36,1)}
+ .pp__cond[aria-expanded=true] svg{transform:rotate(180deg)}
+ .pp__acoes{flex-direction:row;align-items:stretch;gap:8px;margin-top:var(--v)}
+ /* o criar conta nunca corta a palavra: ele cresce com o texto do idioma e quem cede largura é o entrar */
+ .pp__acoes>*{flex:1 1 0;min-width:0}
+ .pp__acoes>.pp__btn{flex:0 0 auto;min-height:var(--l);max-width:66%}
+ .pp .pp__btn.kv-cta.kv-cta.kv-cta{min-width:54%;--kv-cta-h:var(--l);--kv-cta-bola:32px;--kv-cta-curso:28;gap:8px;padding:0 7px 0 14px}
+ .pp__entrar{min-height:var(--l);padding:2px 8px;font-size:15px;line-height:1.15;font-weight:600;color:var(--pp-tx,#fff);
+  box-shadow:inset 0 0 0 1px rgba(150,205,255,.26);background:rgba(150,205,255,.05)}
+ .pp__entrar-m{display:inline}
+ .pp__risco{display:block;flex:0 0 auto;margin-top:7px!important;font-size:13px;line-height:17px;text-align:center;white-space:nowrap;color:var(--pp-tx3,#93a6b4)}
+ .pp__cx[data-cond] .pp__risco{visibility:hidden}
+}
+/* aparelho baixo (360×640, 390×664): só os vãos cedem; alvo fica em 44 e letra em 13 ou mais */
+@media (max-width:599.98px) and (max-height:740px){
+ .pp__cx{--l:44px;--v:6px;padding-bottom:max(7px,env(safe-area-inset-bottom))}
+ .pp__x,[dir=rtl] .pp__x{top:1px}
+ .pp__cx h2{padding-top:4px;font-size:17px;line-height:42px}
+ .pp__risco{margin-top:4px!important}
+}
+/* menos movimento: só o esmaecer */
+@media (prefers-reduced-motion:reduce){
+ .pp{transition-duration:.16s}
+ .pp .pp__cx,.pp__x,.pp__entrar,.pp__btn,.pp__cod,.pp__cond,.pp__cond svg{transition:none}
+ .pp__cod-r>*{transform:none!important}
+ .pp .pp__cx{transform:none}
 }

@@ -7,15 +7,21 @@
    A luz forte fica na borda de cima e no halo, FORA da letra: na faixa do texto o véu é de 7% e o branco segue
    ≥4,7:1 em todo quadro. Só transform, scale e opacity; "menos movimento" = parado.
    Seletor triplo (.kv-cta.kv-cta.kv-cta, especificidade 0,3,0) para vencer as regras antigas de cada molde.
-   Cor e fonte por variável, para o site ajustar sem reescrever: --kv-cta-fonte, --kv-cta-face, --kv-cta-base. */
+   Cor e fonte por variável, para o site ajustar sem reescrever: --kv-cta-fonte, --kv-cta-face, --kv-cta-base.
+   26/12/2026: superfície com volume (--kv-cta-brilho por cima da face e --kv-cta-sombra), luz que acompanha o cursor,
+   apertar que afunda também no toque, anel de foco em dois tons e o "Entrar" ao lado com o mesmo gesto. Nenhuma
+   largura nem altura mudou. */
 .kv-cta.kv-cta.kv-cta{--kv-cta-h:56px;--kv-cta-bola:40px;position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;
   gap:14px;min-height:var(--kv-cta-h);height:auto;min-width:0;max-width:100%;box-sizing:border-box;padding:0 8px 0 28px;margin:0;border-radius:999px;overflow:visible;
   font-family:var(--kv-cta-fonte,inherit);font-size:17px;font-weight:600;font-style:normal;line-height:1.1;
   letter-spacing:.005em;text-transform:none;text-decoration:none;text-shadow:none;white-space:nowrap;color:#fff;cursor:pointer;opacity:1;
   background-color:var(--kv-cta-base,#1462c2);
-  background-image:var(--kv-cta-face,linear-gradient(180deg,#3a8fe8 0,#1d71d0 14%,#1767c8 28%,#1360bf 50%,#0b4a9c 100%));
+  /* luz no alto e reflexo no pé: moram nas bordas, fora da faixa da letra */
+  --kv-cta-brilho:radial-gradient(78% 40% at 50% 0,rgb(190 226 255/.5) 0,rgb(150 208 255/.12) 58%,transparent 100%),radial-gradient(62% 34% at 50% 100%,rgb(76 168 255/.55) 0,transparent 100%);
+  --kv-cta-sombra:inset 0 1px 0 rgb(255 255 255/.55),inset 0 0 0 1px rgb(255 255 255/.05),inset 0 -2px 0 rgb(0 14 50/.5),inset 0 -10px 14px -10px rgb(0 14 50/.62),0 2px 3px rgb(0 8 30/.4),0 14px 30px -12px rgb(35 137 230/.92),0 0 0 4px rgb(35 137 230/.13);
+  background-image:var(--kv-cta-brilho),var(--kv-cta-face,linear-gradient(180deg,#3a8fe8 0,#1d71d0 14%,#1767c8 28%,#1360bf 50%,#0b4a9c 100%));
   border:1px solid rgb(150 205 255/.42);
-  box-shadow:inset 0 1px 0 rgb(255 255 255/.4),inset 0 -3px 0 rgb(0 16 56/.42),0 14px 32px -12px rgb(35 137 230/.92),0 0 0 4px rgb(35 137 230/.14);
+  box-shadow:var(--kv-cta-sombra);
   filter:none;transform:none;translate:var(--kv-cta-mx,0px) var(--kv-cta-my,0px);-webkit-tap-highlight-color:transparent;
   transition:transform .18s cubic-bezier(.22,1,.36,1),translate .32s cubic-bezier(.22,1,.36,1)}
 /* halo forte (acende no pulso e no hover) e anel que se abre: atrás da face, fora dela */
@@ -29,6 +35,11 @@
 .kv-cta .kv-cta__luz::before{content:"";position:absolute;top:0;bottom:0;left:0;width:48%;transform:translateX(-120%) skewX(-18deg);
   background-image:linear-gradient(180deg,rgb(255 255 255/.55) 0,rgb(255 255 255/.18) 18%,rgb(255 255 255/.07) 28%,rgb(255 255 255/.07) 74%,rgb(255 255 255/.16) 100%);
   -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 38%,#000 62%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 38%,#000 62%,transparent 100%)}
+/* a luz que acompanha o cursor: o kv-cta.js dá -3..3px e -2..2px, e aqui isso vira o percurso da face inteira
+   (--kv-cta-curso por variante). A mancha é azul de meio-tom, para o branco da letra seguir ≥4,5:1 com ela atrás */
+.kv-cta .kv-cta__luz::after{content:"";position:absolute;inset:0;opacity:0;pointer-events:none;
+  background:radial-gradient(76px 46px at 50% 50%,rgb(70 160 255/.2) 0,rgb(70 160 255/.1) 48%,transparent 100%) no-repeat;
+  transform:translate(calc(var(--kv-cta-mx,0px)*var(--kv-cta-curso,30)),calc(var(--kv-cta-my,0px)*11));transition:opacity .28s ease,transform .16s ease-out}
 /* o texto ocupa a sobra e centra nela: no botão do tamanho do conteúdo não muda nada; no esticado (menu, popup, par
    do celular) a bola vai para a borda direita em vez de ficar solta no meio com o texto */
 .kv-cta .kv-cta__txt{position:relative;display:block;flex:1 1 auto;min-width:0;text-align:center;color:#fff;font:inherit;letter-spacing:inherit;text-transform:none;
@@ -38,21 +49,26 @@
   box-shadow:inset 0 1px 0 rgb(255 255 255/.18),inset 0 0 0 1px rgb(140 200 255/.24),0 2px 6px -2px rgb(0 10 40/.6);
   transition:transform .32s cubic-bezier(.22,1,.36,1);margin:0;padding:0}
 .kv-cta .kv-cta__seta svg{display:block;width:46%;height:46%;flex:none;color:#fff;stroke:currentColor;fill:none}
-.kv-cta.kv-cta.kv-cta:focus-visible{outline:2px solid #8fd3ff;outline-offset:4px}
+/* anel em dois tons: a linha clara e, entre ela e o botão, uma escura; aparece sobre foto, azul ou preto */
+.kv-cta.kv-cta.kv-cta:focus-visible{outline:3px solid #8fd3ff;outline-offset:3px;box-shadow:var(--kv-cta-sombra),0 0 0 3px #04122b}
 /* em seção de fundo claro o anel claro dava 1,6:1 com o fundo: lá ele é azul-escuro (≥3:1) */
-.kv-cta.kv-cta.kv-cta--claro:focus-visible,.kv-cta.kv-cta.kv-cta--framer:focus-visible{outline-color:#0b4a9c}
+.kv-cta.kv-cta.kv-cta--claro:focus-visible,.kv-cta.kv-cta.kv-cta--framer:focus-visible{outline-color:#0b4a9c;box-shadow:var(--kv-cta-sombra),0 0 0 3px #fff}
 /* o hover nunca clareia a face (o branco perderia contraste): sobe 2px, acende o halo e a seta anda.
    Fora do ponteiro fino o hover não mexe em nada (o "sobe" antigo das seções grudava no toque) */
-.kv-cta.kv-cta.kv-cta:hover{color:#fff;filter:none;transform:none;opacity:1;background-color:var(--kv-cta-base,#1462c2);
-  background-image:var(--kv-cta-face,linear-gradient(180deg,#3a8fe8 0,#1d71d0 14%,#1767c8 28%,#1360bf 50%,#0b4a9c 100%));
-  box-shadow:inset 0 1px 0 rgb(255 255 255/.4),inset 0 -3px 0 rgb(0 16 56/.42),0 14px 32px -12px rgb(35 137 230/.92),0 0 0 4px rgb(35 137 230/.14)}
+.kv-cta.kv-cta.kv-cta:hover{color:#fff;filter:none;background-color:var(--kv-cta-base,#1462c2);
+  background-image:var(--kv-cta-brilho),var(--kv-cta-face,linear-gradient(180deg,#3a8fe8 0,#1d71d0 14%,#1767c8 28%,#1360bf 50%,#0b4a9c 100%))}
+.kv-cta.kv-cta.kv-cta:hover:not(:focus-visible){box-shadow:var(--kv-cta-sombra)}
+@media (hover:none),(pointer:coarse){.kv-cta.kv-cta.kv-cta:hover{transform:none;opacity:1}}
 @media (hover:hover) and (pointer:fine){
-  .kv-cta.kv-cta.kv-cta:hover{transform:translateY(-2px)}
+  .kv-cta.kv-cta.kv-cta:hover{transform:translateY(-2px);opacity:1}
   .kv-cta.kv-cta.kv-cta:hover::before{opacity:1}
+  .kv-cta.kv-cta:hover .kv-cta__luz::after{opacity:1}
   .kv-cta.kv-cta.kv-cta:hover .kv-cta__seta{transform:translateX(3px)}
 }
 /* depois do hover, para o apertar vencer também com o dedo em cima */
-.kv-cta.kv-cta.kv-cta:active{transform:scale(.98)}
+.kv-cta.kv-cta.kv-cta:active:active{transform:translateY(1px) scale(.97);filter:brightness(.93);transition-duration:.07s;
+  box-shadow:inset 0 3px 7px rgb(0 12 44/.6),inset 0 1px 0 rgb(0 12 44/.3),inset 0 -1px 0 rgb(150 205 255/.3),0 3px 10px -5px rgb(35 137 230/.9),0 0 0 3px rgb(35 137 230/.2)}
+.kv-cta.kv-cta.kv-cta:active:active .kv-cta__seta{transform:translateX(4px) scale(.94);transition-duration:.07s}
 @media (prefers-reduced-motion:no-preference){
   .kv-cta.kv-cta.kv-cta--pulso{animation:kv-cta-pulo .64s cubic-bezier(.22,1,.36,1)}
   .kv-cta.kv-cta.kv-cta--pulso::after{animation:kv-cta-anel 1.15s cubic-bezier(.16,1,.3,1)}
@@ -73,6 +89,10 @@
 .kv-cta.kv-cta.kv-cta--popup{--kv-cta-h:56px;height:auto;margin-top:6px;padding:0 8px 0 calc(var(--kv-cta-bola) + 22px)}
 .kv-cta.kv-cta.kv-cta--largo{width:100%;padding:0 8px 0 calc(var(--kv-cta-bola) + 22px)}
 .kv-cta.kv-cta.kv-cta--framer{flex:none}
+.kv-cta.kv-cta.kv-cta--menu,.kv-cta.kv-cta.kv-cta--popup,.kv-cta.kv-cta.kv-cta--largo{--kv-cta-curso:52}
+/* a barra segue com 44px à vista (a altura do cabeçalho não muda) e responde ao dedo em 48px: o anel, invisível parado,
+   é a área de toque */
+.kv-cta.kv-cta.kv-cta--barra::after{inset:-3px -1px;pointer-events:auto}
 @media (max-width:599.98px){
   .kv-cta.kv-cta.kv-cta{--kv-cta-h:52px;--kv-cta-bola:36px;gap:10px;padding:0 7px 0 20px;font-size:16px}
   .kv-cta.kv-cta.kv-cta--hero{padding:0 7px 0 16px}
@@ -94,4 +114,19 @@
   .kvmx-pais__acc>.kv-cta.kv-cta.kv-cta{min-width:0;flex:1.2 1 0;font-size:14px;gap:6px;padding:0 4px 0 10px;--kv-cta-bola:28px}
   .kvmx-pais__acc>.kvmx-pais__sec{min-width:0;flex:1 1 0;font-size:14px;padding-left:8px;padding-right:8px}
 }
-@media (prefers-reduced-motion:reduce){.kv-cta.kv-cta.kv-cta{translate:none;transition-duration:.01s}}
+/* o irmão de contorno ("Entrar" ao lado do criar conta): mesma luz de cima, mesmo gesto. Só pinta: nada de medida.
+   A luz sai da cor do texto do próprio botão, então vale em fundo escuro e em fundo claro */
+:is(.btn--ghost,.btn--borde,.btn-vidro,.kvmx-pais__sec):is(.kv-cta ~ *,:has(~ .kv-cta)){-webkit-tap-highlight-color:transparent;
+  background-image:linear-gradient(180deg,color-mix(in srgb,currentColor 11%,transparent) 0,color-mix(in srgb,currentColor 3%,transparent) 46%,transparent 100%);
+  box-shadow:inset 0 1px 0 color-mix(in srgb,currentColor 20%,transparent),0 8px 20px -14px rgb(0 8 30/.8);
+  transition:transform .18s cubic-bezier(.22,1,.36,1),background-color .2s ease,border-color .2s ease,color .2s ease}
+@media (hover:hover) and (pointer:fine){
+  :is(.btn--ghost,.btn--borde,.btn-vidro,.kvmx-pais__sec):is(.kv-cta ~ *,:has(~ .kv-cta)):hover{transform:translateY(-2px);border-color:rgb(110 185 255/.75)}
+}
+:is(.btn--ghost,.btn--borde,.btn-vidro,.kvmx-pais__sec):is(.kv-cta ~ *,:has(~ .kv-cta)):active:active{transform:translateY(1px) scale(.97);transition-duration:.07s;box-shadow:inset 0 3px 7px rgb(0 12 44/.45)}
+:is(.btn--ghost,.btn--borde,.btn-vidro,.kvmx-pais__sec,.kv-mmenu__login,.kvapp__entrar,.app__entrar,.topo__entrar):is(.kv-cta ~ *,:has(~ .kv-cta)):focus-visible{
+  outline:3px solid #4ba3f0;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){
+  .kv-cta.kv-cta.kv-cta{translate:none;transition-duration:.01s}
+  .kv-cta.kv-cta.kv-cta:is(:hover,:active:active),.kv-cta.kv-cta.kv-cta:is(:hover,:active:active) .kv-cta__seta,:is(.btn--ghost,.btn--borde,.btn-vidro,.kvmx-pais__sec):is(.kv-cta ~ *,:has(~ .kv-cta)):is(:hover,:active:active){transform:none}
+}
