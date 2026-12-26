@@ -10,7 +10,7 @@
     var c = casas == null ? (Math.abs(x - Math.round(x)) < 0.005 ? 0 : 2) : casas;
     return x.toLocaleString('pt-BR', { minimumFractionDigits: c, maximumFractionDigits: c });
   }
-  function moeda(x, s) { return (x < 0 ? '−' : '') + (s || 'R$') + ' ' + n(Math.abs(x)); }
+  function moeda(x, s) { return (x < 0 ? '−' : '') + (s || 'R$') + '\u00a0' + n(Math.abs(x)); }
   function lista(a) { return a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' e ' + a[a.length - 1]; }
 
   /* Lê os valores de uma aba e devolve o que mostrar: falta campo, erro num campo ou a conta. */
