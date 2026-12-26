@@ -5,8 +5,28 @@
 <link>https://safirion.com.br/blog/</link>
 <description>Guias sobre a Safirion do site independente safirion.com.br.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sat, 14 Nov 2026 12:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 12:00:00 GMT</lastBuildDate>
 <atom:link href="https://safirion.com.br/blog/feed.xml" rel="self" type="application/rss+xml"/>
+<!--i4:safirion-trader-->
+<item>
+<title>Safirion Trader: a plataforma e a rotina de quem opera nela</title>
+<link>https://safirion.com.br/blog/safirion-trader/</link>
+<guid isPermaLink="true">https://safirion.com.br/blog/safirion-trader/</guid>
+<pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+<category>Safirion</category>
+<description>Safirion Trader é a plataforma web em que se opera na Safirion. Veja como chegar à tela, montar uma rotina de trader e treinar com US$ 10.000 virtuais.</description>
+</item>
+<!--/i4:safirion-trader-->
+<!--i4:safirion-ob-->
+<item>
+<title>Safirion OB: opções binárias na Safirion, do clique ao vencimento</title>
+<link>https://safirion.com.br/blog/safirion-ob/</link>
+<guid isPermaLink="true">https://safirion.com.br/blog/safirion-ob/</guid>
+<pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+<category>Safirion</category>
+<description>Safirion OB quer dizer opções binárias na Safirion. Entenda opção digital e turbo, quanto se arrisca, a taxa de acerto que empata e como treinar na demo.</description>
+</item>
+<!--/i4:safirion-ob-->
 <item>
 <title>Catalogador de opções binárias: o que ele conta</title>
 <link>https://safirion.com.br/blog/catalogador-de-opcoes-binarias/</link>
