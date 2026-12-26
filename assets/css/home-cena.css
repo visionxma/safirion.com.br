@@ -356,8 +356,6 @@ main .eyebrow.hc-aceso{color:var(--brand-300);text-shadow:0 0 18px rgb(75 163 24
   #conteudo #comece-agora .lp-par{justify-content:flex-start}
   #conteudo #comece-agora .h2{font-size:clamp(44px,4.6vw,66px)}
 }
-/* foto de aba só carrega perto da tela; a caixa tem medida própria, nada muda de lugar */
-.hc-paineis .split__media{content-visibility:auto}
 @media (max-width:600px) and (max-height:740px){
   #conteudo .hc-pronto .hc-paineis .split__media{opacity:.32}
 }
