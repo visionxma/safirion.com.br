@@ -130,7 +130,7 @@
     new ResizeObserver(medir).observe(tela);
     if (parado) return;
     dono.addEventListener("pointermove", function (e) { if (e.pointerType === "mouse") mirar(e); }, passivo);
-    dono.addEventListener("pointerleave", function () { foco = null; }, passivo);
+    dono.addEventListener("pointerleave", function (e) { if (e.pointerType === "mouse") foco = null; }, passivo);
     dono.addEventListener("touchstart", mirar, passivo);
     dono.addEventListener("touchmove", mirar, passivo);
     /* no dedo, a própria rolagem leva a luz pelas velas */

@@ -109,3 +109,11 @@ html:lang(vi) .h-display{font-family:"Mazzard",-apple-system,BlinkMacSystemFont,
 /* blocos com foto sangrada e a esteira mantêm a geometria; só o texto vira */
 [dir="rtl"] .split,[dir="rtl"] .marquee__track{direction:ltr}
 [dir="rtl"] .split>*,[dir="rtl"] .marquee__item{direction:rtl}
+
+/* ---------- Faixa do topo no celular: a frase inteira, em até duas linhas ----------
+   Numa linha só ela cortava com reticências em ar, de, fr, it, ru e vi a 390. A altura (34px) não muda,
+   então nada pula quando a frase troca. */
+@media (max-width:640px){
+  .ticker{font-size:13px}
+  .ticker__msg{white-space:normal;overflow:visible;text-align:center;text-wrap:balance;line-height:1.2}
+}
