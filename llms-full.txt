@@ -7,7 +7,7 @@ Resumo e índice: https://safirion.com.br/llms.txt
 
 > Texto integral, em português (Brasil), das páginas de https://safirion.com.br/ (38 páginas: a inicial e 37 guias).
 
-Esta é a página brasileira sobre a Safirion, https://safirion.com.br — aqui ficam as informações da plataforma, o passo a passo do cadastro e o conteúdo educativo; a conta é criada e acessada em https://trade.safirion.com. O site oficial da marca é https://safirion.com. Quem opera a plataforma é a THUNDER FLASH LLC, registrada em Nevis (Reg. No. L 22853); os pagamentos são processados pela THUNDER FLASH CY LTD, registrada no Chipre (Reg. No. HE458373, Limassol).
+Esta é a página brasileira sobre a Safirion, https://safirion.com.br — aqui ficam as informações da plataforma, o passo a passo do cadastro e o conteúdo educativo; a conta é criada e acessada em https://trade.safirion.com. O site da marca é https://safirion.com. Quem opera a plataforma é a THUNDER FLASH LLC, registrada em Nevis (Reg. No. L 22853); os pagamentos são processados pela THUNDER FLASH CY LTD, registrada no Chipre (Reg. No. HE458373, Limassol).
 
 A Safirion não é regulada pela Comissão de Valores Mobiliários (CVM) nem autorizada por ela a ofertar serviços no Brasil, e não consta do cadastro de participantes do mercado que a CVM mantém. Este site não presta serviço financeiro: não recebe depósito, não guarda dinheiro de ninguém e não executa ordem no mercado — tudo isso acontece na plataforma da corretora. Para falar com a empresa, use os canais de https://safirion.com.
 
@@ -106,7 +106,7 @@ Atualizado em 14/11/2026.
 
 O que é o cupom WELCOME100 da Safirion? O WELCOME100 é o cupom de boas-vindas da Safirion. Segundo a própria corretora, quem faz o depósito com esse código recebe 100% de bônus sobre o valor depositado, sujeito às condições da promoção. O depósito mínimo informado na página inicial de safirion.com é de US$ 10, e o cupom é informado na hora do depósito.
 
-Condições à vista: 100% de bônus sobre o valor depositado; depósito mínimo de US$ 10, segundo safirion.com; o código WELCOME100 é informado no depósito; o bônus segue as regras da promoção da Safirion. Fonte: a promoção de boas-vindas e a página inicial do site oficial, safirion.com, conferidas em 14/11/2026. As regras completas são da corretora e podem mudar. A Safirion não é regulada pela CVM. Operar produtos alavancados envolve risco de perda. Somente para maiores de 18 anos.
+Condições à vista: 100% de bônus sobre o valor depositado; depósito mínimo de US$ 10, segundo safirion.com; o código WELCOME100 é informado no depósito; o bônus segue as regras da promoção da Safirion. Fonte: a promoção de boas-vindas e a página inicial do site da corretora, safirion.com, conferidas em 14/11/2026. As regras completas são da corretora e podem mudar. A Safirion não é regulada pela CVM. Operar produtos alavancados envolve risco de perda. Somente para maiores de 18 anos.
 
 Como usar o cupom WELCOME100: 1. Crie a conta (toque em Criar conta e preencha seus dados em trade.safirion.com). 2. Deposite com o cupom (no depósito, a partir de US$ 10, informe o código WELCOME100). 3. Leia as condições (o bônus segue as regras da promoção, em safirion.com).
 
@@ -126,7 +126,7 @@ URL: https://safirion.com.br/corretoras-digitais-plataformas-online-diferencas/
 ## Imposto de renda em corretora no exterior: o que declarar
 URL: https://safirion.com.br/blog/imposto-de-renda-em-corretora-no-exterior/
 
-Guia com fonte oficial 29/10/2026
+Guia com fonte pública 29/10/2026
 
 ### Imposto de renda em corretora no exterior
 
@@ -148,13 +148,13 @@ O que dá para fazer com honestidade é outra coisa, e é útil: mostrar onde a 
 
 Cadastro Documento Depósito Saque
 
-### Ficou alguma dúvida? Confira na fonte oficial.
+### Ficou alguma dúvida? Confira na fonte pública.
 
-Este guia resume regras públicas, com a fonte de cada uma no fim da página. Para o seu caso, confira no órgão oficial e, quando envolver imposto, com um contador.
+Este guia resume regras públicas, com a fonte de cada uma no fim da página. Para o seu caso, confira no órgão público e, quando envolver imposto, com um contador.
 
 ### Seis definições que vêm da própria Receita
 
-Tudo nesta seção foi lido nas páginas oficiais em 29/10/2026.
+Tudo nesta seção foi lido nas páginas da corretora em 29/10/2026.
 
 O que é carnê-leão A Receita define: imposto sobre a renda mensal de pessoa física residente no Brasil recebida de outra pessoa física ou do exterior.
 
@@ -196,7 +196,7 @@ Ativo fora do país
 
 Banco Central
 
-Receita Federal e Banco Central · páginas oficiais lidas em 29/10/2026
+Receita Federal e Banco Central · páginas da corretora lidas em 29/10/2026
 
 As três primeiras são da Receita Federal e tratam de imposto. A quarta é outra história: o CBE (Capitais Brasileiros no Exterior) é uma declaração do Banco Central sobre ativo mantido fora do país, e ela existe mesmo quando não há imposto nenhum a pagar.
 
@@ -204,7 +204,7 @@ O valor a partir do qual o CBE passa a ser obrigatório e o calendário de entre
 
 ### Onde cada coisa entra
 
-Da esquerda para a direita: o que você tem, o nome oficial, onde ler.
+Da esquerda para a direita: o que você tem, o nome certo, onde ler.
 
 | O que você tem | Como se chama | Onde ler |
 | --- | --- | --- |
@@ -216,7 +216,7 @@ Da esquerda para a direita: o que você tem, o nome oficial, onde ler.
 | Ativo mantido fora do país | CBE | Página do CBE, no Banco Central |
 | Dúvida de preenchimento | Perguntas e Respostas do IRPF | Publicação anual da Receita |
 
-Receita Federal e Banco Central · páginas oficiais lidas em 29/10/2026
+Receita Federal e Banco Central · páginas da corretora lidas em 29/10/2026
 
 Guarde a primeira linha, porque é a que mais escapa: dinheiro parado também aparece na declaração. Saldo em conta de corretora no exterior é bem e direito, e a página da Receita sobre quem deve declarar traz as situações de obrigatoriedade. Quem só olha para o lucro esquece metade do assunto.
 
@@ -255,13 +255,13 @@ Lidas na página de Alíquotas da Receita Federal em 29/10/2026.
 
 Receita Federal — Ganhos de Capital, página Alíquotas · lida em 29/10/2026
 
-A Receita escreve que essas alíquotas progressivas se aplicam, inclusive, ao ganho de capital na liquidação ou no resgate de aplicação financeira feita em moeda estrangeira. Os centavos de cada faixa estão na página oficial.
+A Receita escreve que essas alíquotas progressivas se aplicam, inclusive, ao ganho de capital na liquidação ou no resgate de aplicação financeira feita em moeda estrangeira. Os centavos de cada faixa estão na página da corretora.
 
 O carnê-leão é outra conta: segue a tabela mensal do imposto de renda, que a Receita publica por ano de tributação na página de Tabelas. Essa nós não copiamos: muda de ano, e percentual velho em página no ar é pior que percentual ausente.
 
-Não é consultoria tributária É um mapa de onde ler a regra oficial. Orientação sobre caso concreto é serviço de contador, com os seus documentos na mesa.
+Não é consultoria tributária É um mapa de onde ler a regra. Orientação sobre caso concreto é serviço de contador, com os seus documentos na mesa.
 
-Não é a Receita Federal Não falamos pelo órgão. Toda definição citada aqui tem o endereço da página oficial, para você conferir na fonte.
+Não é a Receita Federal Não falamos pelo órgão. Toda definição citada aqui tem o endereço da página da corretora, para você conferir na fonte.
 
 
 Não é a tabela do carnê-leão O que está aqui é a faixa do ganho de capital, com a fonte. A tabela mensal fica na página de Tabelas da Receita.
@@ -298,7 +298,7 @@ Pagamentos
 
 Reg. HE458373, Chipre
 
-rodapé e documentos oficiais da plataforma · lido em 29/10/2026
+rodapé e documentos da plataforma · lido em 29/10/2026
 
 Operar por empresa sem registro no Brasil não tira a sua obrigação de declarar — ela nasce de você morar aqui e ter rendimento ou bem, não de onde a plataforma está. Mas muda quem ajuda: nenhuma das duas empresas manda documento no padrão da Receita, e nenhuma responde por erro na sua declaração.
 
@@ -332,7 +332,7 @@ Fonte: Receita Federal — quem deve declarar
 
 #### 02 Rendimento recebido do exterior entra no carnê-leão?
 
-A definição oficial da Receita é esta: carnê-leão é o imposto sobre a renda mensal de pessoa física residente no Brasil recebida de outra pessoa física ou do exterior.
+A definição da Receita é esta: carnê-leão é o imposto sobre a renda mensal de pessoa física residente no Brasil recebida de outra pessoa física ou do exterior.
 
 Se o que você recebeu se encaixa nessa descrição é o que precisa ser visto caso a caso, com o extrato na mão. Esta página mostra a definição e o endereço; o enquadramento é com contador.
 
@@ -364,7 +364,7 @@ Na prática: baixe o extrato da plataforma, guarde os comprovantes de depósito 
 
 Prejuízo e obrigação de declarar são assuntos separados. A obrigatoriedade da declaração anual sai dos critérios publicados pela Receita Federal, que incluem rendimento e também posse de bem e direito.
 
-Ou seja: dá para não ter imposto a pagar e ainda assim ter de declarar. Confira os critérios na página oficial e trate o caso concreto com contador.
+Ou seja: dá para não ter imposto a pagar e ainda assim ter de declarar. Confira os critérios na página da corretora e trate o caso concreto com contador.
 
 Fonte: Receita Federal — quem deve declarar
 
@@ -394,7 +394,7 @@ Esse registro é o que permite a um contador enquadrar e calcular. Sem ele, qual
 
 Um contador, com os seus documentos na frente. Tipo de operação, forma do recebimento e volume mudam o enquadramento, e nenhuma página de internet pode olhar o seu extrato por você.
 
-Para dúvida de preenchimento, a Receita Federal publica a cada ano a sua coleção de Perguntas e Respostas do imposto de renda, que é leitura gratuita e oficial.
+Para dúvida de preenchimento, a Receita Federal publica a cada ano a sua coleção de Perguntas e Respostas do imposto de renda, que é leitura gratuita.
 
 Fonte: Receita Federal — Perguntas e Respostas do IRPF
 
@@ -457,7 +457,7 @@ trade.safirion.com
 - 01 Safarion ou Safirion: qual é a corretora? &rarr;
 - 02 Safarion, Safarion corretora e Safarion broker &rarr;
 - 03 Seis motivos para o i virar a &rarr;
-- 04 Os endereços que são oficiais &rarr;
+- 04 Os endereços que são da corretora &rarr;
 
 A resposta curta
 
@@ -465,7 +465,7 @@ A resposta curta
 
 Resposta direta para quem só quer achar o lugar certo.
 
-A corretora se escreve Safirion, com i depois do f, e não Safarion com a. É a mesma plataforma: não existe uma segunda empresa com a vogal trocada. O site oficial é safirion.com, a plataforma de operação é trade.safirion.com e quem opera é a THUNDER FLASH LLC, de Nevis.
+A corretora se escreve Safirion, com i depois do f, e não Safarion com a. É a mesma plataforma: não existe uma segunda empresa com a vogal trocada. O site da corretora é safirion.com, a plataforma de operação é trade.safirion.com e quem opera é a THUNDER FLASH LLC, de Nevis.
 
 Se você procurou "safarion", "safarion corretora" ou "safarion broker", as três buscas terminam no mesmo lugar, e esta página responde pelas três.
 
@@ -481,7 +481,7 @@ O que cada uma dessas buscas está pedindo, na prática.
 
 #### Safarion
 
-Quem digita só o nome quer achar o site. A resposta é o endereço oficial, safirion.com, e a plataforma em trade.safirion.com — e nada mais precisa ser decidido nesse momento.
+Quem digita só o nome quer achar o site. A resposta é o endereço certo, safirion.com, e a plataforma em trade.safirion.com — e nada mais precisa ser decidido nesse momento.
 
 #### Safarion corretora
 
@@ -525,15 +525,15 @@ Um grupo escreve Safarion, o próximo copia, e a variação ganha vida própria.
 
 Endereços
 
-### Os endereços que são oficiais
+### Os endereços que são da corretora
 
 Esta é a lista curta. Qualquer endereço fora dela, com a grafia que for, não é a corretora.
 
 | Endereço | O que é |
 | --- | --- |
-| safirion.com | Site oficial da corretora, com a grafia correta |
+| safirion.com | Site da corretora, com a grafia correta |
 | trade.safirion.com | A plataforma: é ali que se entra na conta e se opera |
-| instagram.com/safirionbroker | Perfil oficial no Instagram |
+| instagram.com/safirionbroker | Perfil no Instagram |
 | safirion.com.br | Este guia em português sobre a Safirion |
 
 endereços publicados pela própria corretora · lidos em 29/10/2026
@@ -553,7 +553,7 @@ Safirion é marca. Quem opera a plataforma está registrado com outro nome.
 - Regulação no Brasil Não existe
 - Pagamentos THUNDER FLASH CY LTD
 
-rodapé e documentos oficiais da plataforma · lido em 29/10/2026
+rodapé e documentos da plataforma · lido em 29/10/2026
 
 São três nomes para o mesmo serviço: a marca (Safirion), a empresa que opera (THUNDER FLASH LLC, de Nevis, registro L 22853) e a empresa que move o dinheiro (THUNDER FLASH CY LTD, de Chipre). Nenhuma é brasileira.
 
@@ -569,7 +569,7 @@ Brasil
 
 Corretora: a empresa que fica entre você e o mercado. Recebe a ordem, executa e cuida do dinheiro no caminho.
 
-Broker: a mesma coisa, em inglês. Aparece no nome porque é assim que o setor se anuncia — e é como o perfil oficial se chama no Instagram.
+Broker: a mesma coisa, em inglês. Aparece no nome porque é assim que o setor se anuncia — e é como o perfil da corretora se chama no Instagram.
 
 CFD: contrato por diferença. Você opera a variação do preço sem comprar o ativo; é o produto principal da plataforma.
 
@@ -633,9 +633,9 @@ A resposta com os dois lados, números ruins inclusive: é golpe ou não.
 
 #### Safarion e Safirion são a mesma empresa?
 
-São. É uma plataforma só, e o nome oficial dela é Safirion, com i depois do f. Safarion é a mesma marca com a vogal trocada por a.
+São. É uma plataforma só, e o nome certo dela é Safirion, com i depois do f. Safarion é a mesma marca com a vogal trocada por a.
 
-Quem opera é a THUNDER FLASH LLC, de Nevis, registro L 22853. O site oficial da marca é safirion.com.
+Quem opera é a THUNDER FLASH LLC, de Nevis, registro L 22853. O site da marca é safirion.com.
 
 #### Existe uma corretora chamada Safarion?
 
@@ -645,7 +645,7 @@ O produto principal dela é CFD, contrato por diferença, em que se opera a vari
 
 #### Safarion broker é o mesmo que Safirion broker?
 
-É. Broker é a palavra inglesa para corretora, e ela aparece colada na marca porque é assim que o setor se anuncia — o perfil oficial no Instagram é instagram.com/safirionbroker.
+É. Broker é a palavra inglesa para corretora, e ela aparece colada na marca porque é assim que o setor se anuncia — o perfil da corretora no Instagram é instagram.com/safirionbroker.
 
 A grafia correta da marca continua sendo Safirion. Não há um produto separado chamado "broker".
 
@@ -655,9 +655,9 @@ S-A-F-I-R-I-O-N: oito letras, com dois i — um depois do f e outro depois do r.
 
 Jeito de lembrar: o começo é igual a safira, a pedra. Quem escreve safira acerta a primeira metade.
 
-#### Qual é o site oficial da Safarion?
+#### Qual é o site da Safarion?
 
-O site oficial é safirion.com, com a grafia correta. A plataforma, onde se entra na conta e se opera, é trade.safirion.com, e o perfil oficial no Instagram é instagram.com/safirionbroker.
+O site da corretora é safirion.com, com a grafia correta. A plataforma, onde se entra na conta e se opera, é trade.safirion.com, e o perfil da corretora no Instagram é instagram.com/safirionbroker.
 
 Este endereço, safirion.com.br, divulga a corretora e não é ela: pode haver comissão por cadastro vindo dos nossos links.
 
@@ -691,7 +691,7 @@ Não há tabela publicada por método, então confirme na tela antes de transfer
 
 #### Por que esta página escreve Safarion?
 
-Porque é assim que a busca chega. Muita gente troca o i pelo a e precisa de alguém que diga, na primeira linha, que a grafia certa é Safirion e que o site oficial é safirion.com.
+Porque é assim que a busca chega. Muita gente troca o i pelo a e precisa de alguém que diga, na primeira linha, que a grafia certa é Safirion e que o site da corretora é safirion.com.
 
 Cada número desta página tem a fonte escrita ao lado.
 
@@ -701,7 +701,7 @@ Cada número desta página tem a fonte escrita ao lado.
 
 ### Achou a corretora certa? Comece pela demo
 
-Agora você sabe que o nome tem i, qual é o endereço oficial e qual empresa responde pela plataforma.
+Agora você sabe que o nome tem i, qual é o endereço certo e qual empresa responde pela plataforma.
 
 Se decidir seguir, abra a conta, use a demonstração e deixe valor real para depois de ler a Política de Saque. O capital aplicado pode ser perdido, e nenhum órgão brasileiro responde por ele.
 
@@ -713,10 +713,10 @@ O cadastro é feito no site da Safirion, safirion.com. Podemos receber comissão
 
 ### Fontes desta página
 
-- Site oficial da Safirion
+- Site da Safirion
 - Plataforma Safirion (login e cadastro)
 - Safirion no Reclame Aqui — lido em 13/12/2026
-- Perfil oficial no Instagram
+- Perfil no Instagram
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
 
 A plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
@@ -742,7 +742,7 @@ O cadastro é feito no site da Safirion, safirion.com. Podemos receber comissão
 
 Conta na Safirion
 
-O cadastro é feito no site oficial da plataforma, trade.safirion.com.
+O cadastro é feito direto na plataforma, trade.safirion.com.
 
 Operar envolve risco de perda do capital investido. Só para maiores de 18 anos. Link de afiliado.
 
@@ -762,7 +762,7 @@ O site não publica tabela de alavancagem por ativo, e nós não inventamos um n
 
 O valor disponível aparece na própria tela da ordem, no ativo que você escolher. Confira ali antes de abrir qualquer posição.
 
-Fonte: Site oficial da corretora
+Fonte: Site da corretora
 
 #### Dá para perder mais do que depositei na Safirion?
 
@@ -831,7 +831,7 @@ Operar com alavancagem envolve risco de perda total do capital investido. Só op
 
 ### Fontes desta página
 
-- Site oficial da corretora (documentos de risco, taxas e contas de demonstração)
+- Site da corretora (documentos de risco, taxas e contas de demonstração)
 - Plataforma de operação (tela da ordem, onde a alavancagem aparece)
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
 - Reclame Aqui — Safirion (nota, reclamações, tempo de resposta)
@@ -1000,7 +1000,7 @@ Sem app na loja, e isso não impede o uso.
 
 No iOS, a corretora anuncia o aplicativo como "em breve" — ou seja, não existe hoje. Você abre o navegador do iPhone, digita você mesmo o endereço da plataforma e entra pela conta normal. Nada muda no cadastro, no saldo ou na conferência de identidade.
 
-Se você procurar "Safirion" na loja do iPhone e aparecer algum resultado, desconfie: aplicativo que leva o nome de uma corretora sem o aplicativo oficial existir é o cenário clássico de aplicativo-isca. O oficial é safirion.com; qualquer outro endereço ou nome é terceiro.
+Se você procurar "Safirion" na loja do iPhone e aparecer algum resultado, desconfie: aplicativo que leva o nome de uma corretora que ainda não tem aplicativo é o cenário clássico de aplicativo-isca. O endereço da corretora é safirion.com; qualquer outro endereço ou nome é terceiro.
 
 Não instale, em nenhum sistema, arquivo de instalação que chegue por mensagem, grupo, anúncio ou link curto. Mesmo com o nome e o logotipo certos, esse é o vetor mais comum de roubo de conta no setor — e o golpe não vem da corretora, vem de quem usa o nome dela.
 
@@ -1008,7 +1008,7 @@ Não instale, em nenhum sistema, arquivo de instalação que chegue por mensagem
 
 Vale para o Android, e a ordem não é decorativa.
 
-- 1. Comece pelo site oficial Abra safirion.com digitando o endereço e siga o link de download que estiver lá. Nunca procure o arquivo em buscador, site de APK ou grupo de mensagem: é ali que mora a cópia falsa.
+- 1. Comece pelo site da corretora Abra safirion.com digitando o endereço e siga o link de download que estiver lá. Nunca procure o arquivo em buscador, site de APK ou grupo de mensagem: é ali que mora a cópia falsa.
 - 2. Ligue o 2FA antes de operar Entre na conta pelo app e ative a confirmação em duas etapas. Faça isso com a conta vazia, antes do primeiro depósito, para não ter dinheiro parado em conta sem a segunda camada.
 - 3. Teste na demonstração Use a conta de demonstração dentro do app por uma tarde. Veja onde fica a ordem, o saldo e a área de retirada. Descobrir isso com dinheiro real custa caro e não ensina mais nada.
 
@@ -1060,14 +1060,14 @@ A separação que decide se o dado pode ser citado.
 
 | Item | O site publica? | Onde você confere |
 | --- | --- | --- |
-| App para Android | Sim: anunciado como disponível | Pelo link de download do site oficial |
+| App para Android | Sim: anunciado como disponível | Pelo link de download do site da corretora |
 | App para iPhone | Anunciado como "em breve" | O próprio site, até a frase mudar |
 | Plataforma no navegador | Sim: abre em trade.safirion.com | Digitando o endereço você mesmo |
 | Lista de recursos do app | Não publica | Na tela, depois de instalar |
-| Versão mínima do Android | Não publica | Na ficha da loja oficial do aparelho |
-| Tamanho do arquivo | Não publica | Na ficha da loja oficial do aparelho |
+| Versão mínima do Android | Não publica | Na ficha da loja do aparelho |
+| Tamanho do arquivo | Não publica | Na ficha da loja do aparelho |
 
-site e plataforma oficiais · lidos em 29/10/2026
+site e plataforma da corretora · lidos em 29/10/2026
 
 Três "não publica" em seis linhas, e em todos eles a coluna da direita tem um caminho. O dado existe no aparelho; o que falta é ele estar no site antes de você se cadastrar. Quem decide pelo celular costuma decidir rápido, e é justamente aí que a informação faltando custa mais.
 
@@ -1078,7 +1078,7 @@ Os vazios
 Escrito como está, sem número inventado.
 
 - Data da versão para iOS. O site diz "em breve" e não publica prazo nem mês.
-- Versão mínima de Android e tamanho do arquivo. O site não publica; a ficha da loja oficial mostra.
+- Versão mínima de Android e tamanho do arquivo. O site não publica; a ficha da loja mostra.
 - Lista de recursos exclusivos do app. O site não publica comparação com o navegador.
 - Política de privacidade do aplicativo em separado. O site não publica documento específico do app.
 - Mínimo de saque pelo app. O site não publica, aqui nem no navegador; o prazo são três dias úteis.
@@ -1090,14 +1090,14 @@ De quem é o app
 
 ### Quem assina o aplicativo que você instala
 
-Dados do rodapé do próprio site e dos documentos oficiais.
+Dados do rodapé do próprio site e dos documentos.
 
 - THUNDER FLASH LLC Empresa operadora da plataforma
 - L 22853 Registro em Nevis, Caribe
 - THUNDER FLASH CY LTD Pagamentos Reg. HE458373, Chipre
 - Não existe Regulação no Brasil não é regulada pela CVM
 
-rodapé e documentos oficiais da plataforma · lido em 29/10/2026
+rodapé e documentos da plataforma · lido em 29/10/2026
 
 O aplicativo que pede acesso ao seu celular é de uma empresa de fora: a THUNDER FLASH LLC, de Nevis, com pagamentos pela THUNDER FLASH CY LTD, de Chipre. A Safirion não é regulada pela CVM, e nenhum órgão brasileiro responde por travamento, perda de ordem ou falha do app.
 
@@ -1109,7 +1109,7 @@ A RESPOSTA CURTA A FICHA QUEM USA IPHONE O CAMINHO SEGURO
 
 ### Vai instalar? Comece pela conta
 
-Crie a conta, ligue a confirmação em duas etapas e só então baixe o aplicativo pelo caminho do site oficial. Na demonstração, uma tarde basta para conhecer as telas.
+Crie a conta, ligue a confirmação em duas etapas e só então baixe o aplicativo pelo caminho do site da corretora. Na demonstração, uma tarde basta para conhecer as telas.
 
 Operar envolve risco de perder o capital investido. Só opere com dinheiro que você pode perder.
 
@@ -1121,11 +1121,11 @@ Todas as perguntas 10
 
 #### Onde baixar o app da Safirion para Android?
 
-Pelo link de download que está no site oficial, safirion.com, aberto por você mesmo digitando o endereço. É o único caminho que não depende da boa-fé de terceiro.
+Pelo link de download que está no site da corretora, safirion.com, aberto por você mesmo digitando o endereço. É o único caminho que não depende da boa-fé de terceiro.
 
 Não procure o arquivo em buscador, site de APK ou grupo de mensagem: cópia modificada de app de corretora existe e rouba senha.
 
-Fonte: Site oficial da corretora
+Fonte: Site da corretora
 
 #### A Safirion tem app para iPhone?
 
@@ -1137,7 +1137,7 @@ No iPhone, o caminho é o navegador do celular: digite o endereço da plataforma
 
 Não. Arquivo de instalação que chega por mensagem, grupo, anúncio ou link curto é o vetor mais comum de roubo de conta no setor, mesmo com nome e logotipo certos.
 
-Apague e instale pelo caminho que começa no site oficial. Se já instalou, troque a senha de outro aparelho e ligue a confirmação em duas etapas (2FA).
+Apague e instale pelo caminho que começa no site da corretora. Se já instalou, troque a senha de outro aparelho e ligue a confirmação em duas etapas (2FA).
 
 #### O que muda entre o app da Safirion e o navegador do celular?
 
@@ -1189,7 +1189,7 @@ Fonte: reclameaqui.com.br/empresa/safirion
 
 ### Fontes desta página
 
-- Site oficial da corretora (anúncio do app Android e do iOS "em breve")
+- Site da corretora (anúncio do app Android e do iOS "em breve")
 - Plataforma de operação, que abre no navegador do celular
 - Reclame Aqui — Safirion (nota, reclamações, tempo de resposta)
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
@@ -1307,7 +1307,7 @@ A última linha é a que mais pega brasileiro: plataforma estrangeira costuma of
 
 ### De quem é o outro lado de cada ativo
 
-Dados do rodapé do próprio site e dos documentos oficiais.
+Dados do rodapé do próprio site e dos documentos.
 
 Empresa
 
@@ -1333,7 +1333,7 @@ Regulação no Brasil
 
 não é regulada pela CVM
 
-rodapé e documentos oficiais da plataforma · lido em 29/10/2026
+rodapé e documentos da plataforma · lido em 29/10/2026
 
 Em CFD, o seu contrato é com a plataforma: a THUNDER FLASH LLC, de Nevis, com pagamentos pela THUNDER FLASH CY LTD, de Chipre. A Safirion não é regulada pela CVM, e nenhum órgão brasileiro fiscaliza a formação do preço que aparece na sua tela nem a lista de ativos oferecida.
 
@@ -1367,7 +1367,7 @@ O site informa mais de 130 ativos e não publica a lista nominal. As categorias 
 
 A lista real da sua conta aparece na plataforma. Abra a conta de demonstração, que não exige depósito, e leia o catálogo na tela.
 
-Fonte: Site oficial da corretora
+Fonte: Site da corretora
 
 #### 02 Onde vejo a lista completa dos ativos da Safirion?
 
@@ -1437,7 +1437,7 @@ Operar envolve risco de perda do capital investido. Só para maiores de 18 anos.
 
 ### Fontes desta página
 
-- Site oficial da corretora (total de ativos e documentos da conta)
+- Site da corretora (total de ativos e documentos da conta)
 - Plataforma de operação (catálogo de ativos na tela)
 - Reclame Aqui — Safirion (nota, reclamações, tempo de resposta)
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
@@ -1465,7 +1465,7 @@ O cadastro é feito no site da Safirion, safirion.com. Podemos receber comissão
 
 Conta na Safirion
 
-O cadastro é feito no site oficial da plataforma, trade.safirion.com.
+O cadastro é feito direto na plataforma, trade.safirion.com.
 
 Operar envolve risco de perda do capital investido. Só para maiores de 18 anos. Link de afiliado.
 
@@ -1477,7 +1477,7 @@ FAQ
 
 São. Broker é a palavra inglesa para corretora, e ela aparece colada na marca porque é assim que o setor se anuncia. Não existe uma segunda empresa chamada "Safirion Broker".
 
-Quem opera a plataforma é a THUNDER FLASH LLC, de Nevis, registro L 22853. O site oficial é safirion.com.
+Quem opera a plataforma é a THUNDER FLASH LLC, de Nevis, registro L 22853. O site da corretora é safirion.com.
 
 #### O que significa broker em português?
 
@@ -1491,9 +1491,9 @@ Não. A plataforma é operada pela THUNDER FLASH LLC, de Nevis, e os pagamentos 
 
 O efeito prático: nenhum órgão brasileiro garante o seu saldo. Sobra o atendimento da empresa, o Reclame Aqui ou a via judicial. A conta inteira está na página Safirion é regulada pela CVM? Não — e o que muda.
 
-#### Qual é o site oficial do Safirion Broker?
+#### Qual é o site do Safirion Broker?
 
-O site oficial é safirion.com. A plataforma, onde se entra na conta e se opera, é trade.safirion.com, e o perfil oficial no Instagram é instagram.com/safirionbroker.
+O site da corretora é safirion.com. A plataforma, onde se entra na conta e se opera, é trade.safirion.com, e o perfil da corretora no Instagram é instagram.com/safirionbroker.
 
 Este endereço aqui divulga a corretora e não é ela: pode haver comissão por cadastro vindo dos nossos links.
 
@@ -1531,7 +1531,7 @@ Fonte: reclameaqui.com.br/empresa/safirion
 
 ### Entendeu a palavra? Comece pela demo
 
-Agora você sabe que broker é corretora, qual é o endereço oficial e qual empresa responde pela plataforma.
+Agora você sabe que broker é corretora, qual é o endereço certo e qual empresa responde pela plataforma.
 
 Se decidir seguir, abra a conta, use a demonstração e deixe valor real para depois de ler a Política de Saque. O capital aplicado pode ser perdido, e nenhum órgão brasileiro responde por ele.
 
@@ -1546,7 +1546,7 @@ Se decidir seguir, abra a conta, use a demonstração e deixe valor real para de
 
 ### Fontes desta página
 
-- Site oficial da Safirion
+- Site da Safirion
 - Plataforma Safirion (login e cadastro)
 - Safirion no Reclame Aqui — lido em 13/12/2026
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
@@ -1572,7 +1572,7 @@ O cadastro é feito no site da Safirion, safirion.com. Podemos receber comissão
 
 Conta na Safirion
 
-O cadastro é feito no site oficial da plataforma, trade.safirion.com.
+O cadastro é feito direto na plataforma, trade.safirion.com.
 
 Operar envolve risco de perda do capital investido. Só para maiores de 18 anos. Link de afiliado.
 
@@ -1612,7 +1612,7 @@ E a promessa escrita que existe para cobrar é a da Política de Saque: três di
 
 #### A Safirion tem conta de demonstração?
 
-A corretora publica um documento oficial de contas de demonstração, com as regras dessa conta. A disponibilidade e o saldo de demonstração aparecem no painel depois do cadastro.
+A corretora publica um documento de contas de demonstração, com as regras dessa conta. A disponibilidade e o saldo de demonstração aparecem no painel depois do cadastro.
 
 Use antes de depositar: é o passo que custa zero e mostra as telas, os +130 ativos e o seu próprio comportamento.
 
@@ -1620,7 +1620,7 @@ Use antes de depositar: é o passo que custa zero e mostra as telas, os +130 ati
 
 Sim. A plataforma funciona no navegador do celular e tem aplicativo para Android. A versão para iOS está anunciada pela corretora como "em breve": no iPhone, hoje, o caminho é o navegador.
 
-Baixe o aplicativo só pelo caminho oficial. Arquivo de instalação que chega por mensagem é vetor de fraude.
+Baixe o aplicativo só pelo caminho da própria corretora. Arquivo de instalação que chega por mensagem é vetor de fraude.
 
 #### Esqueci a senha. Como recupero?
 
@@ -1661,7 +1661,7 @@ Operar envolve risco de perder o capital investido. Só opere com dinheiro que v
 
 ### Fontes desta página
 
-- Site oficial da corretora
+- Site da corretora
 - Plataforma da corretora
 - Reclame Aqui — Safirion (nota, reclamações, tempo de resposta)
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
@@ -1790,7 +1790,7 @@ O dado que define a quem você cobra se o dinheiro não vier.
 - L 22853 Registro em Nevis, Caribe
 - Não existe Regulação no Brasil não é regulada pela CVM
 
-rodapé e documentos oficiais da plataforma · lido em 29/10/2026
+rodapé e documentos da plataforma · lido em 29/10/2026
 
 São duas empresas de fora. A plataforma é operada pela THUNDER FLASH LLC, registrada em Nevis sob o número L 22853, e o pagamento passa pela THUNDER FLASH CY LTD, de Chipre, registro HE458373. O dinheiro que você pede de volta vem desse segundo lado.
 
@@ -1837,7 +1837,7 @@ reclameaqui.com.br/empresa/safirion · lido em 13/12/2026
 
 A empresa aparece, mas devagar: 100% das 86 reclamações do período estão respondidas e 70,7% resolvidas, com tempo médio de 3d 9h até a primeira resposta.
 
-O canal público funciona como pressão, não como pressa: a ordem é suporte oficial com protocolo primeiro, e o Reclame Aqui quando o suporte não resolve.
+O canal público funciona como pressão, não como pressa: a ordem é suporte da corretora com protocolo primeiro, e o Reclame Aqui quando o suporte não resolve.
 
 Antes de culpar a plataforma
 
@@ -1882,9 +1882,9 @@ Da conta de demonstração ao saque medido, nesta sequência.
 | Depósito mínimo | US$ 10, segundo o site | Que o pagamento entra e com qual método ele fica vinculado |
 | Primeiro saque pequeno | O valor que você aceita perder | O prazo real de retirada, medido na sua conta — o documento fala em três dias úteis |
 
-plataforma e documentos oficiais · lidos em 29/10/2026
+plataforma e documentos · lidos em 29/10/2026
 
-Essa ordem não deixa a plataforma mais segura: deixa você com mais informação a cada passo, pagando o mínimo por ela. Quem começa pelo depósito grande compra o aprendizado no valor errado. Se em qualquer etapa o resultado for diferente do esperado, pare ali. O botão CRIAR CONTA desta página leva ao cadastro na plataforma oficial.
+Essa ordem não deixa a plataforma mais segura: deixa você com mais informação a cada passo, pagando o mínimo por ela. Quem começa pelo depósito grande compra o aprendizado no valor errado. Se em qualquer etapa o resultado for diferente do esperado, pare ali. O botão CRIAR CONTA desta página leva ao cadastro na plataforma.
 
 ### Perguntas frequentes
 
@@ -1894,7 +1894,7 @@ Pela própria plataforma: com a conta verificada no KYC (conferência de identid
 
 Guarde data, hora, valor e imagem de tela do pedido. Como o prazo tem duas versões, esse registro é a sua única referência de tempo.
 
-Fonte: Site oficial da corretora
+Fonte: Site da corretora
 
 #### Qual é o prazo de saque da Safirion?
 
@@ -1928,7 +1928,7 @@ Os meios disponíveis aparecem na tela de retirada e variam por país. O site n�
 
 #### A Safirion não paga? O que fazer se o saque não cair?
 
-Primeiro, confira o óbvio: KYC concluído, titular igual, dados bancários corretos e nenhuma posição aberta prendendo o saldo. Depois, abra caso no suporte oficial e guarde o protocolo.
+Primeiro, confira o óbvio: KYC concluído, titular igual, dados bancários corretos e nenhuma posição aberta prendendo o saldo. Depois, abra caso no suporte da corretora e guarde o protocolo.
 
 Sem solução, registre a cronologia no Reclame Aqui. A empresa respondeu 100% das 86 reclamações do período, com tempo médio de 3d 9h — ou seja, resposta vem, mas não no mesmo dia.
 
@@ -1972,7 +1972,7 @@ O cadastro é feito no site da Safirion, safirion.com. Podemos receber comissão
 
 ### Fontes desta página
 
-- Site oficial da corretora
+- Site da corretora
 - Plataforma de operação (área da conta e retirada)
 - Reclame Aqui — Safirion (nota, reclamações, resolução, tempo de resposta)
 - CVM — Como escolher a corretora (ou outro participante do mercado)
@@ -2080,7 +2080,7 @@ O que muda de uma para a outra, item por item.
 | Saque | Não existe | Existe, sem prazo de validade no contrato |
 | Risco | Nenhum | Perda do capital investido |
 
-site e plataforma oficiais · lidos em 29/10/2026
+site e plataforma da corretora · lidos em 29/10/2026
 
 A linha que mais engana é a primeira. Um mês bom na demo é um resultado sobre dinheiro que não existe; o mesmo mês com saldo real inclui as decisões que você não toma quando dói. Trate a demo como teste de ferramenta, não como prova de método.
 
@@ -2148,7 +2148,7 @@ Pagamentos
 
 Reg. HE458373, Chipre
 
-rodapé e documentos oficiais da plataforma · lido em 29/10/2026
+rodapé e documentos da plataforma · lido em 29/10/2026
 
 A plataforma é operada pela THUNDER FLASH LLC, de Nevis (L 22853), e os pagamentos passam pela THUNDER FLASH CY LTD, de Chipre (HE458373). A Safirion não é regulada pela CVM: nenhum órgão brasileiro fiscaliza a operação nem garante o saldo da conta.
 
@@ -2186,7 +2186,7 @@ Sim. A plataforma oferece conta de demonstração com saldo fictício, usada pel
 
 Dá para operar os +130 ativos sem depositar. É o único teste da plataforma que não custa nada.
 
-Fonte: Site oficial da corretora
+Fonte: Site da corretora
 
 #### 02 A conta demo da Safirion é grátis?
 
@@ -2258,7 +2258,7 @@ Operar envolve risco de perda do capital investido. Só para maiores de 18 anos.
 
 ### Fontes desta página
 
-- Site oficial da corretora
+- Site da corretora
 - Plataforma de operação (conta de demonstração e seletor de conta)
 - Reclame Aqui — Safirion (nota, reclamações, resolução, tempo de resposta)
 - CVM — Como escolher a corretora (ou outro participante do mercado)
@@ -2370,7 +2370,7 @@ O que dá e o que não dá para afirmar, com fonte.
 
 A resposta honesta: o site não publica a lista de métodos de pagamento aceitos, nem o mínimo de cada um. Os métodos disponíveis para você aparecem na área de depósito dentro da conta, e podem variar conforme o país.
 
-Não vamos escrever uma lista de métodos que não conseguimos ler em fonte oficial — isso é exatamente o tipo de informação inventada que faz alguém transferir dinheiro pelo caminho errado. Crie a conta, abra a área de depósito e veja o que existe para o seu caso.
+Não vamos escrever uma lista de métodos que não conseguimos ler em fonte pública — isso é exatamente o tipo de informação inventada que faz alguém transferir dinheiro pelo caminho errado. Crie a conta, abra a área de depósito e veja o que existe para o seu caso.
 
 Telas reais da plataforma Safirion.
 
@@ -2384,7 +2384,7 @@ Nunca por Pix a pessoa física Pix para CPF de "gestor", "mesa" ou "operador" n�
 
 Confirme o endereço Digite você mesmo o endereço da plataforma antes de pagar. Página de depósito falsa vem por link recebido.
 
-Taxa para liberar saque é golpe Cobrança avulsa em canal privado para "liberar" uma retirada é roteiro de fraude. Confira a tabela oficial de taxas.
+Taxa para liberar saque é golpe Cobrança avulsa em canal privado para "liberar" uma retirada é roteiro de fraude. Confira a tabela de taxas.
 
 Verifique a conta antes Faça a conferência de identidade (KYC) antes de depositar. Conta não verificada não saca, e o prazo são três dias úteis.
 
@@ -2394,7 +2394,7 @@ Quatro custos que existem em qualquer corretora — aqui, sem tabela pública.
 
 Spread. A diferença entre o preço de compra e o de venda é o custo embutido em cada operação. O site não publica a tabela de spread por ativo.
 
-Taxa de depósito. O site não publica valores. A tabela oficial é o documento de taxas gerais publicado pela própria corretora — leia antes do primeiro depósito.
+Taxa de depósito. O site não publica valores. A tabela é o documento de taxas gerais publicado pela própria corretora — leia antes do primeiro depósito.
 
 Taxa de saque. O documento de Taxas Gerais publica 2% a partir do segundo saque do mês; o mínimo de retirada não é publicado.
 
@@ -2434,11 +2434,11 @@ Valor mínimo de saque. O site não publica o piso de retirada.
 
 Tabela de spread por ativo. O site não publica o custo embutido em cada operação.
 
-Política de reembolso. O site não publica. Os documentos oficiais tratam de saque e pagamento, não de devolução.
+Política de reembolso. O site não publica. Os documentos tratam de saque e pagamento, não de devolução.
 
 ### As duas empresas do outro lado
 
-Dados do rodapé do próprio site e dos documentos oficiais.
+Dados do rodapé do próprio site e dos documentos.
 
 THUNDER FLASH LLC
 
@@ -2464,7 +2464,7 @@ Pagamentos
 
 Reg. HE458373, Chipre
 
-rodapé e documentos oficiais da plataforma · lido em 29/10/2026
+rodapé e documentos da plataforma · lido em 29/10/2026
 
 O seu depósito sai do Brasil. A plataforma é operada por empresa de Nevis e o pagamento é processado por empresa de Chipre; a Safirion não é regulada pela CVM e não existe fundo garantidor brasileiro sobre o saldo da conta de operação.
 
@@ -2490,7 +2490,7 @@ O site informa que o depósito começa em US$ 10 e que o valor mínimo pode vari
 
 Confirme ali antes de transferir: o site não publica tabela de mínimo por método.
 
-Fonte: Site oficial da corretora
+Fonte: Site da corretora
 
 #### 02 Quanto é US$ 10 em reais na Safirion?
 
@@ -2506,7 +2506,7 @@ Não inventamos uma lista. O que é certo: depósito legítimo acontece dentro d
 
 #### 04 A Safirion cobra taxa de depósito?
 
-O site não lista valores de taxa. A tabela oficial é o documento de taxas gerais publicado pela própria corretora — leia antes do primeiro depósito.
+O site não lista valores de taxa. A tabela é o documento de taxas gerais publicado pela própria corretora — leia antes do primeiro depósito.
 
 Separe isso do custo do seu meio de pagamento: câmbio e tributos de transferência internacional são cobrados por quem processa o pagamento, não pela corretora.
 
@@ -2518,7 +2518,7 @@ A medida honesta é sua: deposite o mínimo, peça um saque pequeno e cronometre
 
 #### 06 Preciso depositar para usar a Safirion?
 
-Não para começar. O cadastro e a navegação não exigem depósito, e a corretora publica documento oficial de contas de demonstração — o saldo de demonstração aparece no painel depois do cadastro.
+Não para começar. O cadastro e a navegação não exigem depósito, e a corretora publica documento de contas de demonstração — o saldo de demonstração aparece no painel depois do cadastro.
 
 Use a demonstração primeiro: ela mostra as telas e os +130 ativos sem dinheiro seu.
 
@@ -2558,7 +2558,7 @@ Operar envolve risco de perda do capital investido. Só para maiores de 18 anos.
 
 ### Fontes desta página
 
-- Site oficial da corretora
+- Site da corretora
 - Plataforma da corretora (área de depósito)
 - Reclame Aqui — Safirion (nota, reclamações, tempo de resposta)
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
@@ -2700,7 +2700,7 @@ A ordem que resolve mais rápido, e o que não ajuda.
 - Refaça a foto, não o documento. Na maioria dos casos o problema é luz, corte ou reflexo — não o papel.
 - Troque o tipo de documento. Se a identidade não passa, tente habilitação ou passaporte, se você tiver.
 - Guarde data, hora e protocolo de cada envio, com imagem de tela. É o que sustenta a cobrança se demorar.
-- Abra o suporte pelo canal oficial, de dentro da conta. Nunca por número ou perfil que alguém mandou.
+- Abra o suporte pelo canal da corretora, de dentro da conta. Nunca por número ou perfil que alguém mandou.
 - Não deposite enquanto não verificar. Dinheiro parado em conta pendente é o pior lugar para esperar.
 
 O último item é o mais importante e o mais ignorado. A sequência que evita dor de cabeça é sempre a mesma: verifica, depois deposita o mínimo, depois pede um saque pequeno. Quem inverte descobre a pendência com dinheiro dentro e com prazo só no documento para cobrar.
@@ -2720,7 +2720,7 @@ Serve para você saber de quem cobrar em cada etapa.
 | Motivo de uma reprovação | Da corretora | Não publica lista de motivos |
 | Guarda e uso do seu documento | Da corretora | Política de identidade, sem detalhe de retenção |
 
-site e plataforma oficiais · lidos em 29/10/2026
+site e plataforma da corretora · lidos em 29/10/2026
 
 Três linhas são suas e três são dela — e, nas três dela, não existe prazo nem critério publicado. Isso não é ilegal e é comum em plataforma estrangeira, mas muda a sua estratégia: você faz a sua parte com perfeição, porque é a única parte que você controla.
 
@@ -2743,14 +2743,14 @@ Para onde vai
 
 ### Em que mãos o seu documento fica
 
-Dados do rodapé do próprio site e dos documentos oficiais.
+Dados do rodapé do próprio site e dos documentos.
 
 - THUNDER FLASH LLC Empresa operadora da plataforma
 - L 22853 Registro em Nevis, Caribe
 - THUNDER FLASH CY LTD Pagamentos Reg. HE458373, Chipre
 - Não existe Regulação no Brasil não é regulada pela CVM
 
-rodapé e documentos oficiais da plataforma · lido em 29/10/2026
+rodapé e documentos da plataforma · lido em 29/10/2026
 
 A foto do seu documento vai para uma empresa de fora: a THUNDER FLASH LLC, de Nevis, com pagamentos pela THUNDER FLASH CY LTD, de Chipre. A Safirion não é regulada pela CVM e nenhum órgão brasileiro fiscaliza como esse arquivo é guardado.
 
@@ -2764,7 +2764,7 @@ O site não publica a lista fechada, e nós não inventamos uma. O que a tela da
 
 No setor, o padrão são três envios: documento com foto dentro da validade, uma selfie e um comprovante de endereço no seu nome. Separe os três antes de começar.
 
-Fonte: Site oficial da corretora
+Fonte: Site da corretora
 
 #### Por que a Safirion pede foto do meu documento?
 
@@ -2842,7 +2842,7 @@ O cadastro é feito no site da Safirion, safirion.com. Podemos receber comissão
 
 ### Fontes desta página
 
-- Site oficial da corretora (política de identidade e de combate à lavagem de dinheiro)
+- Site da corretora (política de identidade e de combate à lavagem de dinheiro)
 - Plataforma de operação (tela de envio de documentos)
 - Reclame Aqui — Safirion (nota, reclamações, tempo de resposta)
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
@@ -3009,7 +3009,7 @@ Nome dos sócios. O site não publica as pessoas físicas por trás da empresa.
 
 Endereço físico de atendimento. O site não publica. O contato é digital.
 
-Política de reembolso. O site não publica. Os documentos oficiais tratam de saque e pagamento, não de devolução.
+Política de reembolso. O site não publica. Os documentos tratam de saque e pagamento, não de devolução.
 
 Não inventamos número para preencher nenhum desses seis. Quando a resposta não existe em fonte pública, a frase aqui é sempre a mesma: o site não publica.
 
@@ -3017,7 +3017,7 @@ Isso é custo real, não formalidade. O prazo escrito está no documento, e é p
 
 ### A empresa por trás da plataforma
 
-Dados do rodapé do próprio site e dos documentos oficiais.
+Dados do rodapé do próprio site e dos documentos.
 
 THUNDER FLASH LLC
 
@@ -3043,7 +3043,7 @@ Pagamentos
 
 Reg. HE458373, Chipre
 
-rodapé e documentos oficiais da plataforma · lido em 29/10/2026
+rodapé e documentos da plataforma · lido em 29/10/2026
 
 Ter empresa identificada é melhor do que não ter. Mas empresa de fora não responde a órgão brasileiro, e esse é o ponto que separa esta plataforma de uma corretora com registro no país.
 
@@ -3059,11 +3059,11 @@ Gestor que opera por você Alguém oferece operar a sua conta e pede a senha, ou
 
 Grupo com lucro garantido Grupo que promete percentual fixo por dia não fala pela corretora e contraria a própria divulgação de risco dela. Operar envolve risco de perda do capital.
 
-Aplicativo de fora da loja Arquivo de instalação enviado por mensagem é vetor de fraude. O aplicativo é de Android e deve vir do caminho oficial; para iPhone, a corretora anuncia "em breve".
+Aplicativo de fora da loja Arquivo de instalação enviado por mensagem é vetor de fraude. O aplicativo é de Android e deve vir do caminho da própria corretora; para iPhone, a corretora anuncia "em breve".
 
 Suporte que liga primeiro Ninguém do suporte precisa da sua senha nem do código de confirmação em duas etapas. Quem pede isso está roubando a conta, não ajudando.
 
-Pedido de taxa para liberar saque Cobrança avulsa para "liberar" um saque, feita por pessoa em canal privado, é o roteiro mais antigo do setor. Confira a tabela oficial de taxas da corretora.
+Pedido de taxa para liberar saque Cobrança avulsa para "liberar" um saque, feita por pessoa em canal privado, é o roteiro mais antigo do setor. Confira a tabela de taxas da corretora.
 
 ### Como testar em uma semana
 
@@ -3099,7 +3099,7 @@ Fonte: reclameaqui.com.br/empresa/safirion
 
 O saque é pedido dentro da plataforma, depois da conferência de identidade (KYC, verificação de documentos). A política publica três dias úteis e não o valor mínimo, então não existe promessa escrita para cobrar.
 
-A medida real é a sua: deposite o mínimo, peça um saque pequeno e cronometre. Se atrasar, o caminho é o suporte oficial e, se travar, o Reclame Aqui — onde a média de resposta é 3d 9h.
+A medida real é a sua: deposite o mínimo, peça um saque pequeno e cronometre. Se atrasar, o caminho é o suporte da corretora e, se travar, o Reclame Aqui — onde a média de resposta é 3d 9h.
 
 #### 03 A Safirion é uma corretora regulada no Brasil?
 
@@ -3137,7 +3137,7 @@ Digite o endereço você mesmo. O site institucional é safirion.com e a platafo
 
 E ative a confirmação em duas etapas (2FA) na conta. Nenhum atendente legítimo pede a sua senha ou o código de 2FA.
 
-Fonte: Site oficial da corretora
+Fonte: Site da corretora
 
 #### 08 Alguém ofereceu operar minha conta na Safirion. É seguro?
 
@@ -3171,7 +3171,7 @@ Operar envolve risco de perda do capital investido. Só para maiores de 18 anos.
 
 - Reclame Aqui — Safirion (os oito números de reputação)
 - Reclame Aqui — Safirion, lista de reclamações
-- Site oficial da corretora
+- Site da corretora
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
 - CVM — Como escolher a corretora (ou outro participante do mercado)
 
@@ -3266,7 +3266,7 @@ Três passos, de graça, sem depender de site de divulgação.
 
 #### 01 Abra o Cadastro Geral da CVM
 
-A própria página de corretoras e distribuidoras do órgão manda acessar o Cadastro Geral na Central de Sistemas da CVM. É a lista oficial de quem tem registro.
+A própria página de corretoras e distribuidoras do órgão manda acessar o Cadastro Geral na Central de Sistemas da CVM. É a lista de quem tem registro.
 
 #### 02 Busque pelo nome e pelo CNPJ
 
@@ -3282,7 +3282,7 @@ A CVM também avisa de um risco que a consulta não resolve: golpista usa nome, 
 
 ### A empresa por trás da plataforma
 
-Dados do rodapé do próprio site e dos documentos oficiais.
+Dados do rodapé do próprio site e dos documentos.
 
 THUNDER FLASH LLC Empresa · operadora da plataforma
 
@@ -3292,11 +3292,11 @@ Não existe Regulação no Brasil · não é regulada pela CVM
 
 THUNDER FLASH CY LTD Pagamentos · Reg. HE458373, Chipre
 
-rodapé e documentos oficiais da plataforma · lido em 29/10/2026
+rodapé e documentos da plataforma · lido em 29/10/2026
 
 São duas empresas e dois países: a operação da plataforma fica em Nevis, no Caribe, e o processamento de pagamento fica em Chipre. Nenhuma das duas tem registro no Brasil, e esse arranjo é comum entre plataformas internacionais que aceitam cliente brasileiro.
 
-O efeito para você é concreto: o contrato que você aceita no cadastro é com empresa estrangeira, e a regra escrita nos documentos da corretora é a regra que vale. Leia os documentos oficiais — saque, taxas, divulgação de risco e conta de demonstração — antes do primeiro depósito.
+O efeito para você é concreto: o contrato que você aceita no cadastro é com empresa estrangeira, e a regra escrita nos documentos da corretora é a regra que vale. Leia os documentos — saque, taxas, divulgação de risco e conta de demonstração — antes do primeiro depósito.
 
 ### O que muda na prática
 
@@ -3350,7 +3350,7 @@ Se você viu alguma dessas quatro frases em uma página sobre a Safirion, essa p
 
 Nenhuma substitui registro. Todas reduzem o prejuízo possível.
 
-- 1. Leia os documentos oficiais Saque, taxas, divulgação de risco e conta de demonstração são publicados pela própria corretora. É o contrato que vale, já que a lei brasileira não entra.
+- 1. Leia os documentos Saque, taxas, divulgação de risco e conta de demonstração são publicados pela própria corretora. É o contrato que vale, já que a lei brasileira não entra.
 - 2. Use a conta de demonstração Conheça as telas e os ativos sem dinheiro seu. É o único teste que custa zero e responde se a plataforma serve para você.
 - 3. Deposite o mínimo e meça o saque O site diz que o depósito começa em US$ 10. Deposite o mínimo, peça um saque pequeno e cronometre: como o prazo tem duas versões, a sua medida é a única que existe.
 
@@ -3400,7 +3400,7 @@ Fonte: reclameaqui.com.br/empresa/safirion
 
 Não existe fundo garantidor brasileiro sobre o saldo da conta de operação, em nenhum valor. Isso vale para qualquer plataforma sem registro no país, não só para esta.
 
-O que existe é a política interna da própria empresa, descrita nos documentos oficiais dela. Leia a política de saque e a de pagamento antes do primeiro depósito.
+O que existe é a política interna da própria empresa, descrita nos documentos dela. Leia a política de saque e a de pagamento antes do primeiro depósito.
 
 #### 05 Como consultar se uma corretora tem registro na CVM?
 
@@ -3459,7 +3459,7 @@ Operar envolve risco de perda do capital investido. Só para maiores de 18 anos.
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
 - CVM — Como escolher a corretora (ou outro participante do mercado)
 - Reclame Aqui — Safirion (nota, reclamações, tempo de resposta)
-- Site oficial da corretora
+- Site da corretora
 
 A plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
 
@@ -3571,7 +3571,7 @@ A quarta linha é a que mais atrapalha: sem saber se o saque é processado em di
 
 ### De que país vem o relógio da plataforma
 
-Dados do rodapé do próprio site e dos documentos oficiais.
+Dados do rodapé do próprio site e dos documentos.
 
 THUNDER FLASH LLC
 
@@ -3597,7 +3597,7 @@ Regulação no Brasil
 
 não é regulada pela CVM
 
-rodapé e documentos oficiais da plataforma · lido em 29/10/2026
+rodapé e documentos da plataforma · lido em 29/10/2026
 
 A plataforma é operada pela THUNDER FLASH LLC, de Nevis, com pagamentos pela THUNDER FLASH CY LTD, de Chipre — dois fusos que não são o seu. Horário comercial de quem responde não é o horário comercial daqui, e o site não publica a faixa.
 
@@ -3608,7 +3608,7 @@ A Safirion não é regulada pela CVM, e nenhum órgão brasileiro fiscaliza jane
 - Login e acesso na Safirion Login da Safirion: o acesso é em trade.safirion.com, com 2FA e KYC. Como conferir o endereço antes de digitar a senha e o que fazer quando o login falha.
 - Como funciona a plataforma da Safirion Como funciona a plataforma da Safirion: +130 ativos em CFD, acesso no navegador e app Android, 2FA e KYC. O que ela não publica, lido em 29/10/2026.
 - Safirion no Reclame Aqui Safirion no Reclame Aqui: nota 7,6 de 10, 86 reclamações, 70,7% resolvidas, 100% respondidas e 3d 9h de tempo médio de resposta. Lido em 13/12/2026.
-- Como falar com o suporte da Safirion Suporte da Safirion: os quatro endereços oficiais que dá para conferir, o que o site não publica (telefone, e-mail, endereço) e o caminho da cobrança.
+- Como falar com o suporte da Safirion Suporte da Safirion: os quatro endereços da corretora que dá para conferir, o que o site não publica (telefone, e-mail, endereço) e o caminho da cobrança.
 - Taxas e custos da Safirion Taxas da Safirion: o único preço publicado é o depósito de US$ 10. A tabela de spread por ativo o site não publica. Como medir o seu custo real você mesmo.
 - Safirion contra as outras corretoras Safirion contra corretora brasileira, por categoria conferível: onde ela ganha, onde ela perde e as células que ficam vazias por falta de dado publicado.
 
@@ -3704,7 +3704,7 @@ Operar envolve risco de perda do capital investido. Só para maiores de 18 anos.
 - Tokyo Stock Exchange — sessões da manhã e da tarde (página pública da bolsa)
 - Australian Securities Exchange — horário de negociação normal (página pública da bolsa)
 - TradingView — perguntas frequentes sobre o mercado de moedas e suas sessões
-- Site oficial da corretora
+- Site da corretora
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
 
 A plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
@@ -3723,7 +3723,7 @@ Já tem conta? Entrar na plataforma
 9:41
 
 - Onde se faz o login da Safirion
-- Os endereços oficiais — e este não é um deles
+- Os endereços da corretora — e este não é um deles
 - Os três passos para entrar
 - Seis motivos para o login falhar
 
@@ -3733,7 +3733,7 @@ A resposta curta
 
 O endereço e as condições, em um parágrafo.
 
-Login de plataforma de operação é alvo fácil: basta um endereço parecido para a senha ir embora. Aqui estão os endereços oficiais, o caminho do acesso com confirmação em duas etapas e o que fazer quando a entrada falha.
+Login de plataforma de operação é alvo fácil: basta um endereço parecido para a senha ir embora. Aqui estão os endereços da corretora, o caminho do acesso com confirmação em duas etapas e o que fazer quando a entrada falha.
 
 ### Tudo o que este guia cobre
 
@@ -3769,18 +3769,18 @@ SuporteConversa com o suporte dentro do app
 
 A lista curta
 
-### Os endereços oficiais — e este não é um deles
+### Os endereços da corretora — e este não é um deles
 
 Qualquer outro endereço com nome parecido não está nesta lista.
 
 Tela real da plataforma
 
 - trade.safirion.com Plataforma e login onde se entra na conta
-- safirion.com Site da corretora o site oficial, não é este
+- safirion.com Site da corretora o site da corretora, não é este
 - 2FA Segurança da conta com criptografia e KYC
 - Android Aplicativo iOS anunciado como "em breve"
 
-site e plataforma oficiais · lidos em 29/10/2026
+site e plataforma da corretora · lidos em 29/10/2026
 
 Dizendo com todas as letras: este site é de afiliado e não tem tela de login nenhuma. Se em algum lugar você vir um formulário pedindo a sua senha da Safirion fora de trade.safirion.com — inclusive numa página que se pareça com esta —, não digite nada.
 
@@ -3884,7 +3884,7 @@ Tela real da plataforma
 
 reclameaqui.com.br/empresa/safirion · lido em 13/12/2026
 
-Para problema de acesso, a ordem prática é: suporte oficial da plataforma com protocolo e imagem de tela; canal público somente se o suporte não resolver. Conte com a média de 3d 9h até a primeira resposta por lá e guarde a cronologia desde o primeiro contato.
+Para problema de acesso, a ordem prática é: suporte da plataforma com protocolo e imagem de tela; canal público somente se o suporte não resolver. Conte com a média de 3d 9h até a primeira resposta por lá e guarde a cronologia desde o primeiro contato.
 
 Quem guarda a sua conta
 
@@ -3899,7 +3899,7 @@ Tela real da plataforma
 - Não existe Regulação no Brasil não é regulada pela CVM
 - THUNDER FLASH CY LTD Pagamentos Reg. HE458373, Chipre
 
-rodapé e documentos oficiais da plataforma · lido em 29/10/2026
+rodapé e documentos da plataforma · lido em 29/10/2026
 
 A plataforma é operada pela THUNDER FLASH LLC, de Nevis (L 22853), com pagamentos pela THUNDER FLASH CY LTD, de Chipre (HE458373). A Safirion não é regulada pela CVM, e nenhum órgão brasileiro fiscaliza a operação nem garante o saldo da conta.
 
@@ -3947,7 +3947,7 @@ Na plataforma, em trade.safirion.com, com o e-mail e a senha do cadastro. O mesm
 
 Confira o endereço na barra do navegador antes de digitar a senha. Este site é de afiliado e não tem tela de login.
 
-Fonte: Site oficial da corretora
+Fonte: Site da corretora
 
 #### Esqueci a senha da Safirion. Como recupero?
 
@@ -3965,7 +3965,7 @@ Ative nas configurações de segurança da conta, de preferência antes de depos
 
 Confira a hora do celular: o código depende do relógio do aparelho, e hora errada derruba códigos válidos. Ajuste para hora automática e tente de novo.
 
-Se você trocou de aparelho sem restaurar o aplicativo de códigos, o caminho é o suporte oficial. Guarde protocolo, porque isso leva tempo.
+Se você trocou de aparelho sem restaurar o aplicativo de códigos, o caminho é o suporte da corretora. Guarde protocolo, porque isso leva tempo.
 
 #### Dá para entrar na Safirion pelo celular?
 
@@ -3975,7 +3975,7 @@ A conta é a mesma nos dois caminhos: um login, um 2FA.
 
 #### Como saber se o site de login da Safirion é verdadeiro?
 
-O login oficial fica em trade.safirion.com, e o site institucional é safirion.com. Qualquer outro endereço pedindo a sua senha não está nessa lista.
+O login da corretora fica em trade.safirion.com, e o site institucional é safirion.com. Qualquer outro endereço pedindo a sua senha não está nessa lista.
 
 Salve a plataforma nos favoritos e entre sempre por ali — nunca por link de anúncio, mensagem ou encurtador.
 
@@ -3983,7 +3983,7 @@ Salve a plataforma nos favoritos e entre sempre por ali — nunca por link de an
 
 Os motivos mais comuns em plataformas desse tipo são verificação de identidade pendente, dado de cadastro divergente ou tentativa de acesso suspeita. O site não publica uma lista de regras de bloqueio.
 
-Abra caso no suporte oficial com documento e protocolo. Sem solução, registre a cronologia no canal público.
+Abra caso no suporte da corretora com documento e protocolo. Sem solução, registre a cronologia no canal público.
 
 #### Preciso fazer KYC para entrar na conta?
 
@@ -4022,7 +4022,7 @@ O cadastro é feito no site da Safirion, safirion.com. Podemos receber comissão
 ### Fontes desta página
 
 - Plataforma de operação (tela de login e área da conta)
-- Site oficial da corretora
+- Site da corretora
 - Reclame Aqui — Safirion (nota, reclamações, tempo de resposta)
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
 
@@ -4211,7 +4211,7 @@ Em CFD, isso faz parte da ficha técnica.
 - Não existe Regulação no Brasil não é regulada pela CVM
 - THUNDER FLASH CY LTD Pagamentos Reg. HE458373, Chipre
 
-rodapé e documentos oficiais da plataforma · lido em 29/10/2026
+rodapé e documentos da plataforma · lido em 29/10/2026
 
 A plataforma é operada pela THUNDER FLASH LLC, registrada em Nevis sob o número L 22853, e os pagamentos passam pela THUNDER FLASH CY LTD, de Chipre (HE458373). A Safirion não é regulada pela CVM nem por outro órgão brasileiro.
 
@@ -4233,7 +4233,7 @@ Você acessa a plataforma pelo botão desta página, no navegador ou no aplicati
 
 A conta tem 2FA (confirmação em duas etapas) e exige KYC (conferência de identidade). O depósito, segundo o site, começa em US$ 10.
 
-Fonte: Site oficial da corretora
+Fonte: Site da corretora
 
 #### A Safirion tem aplicativo?
 
@@ -4311,7 +4311,7 @@ Operar envolve risco de perda do capital investido. Só para maiores de 18 anos.
 
 ### Fontes desta página
 
-- Site oficial da corretora
+- Site da corretora
 - Plataforma de operação (ativos, gráfico e seletor de conta)
 - Reclame Aqui — Safirion (nota, reclamações, tempo de resposta)
 - CVM — Como escolher a corretora (ou outro participante do mercado)
@@ -4455,7 +4455,7 @@ O número que nenhum site de divulgação publica.
 
 O número mede a primeira resposta no canal público, não o suporte dentro da plataforma. Mas diz uma coisa prática: o Reclame Aqui é caminho de pressão, não de pressa — por isso a ordem abaixo.
 
-- 1. Suporte oficial, com protocolo Abra o caso pelos canais da corretora e guarde data, hora e número de protocolo, com imagem de tela. É o registro que sustenta a cobrança depois.
+- 1. Suporte, com protocolo Abra o caso pelos canais da corretora e guarde data, hora e número de protocolo, com imagem de tela. É o registro que sustenta a cobrança depois.
 - 2. Reclame Aqui, se travar Sem solução, registre com a cronologia e os protocolos. Conte com a média de 3d 9h e não feche o caso antes de resolvido.
 - 3. Avalie no fim A nota que você dá entra na média de 6,88 e no percentual de quem voltaria a negociar. É onde o consumidor mexe na reputação.
 
@@ -4523,7 +4523,7 @@ Pagamentos
 
 Reg. HE458373, Chipre
 
-rodapé e documentos oficiais da plataforma · lido em 29/10/2026
+rodapé e documentos da plataforma · lido em 29/10/2026
 
 A plataforma é operada pela THUNDER FLASH LLC, registrada em Nevis sob o número L 22853, e os pagamentos passam pela THUNDER FLASH CY LTD, de Chipre. A empresa não é regulada pela CVM nem por outro órgão brasileiro.
 
@@ -4533,12 +4533,12 @@ Operar envolve risco de perda do capital investido. Só opere com dinheiro que v
 
 ### Guias relacionados
 
-- Como falar com o suporte da Safirion Suporte da Safirion: os quatro endereços oficiais que dá para conferir, o que o site não publica (telefone, e-mail, endereço) e o caminho da cobrança.
+- Como falar com o suporte da Safirion Suporte da Safirion: os quatro endereços da corretora que dá para conferir, o que o site não publica (telefone, e-mail, endereço) e o caminho da cobrança.
 - Taxas e custos da Safirion Taxas da Safirion: o único preço publicado é o depósito de US$ 10. A tabela de spread por ativo o site não publica. Como medir o seu custo real você mesmo.
 - Safirion contra as outras corretoras Safirion contra corretora brasileira, por categoria conferível: onde ela ganha, onde ela perde e as células que ficam vazias por falta de dado publicado.
-- Safirium ou Safirion? Safirium não existe: a corretora se chama Safirion, terminada em -ion. Não é moeda nem token. Site oficial safirion.com, operada pela THUNDER FLASH LLC.
-- Safiriun, Safirio, Safirun Safiriun, Safirio, Safirun e Safiriom são a mesma corretora: o nome é Safirion. Site oficial safirion.com, operada pela THUNDER FLASH LLC, de Nevis.
-- Safrion ou Safirion? Safrion é a grafia que o dedo deixa escapar: o nome certo é Safirion, com i depois do f. O site oficial é safirion.com e quem opera é a THUNDER FLASH LLC.
+- Safirium ou Safirion? Safirium não existe: a corretora se chama Safirion, terminada em -ion. Não é moeda nem token. Site da corretora safirion.com, operada pela THUNDER FLASH LLC.
+- Safiriun, Safirio, Safirun Safiriun, Safirio, Safirun e Safiriom são a mesma corretora: o nome é Safirion. Site da corretora safirion.com, operada pela THUNDER FLASH LLC, de Nevis.
+- Safrion ou Safirion? Safrion é a grafia que o dedo deixa escapar: o nome certo é Safirion, com i depois do f. O site da corretora é safirion.com e quem opera é a THUNDER FLASH LLC.
 
 Perguntas
 
@@ -4564,7 +4564,7 @@ Fonte: reclameaqui.com.br/empresa/safirion
 
 Sim. 100% das 86 reclamações do período estão respondidas, sem nenhuma aguardando a empresa. É o melhor número da ficha.
 
-O tempo é longo: média de 3d 9h até a primeira resposta. Para assunto urgente, o caminho é o suporte oficial da plataforma.
+O tempo é longo: média de 3d 9h até a primeira resposta. Para assunto urgente, o caminho é o suporte da plataforma.
 
 Fonte: reclameaqui.com.br/empresa/safirion
 
@@ -4602,7 +4602,7 @@ Fonte: CVM — como escolher a corretora
 
 #### 08 Como abrir uma reclamação contra a Safirion?
 
-Primeiro pelo suporte oficial, guardando data, hora, protocolo e imagem de tela. Reclamação pública sem tentativa documentada perde força e, com média de 3d 9h, perde mais de três dias.
+Primeiro pelo suporte da corretora, guardando data, hora, protocolo e imagem de tela. Reclamação pública sem tentativa documentada perde força e, com média de 3d 9h, perde mais de três dias.
 
 Sem solução, registre no Reclame Aqui com a cronologia e os protocolos. No fim, avalie o atendimento: a sua nota entra na média de 6,88.
 
@@ -4634,7 +4634,7 @@ Operar envolve risco de perda do capital investido. Só para maiores de 18 anos.
 
 - Reclame Aqui — Safirion (nota, reclamações, resolução, tempo de resposta)
 - Reclame Aqui — Safirion, lista de reclamações
-- Site oficial da corretora
+- Site da corretora
 - CVM — Como escolher a corretora (ou outro participante do mercado)
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
 
@@ -4661,7 +4661,7 @@ O cadastro é feito no site da Safirion, safirion.com. Podemos receber comissão
 
 Conta na Safirion
 
-O cadastro é feito no site oficial da plataforma, trade.safirion.com.
+O cadastro é feito direto na plataforma, trade.safirion.com.
 
 Operar envolve risco de perda do capital investido. Só para maiores de 18 anos. Link de afiliado.
 
@@ -4671,25 +4671,25 @@ FAQ
 
 #### Qual é o telefone da Safirion?
 
-Não há telefone entre os endereços oficiais da marca, e o site não publica central de atendimento por voz. Qualquer número que você encontrar em site de divulgação ou em perfil de rede social não saiu de fonte oficial.
+Não há telefone entre os endereços da marca, e o site não publica central de atendimento por voz. Qualquer número que você encontrar em site de divulgação ou em perfil de rede social não saiu de fonte pública.
 
 O pedido de suporte nasce dentro da plataforma, em trade.safirion.com, depois do login — e fica registrado junto da sua conta, o que telefone não faz.
 
-Fonte: site oficial da corretora
+Fonte: site da corretora
 
 #### A Safirion tem e-mail de suporte?
 
-Não aparece e-mail de suporte na lista de endereços oficiais da marca. O caminho conferido é o suporte dentro da plataforma, depois de entrar na conta.
+Não aparece e-mail de suporte na lista de endereços da marca. O caminho conferido é o suporte dentro da plataforma, depois de entrar na conta.
 
 Se você receber mensagem de um endereço de e-mail dizendo que é o atendimento, não responda com dado de conta: entre pela plataforma, digitando o endereço, e confira ali se existe pedido aberto.
 
 #### A Safirion atende pelo WhatsApp?
 
-Não existe WhatsApp na lista de endereços oficiais. É justamente o canal mais usado por falso atendente, porque parece pessoal e não deixa rastro público.
+Não existe WhatsApp na lista de endereços da corretora. É justamente o canal mais usado por falso atendente, porque parece pessoal e não deixa rastro público.
 
 Se alguém chamar você no WhatsApp oferecendo liberar saque, destravar conta ou operar por você, trate como abordagem desconhecida — e nunca passe senha nem código 2FA (confirmação em duas etapas).
 
-#### A Safirion tem Telegram e Instagram oficiais?
+#### A Safirion tem Telegram e Instagram da Safirion?
 
 Sim, e são os dois canais públicos da marca: o Instagram @safirionbroker e o Telegram da marca.
 
@@ -4754,10 +4754,10 @@ Se fizer sentido, crie a conta, use a demonstração e deposite o mínimo. Opera
 
 ### Fontes desta página
 
-- Site oficial da corretora
-- Plataforma oficial de operação
-- Instagram oficial da marca
-- Telegram oficial da marca
+- Site da corretora
+- Plataforma de operação
+- Instagram da marca
+- Telegram da marca
 - Reclame Aqui — Safirion (respostas, resolução, tempo médio)
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
 
@@ -4839,7 +4839,7 @@ site da plataforma · lido em 29/10/2026
 
 Dos quatro, só o primeiro é preço: US$ 10 para começar. Os outros três são características. É pouca informação de custo para quem vai decidir — e é exatamente por isso que esta página existe em vez de uma tabela de taxas copiada de outro site.
 
-Não existe conversão oficial desse valor em reais na nossa mão: a cotação muda todo dia e a conversão final depende do seu meio de pagamento. Confira o valor em reais na própria tela do depósito, no momento de pagar.
+Não existe conversão desse valor em reais na nossa mão: a cotação muda todo dia e a conversão final depende do seu meio de pagamento. Confira o valor em reais na própria tela do depósito, no momento de pagar.
 
 Sua conta, no celular
 
@@ -4889,7 +4889,7 @@ A separação que decide se o número pode ser citado.
 | Prazo de saque | Não publica | Medindo: um saque pequeno, cronometrado |
 | Política de reembolso | Não publica | Não há documento público a consultar |
 
-site e plataforma oficiais · lidos em 29/10/2026
+site e plataforma da corretora · lidos em 29/10/2026
 
 Essa tabela é o resumo honesto da situação. Repare que a coluna do meio tem quatro "não publica" — e que, mesmo assim, a coluna da direita quase sempre tem um caminho. O dado existe na plataforma; o que falta é ele estar no site antes de você se cadastrar.
 
@@ -4951,7 +4951,7 @@ O custo tem endereço, e ele não é no Brasil.
 - THUNDER FLASH CY LTD Pagamentos Reg. HE458373, Chipre
 - Não existe Regulação no Brasil não é regulada pela CVM
 
-rodapé e documentos oficiais da plataforma · lido em 29/10/2026
+rodapé e documentos da plataforma · lido em 29/10/2026
 
 A plataforma é operada pela THUNDER FLASH LLC, de Nevis, e o pagamento passa pela THUNDER FLASH CY LTD, de Chipre. A Safirion não é regulada pela CVM, e nenhum órgão brasileiro fiscaliza tarifa, spread ou prazo de pagamento dessa operação.
 
@@ -4965,7 +4965,7 @@ O único preço que o site publica é o depósito a partir de US$ 10. Não há t
 
 O custo real aparece na tela: compare os preços de compra e venda do ativo e confira o que é informado na hora do depósito e da retirada.
 
-Fonte: Site oficial da corretora
+Fonte: Site da corretora
 
 #### A Safirion cobra taxa de depósito?
 
@@ -5041,7 +5041,7 @@ O cadastro é feito no site da Safirion, safirion.com. Podemos receber comissão
 
 ### Fontes desta página
 
-- Site oficial da corretora
+- Site da corretora
 - Plataforma de operação (tela de ordem, depósito e retirada)
 - Reclame Aqui — Safirion (nota, reclamações, tempo de resposta)
 - CVM — Como escolher a corretora (ou outro participante do mercado)
@@ -5082,7 +5082,7 @@ Para guardar patrimônio ou para quem exige proteção legal no Brasil, não.
 
 A Safirion pode valer a pena para quem quer testar uma plataforma de CFD (contrato por diferença) com depósito de US$ 10 e conta demo ilimitada, aceitando os riscos. Não vale para quem exige proteção legal no Brasil: a empresa não é regulada pela CVM, cobra taxas e tem prazo de saque em duas versões.
 
-A pergunta “vale a pena” mistura duas coisas: se a plataforma funciona e se ela serve para você. Sobre a primeira, o que existe de público é o Reclame Aqui e os documentos oficiais da própria empresa. Sobre a segunda, só você sabe quanto dinheiro pode perder e o que espera receber em troca.
+A pergunta “vale a pena” mistura duas coisas: se a plataforma funciona e se ela serve para você. Sobre a primeira, o que existe de público é o Reclame Aqui e os documentos da própria empresa. Sobre a segunda, só você sabe quanto dinheiro pode perder e o que espera receber em troca.
 
 O caminho mais honesto é decidir por eliminação: o que pesa contra, o que pesa a favor e o perfil de quem se encaixa. Se o seu perfil cair na lista de quem deve passar longe, a decisão está tomada antes do primeiro depósito.
 
@@ -5387,7 +5387,7 @@ Já tem conta? Entrar na plataforma
 - Safirion — Taxas Gerais (General Fees)
 - Safirion — Política de AML e KYC
 - Safirion — Contrato de Conta Demo
-- Safirion — site oficial
+- Safirion — site da corretora
 
 A plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
 
@@ -5402,11 +5402,11 @@ Para quem mora no Brasil, o primeiro filtro tira duas: Pocket Option e Stockity 
 
 - Se você buscaLicença declarada e órgão de disputasOlymp Trade
 - Se você buscaSacar sem taxaOlymp Trade0%, salvo cripto e USDT.
-- Se você buscaDepositar por PixSafirionRegras do Pix por escrito no blog oficial.
+- Se você buscaDepositar por PixSafirionRegras do Pix por escrito no blog.
 - Se você buscaPrimeiro saque do mês sem taxaSafirionDepois, 2%.
 - Se você buscaRegistro na CVMNenhuma declaraConfira no Cadastro Geral da CVM.
 
-Este site é afiliado da Safirion: se você abrir conta por aqui, podemos receber comissão, e o site oficial é safirion.com. Por isso as linhas em que a concorrente ganha têm o mesmo peso.
+Este site é afiliado da Safirion: se você abrir conta por aqui, podemos receber comissão, e o site da corretora é safirion.com. Por isso as linhas em que a concorrente ganha têm o mesmo peso.
 
 Dado de concorrente só entra com fonte que nós abrimos. Onde a empresa não publica, a célula diz não publica; onde não conseguimos ler, não confirmado. Nenhum dos dois é zero.
 
@@ -5604,7 +5604,7 @@ A Olymp Trade ganha três linhas: regulador declarado, órgão de disputas e tax
 
 Quer ver a plataforma por dentro?
 
-O cadastro é feito no site oficial da plataforma, trade.safirion.com.
+O cadastro é feito direto na plataforma, trade.safirion.com.
 
 Abrir contaOperar envolve risco de perda do capital investido. Só para maiores de 18 anos. Link de afiliado.
 
@@ -5803,7 +5803,7 @@ o dinheiro é do aluguel ou da reserva de emergência.
 
 Pronto para abrir a sua conta?
 
-O cadastro é feito no site oficial da plataforma, trade.safirion.com.
+O cadastro é feito direto na plataforma, trade.safirion.com.
 
 Abrir contaOperar envolve risco de perda do capital investido. Só para maiores de 18 anos. Link de afiliado.
 
@@ -5840,7 +5840,7 @@ Cada correção fica registrada aqui, com a data.
 #### Histórico de alterações desta página4
 
 - 10/11/2026Comparação nomeada com quatro concorrentes, fonte por célula, conta em reais e alertas da CVM.
-- 05/11/2026Rodapé relido: pagamentos pela THUNDER FLASH CY LTD; demo e Pix confirmados no blog oficial.
+- 05/11/2026Rodapé relido: pagamentos pela THUNDER FLASH CY LTD; demo e Pix confirmados no blog.
 - 31/10/2026Leitura dos PDFs da Safirion sobre saque, conversão e conta parada.
 - 29/10/2026Primeira versão, contra uma corretora brasileira genérica.
 
@@ -5898,7 +5898,7 @@ Ver mais perguntas (+0)
 
 ### Fontes desta página
 
-- 1Safirion, site oficial (05/11/2026)
+- 1Safirion, site da corretora (05/11/2026)
 - 2Safirion, blog: depósito e saque (05/11/2026)
 - 3Safirion, Política de Saque (31/10/2026)
 - 4Safirion, Taxas Gerais (31/10/2026)
@@ -5946,7 +5946,7 @@ Já tem conta? Entrar na plataforma
 
 ### Tudo o que este guia cobre
 
-Safirium ou Safirion: qual é o nome?+ Safirion não é uma moeda+ Seis motivos para virar -ium+ Os endereços que são oficiais+ O nome legal é outro+ Safirium ou Safirion: qual é o nome?+ Safirion não é uma moeda+ Seis motivos para virar -ium+ Os endereços que são oficiais+ O nome legal é outro+
+Safirium ou Safirion: qual é o nome?+ Safirion não é uma moeda+ Seis motivos para virar -ium+ Os endereços que são da corretora+ O nome legal é outro+ Safirium ou Safirion: qual é o nome?+ Safirion não é uma moeda+ Seis motivos para virar -ium+ Os endereços que são da corretora+ O nome legal é outro+
 
 O que a plataforma oferece+ Nome parecido e página falsa+ Como escrever e como achar+ Perguntas frequentes+ Fontes+ O que a plataforma oferece+ Nome parecido e página falsa+ Como escrever e como achar+ Perguntas frequentes+ Fontes+
 
@@ -5960,7 +5960,7 @@ A resposta curta
 
 Resposta direta, com o que é verificável: documentos lidos em 29/10/2026 e Reclame Aqui lido em 13/12/2026.
 
-O nome correto é Safirion, terminado em -ion, e não Safirium. É a mesma plataforma de operação, e ela não é moeda, token nem criptoativo: é uma corretora. O site oficial é safirion.com, a plataforma é trade.safirion.com e quem opera é a THUNDER FLASH LLC, de Nevis.
+O nome correto é Safirion, terminado em -ion, e não Safirium. É a mesma plataforma de operação, e ela não é moeda, token nem criptoativo: é uma corretora. O site da corretora é safirion.com, a plataforma é trade.safirion.com e quem opera é a THUNDER FLASH LLC, de Nevis.
 
 Não existe empresa, produto ou moeda chamada Safirium. Existe uma marca, escrita Safirion, e uma variação de escrita que se espalhou porque o fim do nome lembra outra família de palavras — a das moedas digitais e dos elementos da tabela periódica.
 
@@ -6030,15 +6030,15 @@ O buscador entende a intenção e mostra resultado mesmo com a terminação erra
 
 Endereços
 
-### Os endereços que são oficiais
+### Os endereços que são da corretora
 
 Esta é a lista curta. Qualquer endereço fora dela, com a grafia que for, não é a corretora.
 
 | Endereço | O que é |
 | --- | --- |
-| safirion.com | Site oficial da corretora, com a grafia correta |
+| safirion.com | Site da corretora, com a grafia correta |
 | trade.safirion.com | A plataforma: é ali que se entra na conta e se opera |
-| instagram.com/safirionbroker | Perfil oficial no Instagram |
+| instagram.com/safirionbroker | Perfil no Instagram |
 | safirion.com.br | Este guia em português sobre a Safirion |
 
 endereços publicados pela própria corretora · lidos em 29/10/2026
@@ -6058,7 +6058,7 @@ Safirion é marca. Quem opera a plataforma está registrado com outro nome.
 - Não existe Regulação no Brasil não é regulada pela CVM
 - THUNDER FLASH CY LTD Pagamentos Reg. HE458373, Chipre
 
-rodapé e documentos oficiais da plataforma · lido em 29/10/2026
+rodapé e documentos da plataforma · lido em 29/10/2026
 
 Quem responde por tudo é a THUNDER FLASH LLC, de Nevis, no Caribe, registro L 22853, e quem processa o pagamento é a THUNDER FLASH CY LTD, de Chipre. Nenhuma das duas é brasileira.
 
@@ -6096,7 +6096,7 @@ Na prática
 - Escrita correta: Safirion — s-a-f-i-r-i-o-n, com dois i e terminação -ion.
 - Grafia alternativa: Safirium — a que trouxe você até aqui, e que esta página usa de propósito no título.
 - Na fala: a força na penúltima sílaba, e o fim curto — é ele que vira -ium na escrita.
-- Para achar o oficial: safirion.com; para entrar na conta, trade.safirion.com.
+- Para achar o site da corretora: safirion.com; para entrar na conta, trade.safirion.com.
 - Nome da empresa: THUNDER FLASH LLC, registro L 22853, em Nevis.
 - O que não procurar: moeda, token ou selo de órgão — nenhum dos três existe, porque a plataforma não é regulada pela CVM.
 
@@ -6112,7 +6112,7 @@ Sua conta, no celular
 
 São a mesma marca. O nome correto é Safirion, terminado em -ion; Safirium é a grafia de quem completou o fim do nome com a terminação de moeda digital ou de elemento químico.
 
-Quem opera é a THUNDER FLASH LLC, de Nevis, registro L 22853, e o site oficial é safirion.com.
+Quem opera é a THUNDER FLASH LLC, de Nevis, registro L 22853, e o site da corretora é safirion.com.
 
 #### Existe uma moeda ou token chamado Safirium?
 
@@ -6122,7 +6122,7 @@ Se alguém pedir transferência para comprar esse suposto token, pare: depósito
 
 #### Safirium broker é o mesmo que Safirion?
 
-É. Broker é a palavra inglesa para corretora, e aparece colada na marca porque é assim que o setor se anuncia — o perfil oficial no Instagram é instagram.com/safirionbroker.
+É. Broker é a palavra inglesa para corretora, e aparece colada na marca porque é assim que o setor se anuncia — o perfil da corretora no Instagram é instagram.com/safirionbroker.
 
 A grafia correta da marca continua Safirion, com terminação -ion. Não há produto separado chamado "broker" nem "Safirium".
 
@@ -6132,9 +6132,9 @@ S-A-F-I-R-I-O-N: oito letras, dois i e o fim em -ion. O erro em "Safirium" está
 
 Jeito de lembrar: o começo é igual a safira, a pedra, e o fim é -ion, como em íon.
 
-#### Qual é o site oficial?
+#### Qual é o site da corretora?
 
-O site oficial é safirion.com. A plataforma, onde se entra na conta e se opera, é trade.safirion.com, e o perfil oficial no Instagram é instagram.com/safirionbroker.
+O site da corretora é safirion.com. A plataforma, onde se entra na conta e se opera, é trade.safirion.com, e o perfil da corretora no Instagram é instagram.com/safirionbroker.
 
 Este endereço, safirion.com.br, divulga a corretora e não é ela: pode haver comissão por cadastro vindo dos nossos links.
 
@@ -6168,7 +6168,7 @@ Fonte: reclameaqui.com.br/empresa/safirion
 
 #### Por que esta página escreve Safirium no título?
 
-Porque é assim que a busca chega. Muita gente completa o fim do nome com -ium e precisa de alguém que diga, na primeira linha, que a grafia certa é Safirion e que o site oficial é safirion.com.
+Porque é assim que a busca chega. Muita gente completa o fim do nome com -ium e precisa de alguém que diga, na primeira linha, que a grafia certa é Safirion e que o site da corretora é safirion.com.
 
 Cada número desta página tem a fonte escrita ao lado.
 
@@ -6188,10 +6188,10 @@ O cadastro é feito no site da Safirion, safirion.com. Podemos receber comissão
 
 ### Fontes desta página
 
-- Site oficial da Safirion
+- Site da Safirion
 - Plataforma Safirion (login e cadastro)
 - Safirion no Reclame Aqui — lido em 13/12/2026
-- Perfil oficial no Instagram
+- Perfil no Instagram
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
 
 A plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis) e os pagamentos são processados pela THUNDER FLASH CY LTD (Reg. HE458373, Chipre). A Safirion não é regulada pela CVM. Operar com alavancagem envolve risco de perda do capital investido. Podemos receber comissão pelos cadastros feitos a partir dos nossos links.
@@ -6217,7 +6217,7 @@ O cadastro é feito no site da Safirion, safirion.com. Podemos receber comissão
 
 Conta na Safirion
 
-O cadastro é feito no site oficial da plataforma, trade.safirion.com.
+O cadastro é feito direto na plataforma, trade.safirion.com.
 
 Operar envolve risco de perda do capital investido. Só para maiores de 18 anos. Link de afiliado.
 
@@ -6229,7 +6229,7 @@ FAQ
 
 É a mesma marca. Em "Safiriun" o segundo i virou u, e isso acontece porque as duas teclas são vizinhas — no celular, um toque cobre as duas.
 
-O nome correto é Safirion, com oito letras, e o site oficial é safirion.com. Quem opera é a THUNDER FLASH LLC, de Nevis, registro L 22853.
+O nome correto é Safirion, com oito letras, e o site da corretora é safirion.com. Quem opera é a THUNDER FLASH LLC, de Nevis, registro L 22853.
 
 #### E Safirio, sem o n no fim?
 
@@ -6247,7 +6247,7 @@ A grafia certa é Safirion, e a plataforma é operada pela THUNDER FLASH LLC.
 
 É Safirion com o n final trocado por m — outra dupla de teclas vizinhas. Não é uma segunda empresa nem um produto diferente.
 
-O nome correto termina em -ion, e o endereço oficial é safirion.com.
+O nome correto termina em -ion, e o endereço certo é safirion.com.
 
 #### Como se escreve o nome corretamente?
 
@@ -6255,9 +6255,9 @@ S-A-F-I-R-I-O-N: oito letras, com dois i, um depois do f e outro depois do r, e 
 
 Jeito de lembrar: o começo é igual a safira, a pedra, e o fim é -ion, como em íon.
 
-#### Qual é o site oficial da corretora?
+#### Qual é o site da corretora?
 
-O site oficial é safirion.com. A plataforma, onde se entra na conta e se opera, é trade.safirion.com, e o perfil oficial no Instagram é instagram.com/safirionbroker.
+O site da corretora é safirion.com. A plataforma, onde se entra na conta e se opera, é trade.safirion.com, e o perfil da corretora no Instagram é instagram.com/safirionbroker.
 
 Este endereço, safirion.com.br, divulga a corretora e não é ela: pode haver comissão por cadastro vindo dos nossos links.
 
@@ -6283,13 +6283,13 @@ Antes disso, use a conta de demonstração: ela mostra as telas e os ativos sem 
 
 #### Por que esta página usa as grafias erradas no título?
 
-Porque é assim que a busca chega. Quem digita Safiriun, Safirio, Safirun ou Safiriom precisa de alguém que diga, na primeira linha, qual é o nome certo e qual é o endereço oficial.
+Porque é assim que a busca chega. Quem digita Safiriun, Safirio, Safirun ou Safiriom precisa de alguém que diga, na primeira linha, qual é o nome certo e qual é o endereço certo.
 
 Cada número desta página tem a fonte escrita ao lado.
 
 ### Achou o nome certo? Comece pela demo
 
-Agora você sabe as oito letras, qual é o endereço oficial e qual empresa responde pela plataforma.
+Agora você sabe as oito letras, qual é o endereço certo e qual empresa responde pela plataforma.
 
 Se decidir seguir, abra a conta, use a demonstração e deixe valor real para depois de ler a Política de Saque. O capital aplicado pode ser perdido, e nenhum órgão brasileiro responde por ele.
 
@@ -6304,10 +6304,10 @@ Se decidir seguir, abra a conta, use a demonstração e deixe valor real para de
 
 ### Fontes desta página
 
-- Site oficial da Safirion
+- Site da Safirion
 - Plataforma Safirion (login e cadastro)
 - Safirion no Reclame Aqui — lido em 13/12/2026
-- Perfil oficial no Instagram
+- Perfil no Instagram
 - CVM — Corretoras e distribuidoras: consulta pelo Cadastro Geral
 
 ## Safrion ou Safirion? Qual é o nome certo
@@ -6317,7 +6317,7 @@ Safirion
 
 #### Achou o nome certo? Comece pela demo
 
-Agora você sabe escrever Safirion, sabe qual é o endereço oficial e sabe qual empresa responde pela plataforma.
+Agora você sabe escrever Safirion, sabe qual é o endereço certo e sabe qual empresa responde pela plataforma.
 
 - L 22853 Registro
 - 7,6 Nota
@@ -6382,7 +6382,7 @@ Conteúdo
 - Safrion ou Safirion: qual é o certo?
 - Onde exatamente cai a letra
 - As grafias que mais aparecem
-- Os endereços que são oficiais
+- Os endereços que são da corretora
 - A empresa não se chama nenhum dos dois
 - A pergunta seguinte: é confiável?
 - Digitar errado e cair no lugar errado
@@ -6437,14 +6437,14 @@ A ficha
 
 ### As duas empresas, com número
 
-Dados do rodapé e dos documentos oficiais da própria plataforma.
+Dados do rodapé e dos documentos da própria plataforma.
 
 - THUNDER FLASH LLC Empresa operadora da plataforma
 - L 22853 Registro em Nevis, Caribe
 - Não existe Regulação no Brasil não é regulada pela CVM
 - THUNDER FLASH CY LTD Pagamentos Reg. HE458373, Chipre
 
-rodapé e documentos oficiais da plataforma · lido em 29/10/2026
+rodapé e documentos da plataforma · lido em 29/10/2026
 
 A separação entre quem opera e quem recebe é desenho comum em plataforma internacional. A empresa do Caribe cuida do produto; a de Chipre cuida do fluxo de dinheiro, porque processadora europeia abre porta para cartão e transferência que empresa caribenha sozinha não abre.
 
@@ -6470,7 +6470,7 @@ A comissão escreve que nenhum capital inicial é exigido na formação. Não h�
 
 #### Não exige nomear diretores
 
-O texto oficial diz que a LLC de Nevis não precisa nomear officers. A estrutura de comando é flexível e pode ficar com um único membro.
+O texto diz que a LLC de Nevis não precisa nomear officers. A estrutura de comando é flexível e pode ficar com um único membro.
 
 #### Exige agente registrado na ilha
 
@@ -6589,7 +6589,7 @@ Operar envolve risco de perda do capital investido. Só opere com dinheiro que v
 
 #### Quem é a THUNDER FLASH LLC?
 
-É a empresa que opera a plataforma Safirion, uma LLC registrada em Nevis, no Caribe, sob o número L 22853. É esse nome que aparece no rodapé e nos documentos oficiais da plataforma.
+É a empresa que opera a plataforma Safirion, uma LLC registrada em Nevis, no Caribe, sob o número L 22853. É esse nome que aparece no rodapé e nos documentos da plataforma.
 
 O site não publica nome de sócio nem endereço físico de atendimento, e a legislação de LLC de Nevis não exige a nomeação de officers — então não há pessoa física pública por trás do nome.
 
@@ -6621,7 +6621,7 @@ Fonte: Nevis FSRC — Regulated Entities
 
 #### Quem são os sócios da THUNDER FLASH LLC?
 
-O site não publica. Não aparece nome de sócio, de administrador nem de responsável legal nos endereços oficiais da marca, e nós não vamos atribuir nome a ninguém sem fonte.
+O site não publica. Não aparece nome de sócio, de administrador nem de responsável legal nos endereços da marca, e nós não vamos atribuir nome a ninguém sem fonte.
 
 Vale saber que, pela descrição da própria comissão de Nevis, uma LLC de lá pode ter um único membro, que também pode ser o gestor, e não precisa nomear officers.
 
@@ -6691,7 +6691,7 @@ A plataforma da Safirion é operada pela THUNDER FLASH LLC (Reg. L 22853, Nevis)
 ## DARF de day trade: como calcular e pagar
 URL: https://safirion.com.br/blog/darf-day-trade/
 
-A conta do mês em cinco linhas, com a regra oficial ao lado
+A conta do mês em cinco linhas, com a regra ao lado
 
 ### O que é o DARF do day trade
 
@@ -6780,7 +6780,7 @@ Curso, sinal pago, assinatura de gráfico e internet não são custo da operaç�
 
 Fonte: Receita Federal — Renda variável, bolsa de valores · lida em 14/11/2026
 
-A forma prática de não errar é uma planilha com uma linha por mês e três colunas: resultado do day trade, prejuízo acumulado e imposto pago. A Receita também oferece o ReVar, ferramenta oficial de renda variável dentro do Meu Imposto de Renda, que ajuda a apurar e a emitir a guia.
+A forma prática de não errar é uma planilha com uma linha por mês e três colunas: resultado do day trade, prejuízo acumulado e imposto pago. A Receita também oferece o ReVar, ferramenta de renda variável dentro do Meu Imposto de Renda, que ajuda a apurar e a emitir a guia.
 
 Quer treinar o controle sem dinheiro na mesa? A conta demo serve para ensaiar a rotina de anotar cada operação antes de operar de verdade.
 
@@ -7016,7 +7016,7 @@ Mês a mês: resultado, prejuízo acumulado e DARF pago precisam bater.
 
 #### Use o ReVar se quiser
 
-A ferramenta oficial de renda variável da Receita ajuda a apurar e conferir os meses.
+A ferramenta de renda variável da Receita ajuda a apurar e conferir os meses.
 
 #### Entregue no prazo do ano
 
@@ -7403,7 +7403,7 @@ A diferença aparece no dia em que algo dá errado.
 | Imposto | DARF e ficha de renda variável | Regra de aplicação no exterior |
 | Informe de rendimentos | Enviado pela corretora | Não vem no padrão brasileiro |
 
-Fonte: CVM, B3 e BSM Supervisão de Mercados · páginas oficiais lidas em 14/11/2026
+Fonte: CVM, B3 e BSM Supervisão de Mercados · páginas da corretora lidas em 14/11/2026
 
 Quem decide operar fora sabe que o risco é duplo: o do mercado, que pode levar o dinheiro da operação, e o da empresa, que fica fora do alcance de qualquer órgão daqui. O primeiro se controla com gestão de banca; o segundo, só com a escolha de onde depositar.
 
@@ -7423,7 +7423,7 @@ Rodapé, termos e contrato dizem o nome jurídico e o país. Desconfie de site q
 
 #### Confira o endereço
 
-O oficial da Safirion é safirion.com, com a área de conta em trade.safirion.com. Endereço parecido é risco de página falsa.
+O endereço da Safirion é safirion.com, com a área de conta em trade.safirion.com. Endereço parecido é risco de página falsa.
 
 #### Recuse promessa de lucro
 
@@ -7461,7 +7461,7 @@ O que a lei diz, o que ela não diz e o que fica com você.
 - Proteção de órgão brasileiro: não existe para plataforma de fora.
 - Imposto: continua devido, pela regra do exterior.
 
-Se decidir conhecer a plataforma, vá pelo endereço oficial e volte à página inicial deste site para os guias de primeiros passos.
+Se decidir conhecer a plataforma, vá pelo endereço certo e volte à página inicial deste site para os guias de primeiros passos.
 
 Operar envolve risco de perda do capital investido. Só use dinheiro que você pode perder. Somente para maiores de 18 anos. A Safirion não é regulada pela CVM. Esta página não é parecer jurídico.
 
@@ -7616,11 +7616,11 @@ Nenhum deles depende de saber operar.
 - Promessa de lucro certo ou de renda por dia.
 - Pedido de Pix para conta de pessoa, fora da área de depósito da plataforma.
 - Gerente que opera por você com a sua senha.
-- Endereço parecido com o oficial, com uma letra trocada.
+- Endereço parecido com o da corretora, com uma letra trocada.
 - Taxa para liberar saque cobrada por mensagem.
 - Sala de sinais paga com prints de ganho e nenhum histórico.
 
-O endereço oficial da Safirion é safirion.com, com a conta em trade.safirion.com. O caso dela está em a Safirion é golpe ou não?.
+O endereço da Safirion é safirion.com, com a conta em trade.safirion.com. O caso dela está em a Safirion é golpe ou não?.
 
 ### A Europa proibiu para o varejo
 
@@ -7813,7 +7813,7 @@ As duas primeiras linhas desmontam o erro mais comum. Nas regras de John Bolling
 
 A inclinação da linha do meio responde.
 
-Linha do meio subindo é tendência de alta; descendo, de baixa; plana, com bandas quase horizontais, mercado lateral. O blog oficial da Safirion usa as bandas de um jeito em cada cenário:
+Linha do meio subindo é tendência de alta; descendo, de baixa; plana, com bandas quase horizontais, mercado lateral. O blog da Safirion usa as bandas de um jeito em cada cenário:
 
 #### Rompimento depois do squeeze
 
@@ -7876,7 +7876,7 @@ Com as bandas na tela, a operação segue feita de cinco escolhas, e o indicador
 - Ativo: mais de 130, entre Forex (moedas), ações, índices, commodities (matérias-primas) e criptomoedas. Treine num só.
 - Tempo da vela: define os 20 períodos. Em velas de 1 minuto, a média olha 20 minutos; em velas de 15, 5 horas.
 - Valor (investimento): quanto vai naquela operação, não o saldo. Quem decide é a gestão de banca.
-- Expiração: acompanha o tempo gráfico, segundo o blog oficial. Leitura em velas de 15 minutos não combina com expiração de segundos.
+- Expiração: acompanha o tempo gráfico, segundo o blog. Leitura em velas de 15 minutos não combina com expiração de segundos.
 - Direção: acima (compra) ou abaixo (venda). Toque na banda, sozinho, não escolhe o lado.
 
 A tela botão por botão está em como operar na Safirion, e o roteiro de treino, em como treinar na conta demo. Sem conta ainda? O cadastro é na plataforma da corretora: criar conta na Safirion.
@@ -7908,7 +7908,7 @@ Dois indicadores de força, como RSI e MACD juntos, repetem a mesma informação
 
 #### Operar vela de segundos
 
-Em vela curta o ruído domina. O blog oficial da Safirion prefere 15 ou 30 minutos para cima.
+Em vela curta o ruído domina. O blog da Safirion prefere 15 ou 30 minutos para cima.
 
 bollingerbands.com/bollinger-band-rules (regras 4, 9, 11 e 14) e safirion.com/blog/bandas-de-bollinger · 14/11/2026
 
@@ -7958,7 +7958,7 @@ No menu do lado esquerdo do gráfico, em Indicadores, onde também ficam médias
 
 Antes, troque o gráfico para velas no primeiro ícone do canto esquerdo.
 
-Fonte: Blog oficial: Safirion Trade, a plataforma
+Fonte: Blog: Safirion Trade, a plataforma
 
 #### Posso usar as Bandas de Bollinger sozinhas?
 
@@ -7972,7 +7972,7 @@ Fonte: bollingerbands.com: regras das Bandas de Bollinger
 
 Bollinger diz que elas servem de velas de 5 minutos a semanais, desde que cada vela tenha negócio suficiente.
 
-O blog oficial da Safirion prefere velas de 15 ou 30 minutos para cima.
+O blog da Safirion prefere velas de 15 ou 30 minutos para cima.
 
 Fonte: bollingerbands.com: regras das Bandas de Bollinger
 
@@ -7982,16 +7982,16 @@ Sim, na conta demo da Safirion, com US$ 10.000 virtuais e sem prazo para acabar.
 
 Anote 20 fechamentos, faça a conta desta página e compare com a banda da tela.
 
-Fonte: Blog oficial: Safirion Trade, a plataforma
+Fonte: Blog: Safirion Trade, a plataforma
 
 ### Fontes desta página
 
 - John Bollinger: o que são as Bandas de Bollinger (fórmula e padrão de 20 e 2)
 - John Bollinger: regras para usar as Bandas de Bollinger
 - TradingView: Bollinger Bands (BB)
-- Blog oficial: Bandas de Bollinger, como ler e usar
-- Blog oficial: Safirion Trade, gráfico, indicadores e operação
-- Contrato de Conta Demo (PDF oficial)
+- Blog: Bandas de Bollinger, como ler e usar
+- Blog: Safirion Trade, gráfico, indicadores e operação
+- Contrato de Conta Demo (PDF)
 
 ## MACD: o que é e como interpretar
 URL: https://safirion.com.br/blog/macd-como-interpretar/
@@ -8095,7 +8095,7 @@ Seis casos em que o sinal vem e o movimento não.
 
 #### Mercado lateral
 
-Os cruzamentos se repetem e quase todos falham, como avisa o blog oficial da Safirion.
+Os cruzamentos se repetem e quase todos falham, como avisa o blog da Safirion.
 
 #### Atraso
 
@@ -8125,7 +8125,7 @@ Para contexto, junte algo que meça outra coisa: Bandas de Bollinger (a faixa no
 
 ### Passo a passo: o MACD na Safirion
 
-O caminho descrito no blog oficial, do gráfico à direção da operação.
+O caminho descrito no blog, do gráfico à direção da operação.
 
 #### Entre na conta demo
 
@@ -8190,9 +8190,9 @@ Fonte: TradingView: indicador MACD
 
 #### Qual a configuração padrão do MACD?
 
-12, 26 e 9: média exponencial de 12 períodos menos a de 26, com linha de sinal de 9. O blog oficial da Safirion trata esses números como ponto de partida, não como regra para todo ativo.
+12, 26 e 9: média exponencial de 12 períodos menos a de 26, com linha de sinal de 9. O blog da Safirion trata esses números como ponto de partida, não como regra para todo ativo.
 
-Fonte: Blog oficial: MACD, Estocástico e SAR Parabólico
+Fonte: Blog: MACD, Estocástico e SAR Parabólico
 
 #### Como interpretar o histograma do MACD?
 
@@ -8206,7 +8206,7 @@ Não. Quer dizer que a média de 12 está acima da de 26 e que o impulso de alta
 
 O cálculo funciona, mas o sinal pesa menos: o blog da Safirion lembra que um sinal no gráfico de 1 minuto vale muito menos que no diário. Confira a direção num tempo maior.
 
-Fonte: Blog oficial: MACD, Estocástico e SAR Parabólico
+Fonte: Blog: MACD, Estocástico e SAR Parabólico
 
 #### Dá para comparar o MACD de dois ativos?
 
@@ -8224,18 +8224,18 @@ Não. Ele mostra que o impulso mudou e chega atrasado, porque o MACD é feito de
 
 #### Onde fica o MACD na plataforma da Safirion?
 
-No menu de indicadores do lado esquerdo do gráfico, com parâmetros ajustáveis, segundo o blog oficial. Teste primeiro na conta demo, que vem com US$ 10.000 virtuais.
+No menu de indicadores do lado esquerdo do gráfico, com parâmetros ajustáveis, segundo o blog. Teste primeiro na conta demo, que vem com US$ 10.000 virtuais.
 
-Fonte: Blog oficial: Safirion Trade, a plataforma
+Fonte: Blog: Safirion Trade, a plataforma
 
 ### Fontes desta página
 
-- Blog oficial: MACD, Estocástico e SAR Parabólico (configuração 12, 26 e 9, sinais e limitações)
-- Blog oficial: Safirion Trade, como funciona a plataforma (indicadores e operação)
+- Blog: MACD, Estocástico e SAR Parabólico (configuração 12, 26 e 9, sinais e limitações)
+- Blog: Safirion Trade, como funciona a plataforma (indicadores e operação)
 - ChartSchool (StockCharts): MACD, linha de sinal, linha zero e divergências
 - ChartSchool (StockCharts): médias móveis simples e exponenciais (fórmula da EMA)
 - TradingView: indicador MACD (história, cálculo e divergência)
-- Contrato de Conta Demo (PDF oficial: tempo ilimitado)
+- Contrato de Conta Demo (PDF: tempo ilimitado)
 
 ## Price action: o que é e como ler o gráfico
 URL: https://safirion.com.br/blog/price-action-o-que-e/
@@ -8306,7 +8306,7 @@ Nenhum padrão manda sozinho. A tabela diz o que olhar depois dele.
 
 safirion.com/blog/padroes-de-candles-essenciais/ e ChartSchool da StockCharts (Candlestick Pattern Dictionary e Support and Resistance), lidos em 14/11/2026
 
-Repare: todo padrão pede a vela seguinte ou um lugar certo para valer. O blog oficial da Safirion resume em três contextos: tendência anterior, nível técnico e volume. Martelo no meio de uma queda, longe de suporte, é só uma vela com pavio. Em cima de um fundo anterior, numa alta, é informação.
+Repare: todo padrão pede a vela seguinte ou um lugar certo para valer. O blog da Safirion resume em três contextos: tendência anterior, nível técnico e volume. Martelo no meio de uma queda, longe de suporte, é só uma vela com pavio. Em cima de um fundo anterior, numa alta, é informação.
 
 O inside bar é parente do harami do dicionário de candles da ChartSchool: o harami olha só os corpos; o inside bar, a vela inteira.
 
@@ -8352,7 +8352,7 @@ O fechamento que apaga a hipótese, escrito antes da entrada. No exemplo, abaixo
 
 Gráfico limpo, linha horizontal e as cinco escolhas de toda operação.
 
-Segundo o blog oficial, o gráfico abre em linha: troque para velas no primeiro ícone do canto esquerdo. No menu do lado esquerdo ficam os indicadores e as ferramentas gráficas. Para price action, deixe os indicadores desligados e marque topos, fundos e zonas com a linha horizontal.
+Segundo o blog, o gráfico abre em linha: troque para velas no primeiro ícone do canto esquerdo. No menu do lado esquerdo ficam os indicadores e as ferramentas gráficas. Para price action, deixe os indicadores desligados e marque topos, fundos e zonas com a linha horizontal.
 
 #### Ativo
 
@@ -8427,9 +8427,9 @@ Para somar um indicador depois da leitura, veja como interpretar o MACD e como u
 
 É uma vela de corpo pequeno numa ponta e pavio longo na outra, que mostra rejeição de preço. Com o pavio para baixo, é o martelo; para cima, a estrela cadente.
 
-O blog oficial da Safirion pede, no martelo, pavio de pelo menos 2 vezes o corpo, depois de queda e em suporte.
+O blog da Safirion pede, no martelo, pavio de pelo menos 2 vezes o corpo, depois de queda e em suporte.
 
-Fonte: Blog oficial: padrões de candles essenciais
+Fonte: Blog: padrões de candles essenciais
 
 #### O que é inside bar?
 
@@ -8441,15 +8441,15 @@ A leitura vem do fechamento seguinte: fora da vela-mãe e a favor da estrutura, 
 
 Não. O doji mostra indecisão, com abertura e fechamento quase iguais. Ele avisa que algo pode mudar; quem confirma é a vela seguinte, fechando contra o movimento anterior.
 
-Fonte: Blog oficial: padrões de candles essenciais
+Fonte: Blog: padrões de candles essenciais
 
 #### Qual o melhor tempo gráfico para price action?
 
 Para aprender, opere com velas de minutos e marque a estrutura num tempo maior. O curso gratuito da Safirion começa com velas de 1 minuto.
 
-O blog oficial lembra que padrões de três velas ficam mais limpos a partir de 15 minutos. Vela de segundos mostra mais ruído que estrutura.
+O blog lembra que padrões de três velas ficam mais limpos a partir de 15 minutos. Vela de segundos mostra mais ruído que estrutura.
 
-Fonte: Blog oficial: padrões de candles essenciais e Safirion Trade
+Fonte: Blog: padrões de candles essenciais e Safirion Trade
 
 #### Price action serve para opções binárias e cripto?
 
@@ -8459,11 +8459,11 @@ Se você usa um catalogador de opções binárias, a leitura de estrutura ajuda 
 
 #### Preciso de volume para usar price action?
 
-Ajuda, mas não é obrigatório. O blog oficial da Safirion põe o volume entre os três contextos que reforçam um padrão, ao lado da tendência anterior e do nível técnico.
+Ajuda, mas não é obrigatório. O blog da Safirion põe o volume entre os três contextos que reforçam um padrão, ao lado da tendência anterior e do nível técnico.
 
 Sem ele, estrutura e zonas continuam valendo.
 
-Fonte: Blog oficial: padrões de candles essenciais
+Fonte: Blog: padrões de candles essenciais
 
 #### Dá para aprender price action sem arriscar dinheiro?
 
@@ -8471,16 +8471,16 @@ Dá. A conta demo da Safirion tem US$ 10.000 virtuais, tempo ilimitado e a mesma
 
 Treine com as regras que usaria com dinheiro. O roteiro está em como treinar na conta demo.
 
-Fonte: Blog oficial: Safirion Trade, a plataforma
+Fonte: Blog: Safirion Trade, a plataforma
 
 ### Fontes desta página
 
-- Blog oficial: padrões de candles essenciais (martelo, estrela cadente, engolfo, doji e contexto)
-- Blog oficial: suporte e resistência (zonas, troca de papel, reteste e rompimento falso)
-- Blog oficial: Safirion Trade, gráfico, indicadores, linha horizontal e operação
+- Blog: padrões de candles essenciais (martelo, estrela cadente, engolfo, doji e contexto)
+- Blog: suporte e resistência (zonas, troca de papel, reteste e rompimento falso)
+- Blog: Safirion Trade, gráfico, indicadores, linha horizontal e operação
 - ChartSchool (StockCharts): Candlestick Pattern Dictionary, lido em 14/11/2026
 - ChartSchool (StockCharts): Support and Resistance, lido em 14/11/2026
-- Contrato de Conta Demo (PDF oficial: tempo ilimitado)
+- Contrato de Conta Demo (PDF: tempo ilimitado)
 
 ## Catalogador de opções binárias: o que ele conta
 URL: https://safirion.com.br/blog/catalogador-de-opcoes-binarias/
@@ -8493,11 +8493,11 @@ A definição e o limite dela.
 
 Catalogador de opções binárias é um programa, planilha ou extensão de navegador que varre o histórico de velas de um ativo e conta quantas vezes um padrão apareceu e para que lado a vela seguinte fechou. Ele descreve o passado: a taxa que mostra não é a chance de acerto da próxima operação.
 
-A propaganda vende a ferramenta como "padrão com 85% de acerto". O blog oficial da Safirion descreve o trabalho com menos brilho: catalogar o passado, nada mais. Serve para estudar uma ideia antes de arriscar dinheiro; vira armadilha quando passa a decidir a entrada.
+A propaganda vende a ferramenta como "padrão com 85% de acerto". O blog da Safirion descreve o trabalho com menos brilho: catalogar o passado, nada mais. Serve para estudar uma ideia antes de arriscar dinheiro; vira armadilha quando passa a decidir a entrada.
 
 Para testar o que um catalogador mostra sem dinheiro real, crie sua conta na Safirion: toda conta nova vem com uma demo de US$ 10.000 virtuais, sem prazo para acabar.
 
-Fonte: Blog oficial da Safirion: catalogador de opções binárias · 14/11/2026
+Fonte: Blog da Safirion: catalogador de opções binárias · 14/11/2026
 
 ### Quatro escolhas antes da contagem
 
@@ -8514,9 +8514,9 @@ Com isso, ele devolve três números: quantas vezes o padrão apareceu, em quant
 
 ### A taxa e o payout na sua frente
 
-O exemplo do blog oficial, com a conta completa.
+O exemplo do blog, com a conta completa.
 
-O exemplo do blog oficial da Safirion: três velas de alta seguidas no EUR/USD, em velas de 1 minuto. O catalogador lê 500 velas, acha 48 casos e, em 32 deles, a vela seguinte também foi de alta. Taxa histórica: 32 ÷ 48 = 66,7%.
+O exemplo do blog da Safirion: três velas de alta seguidas no EUR/USD, em velas de 1 minuto. O catalogador lê 500 velas, acha 48 casos e, em 32 deles, a vela seguinte também foi de alta. Taxa histórica: 32 ÷ 48 = 66,7%.
 
 Agora entra o payout (o percentual pago no acerto). Com payout de 85%, o acerto rende R$ 85 a cada R$ 100 e o erro tira os R$ 100. A taxa que só empata é 1 ÷ (1 + 0,85) = 54,1%. Veja o resultado médio conforme a taxa real, que ninguém conhece de antemão.
 
@@ -8543,7 +8543,7 @@ A faixa de erro da taxa e outros cinco motivos para desconfiar.
 
 Fonte: NIST/SEMATECH e-Handbook of Statistical Methods, 7.2.4.1: intervalo de confiança de proporção pelo método de Wilson · 14/11/2026
 
-Com 48 casos, a faixa provável da taxa real começa abaixo do empate de 54,1%: o padrão pode até dar prejuízo. Por isso o blog oficial da Safirion pede 200 ocorrências ou mais, e em velas de 1 minuto isso exige meses de dados, não dias.
+Com 48 casos, a faixa provável da taxa real começa abaixo do empate de 54,1%: o padrão pode até dar prejuízo. Por isso o blog da Safirion pede 200 ocorrências ou mais, e em velas de 1 minuto isso exige meses de dados, não dias.
 
 #### Mudança de regime
 
@@ -8598,7 +8598,7 @@ Por isso, olhe só a taxa sem gale. O que o martingale faz com a banca está em 
 
 ### O teste de 30 dias antes de confiar
 
-Estudo primeiro, dinheiro depois, como recomenda o blog oficial.
+Estudo primeiro, dinheiro depois, como recomenda o blog.
 
 #### Escreva a hipótese
 
@@ -8636,7 +8636,7 @@ Seis sinais de que a ferramenta vende mais do que entrega.
 
 #### Taxa acima de 70%
 
-Em amostra pequena, é sobreajuste. O blog oficial da Safirion trata esse número como sinal de alerta.
+Em amostra pequena, é sobreajuste. O blog da Safirion trata esse número como sinal de alerta.
 
 #### Entrada automática
 
@@ -8644,7 +8644,7 @@ Catalogador ligado à corretora que abre operação sozinho entra sem contexto e
 
 #### Preço de R$ 497
 
-Contar velas é tarefa simples. Preço alto é marketing, não tecnologia, segundo o blog oficial.
+Contar velas é tarefa simples. Preço alto é marketing, não tecnologia, segundo o blog.
 
 #### Taxa só com gale
 
@@ -8660,13 +8660,13 @@ Extensões de navegador, planilhas e scripts em Python fazem a contagem básica 
 
 Fonte: safirion.com/blog/catalogador-de-opcoes-binarias/ · 14/11/2026
 
-O blog oficial pergunta: se o catalogador funcionasse bem o bastante, por que vendê-lo em vez de operar com ele? A resposta do próprio texto é que ele ajuda a estudar, mas não sustenta uma operação sozinho. Quem promete lucro certo com ele vende outra coisa.
+O blog pergunta: se o catalogador funcionasse bem o bastante, por que vendê-lo em vez de operar com ele? A resposta do próprio texto é que ele ajuda a estudar, mas não sustenta uma operação sozinho. Quem promete lucro certo com ele vende outra coisa.
 
 Os sinais clássicos de golpe no mercado de opções binárias estão em a Safirion é golpe ou não?.
 
 ### Passo a passo: o teste na Safirion
 
-Do gráfico ao registro, no caminho descrito pelo blog oficial.
+Do gráfico ao registro, no caminho descrito pelo blog.
 
 #### Entre na demo
 
@@ -8709,7 +8709,7 @@ Catalogador não prevê o mercado: a taxa dele descreve velas que já fecharam. 
 
 É uma ferramenta, em programa, planilha ou extensão de navegador, que lê o histórico de velas e conta quantas vezes um padrão apareceu e para que lado a vela seguinte fechou. Ela organiza o passado; não prevê a próxima vela.
 
-Fonte: Blog oficial: catalogador de opções binárias
+Fonte: Blog: catalogador de opções binárias
 
 #### Catalogador de opções binárias funciona?
 
@@ -8725,21 +8725,21 @@ São as entradas de gale: G1 é a segunda, com o dobro do valor, depois de uma p
 
 #### Quantos casos preciso para confiar no catalogador?
 
-O blog oficial da Safirion fala em 200 ocorrências ou mais. Com 48 casos e taxa de 66,7%, a faixa provável da taxa real vai de 52,5% a 78,3% e pode ficar abaixo do empate.
+O blog da Safirion fala em 200 ocorrências ou mais. Com 48 casos e taxa de 66,7%, a faixa provável da taxa real vai de 52,5% a 78,3% e pode ficar abaixo do empate.
 
-Fonte: Blog oficial: catalogador de opções binárias
+Fonte: Blog: catalogador de opções binárias
 
 #### Catalogador grátis funciona?
 
-Para contar padrões, sim: extensões de navegador, planilhas e scripts em Python fazem a mesma contagem básica dos pagos. O blog oficial sugere usar um gratuito por 30 dias, com o teste na demo, antes de pensar em pagar.
+Para contar padrões, sim: extensões de navegador, planilhas e scripts em Python fazem a mesma contagem básica dos pagos. O blog sugere usar um gratuito por 30 dias, com o teste na demo, antes de pensar em pagar.
 
-Fonte: Blog oficial: catalogador de opções binárias
+Fonte: Blog: catalogador de opções binárias
 
 #### Posso deixar o catalogador operar sozinho?
 
-Não é o recomendado. Catalogador que abre operação automática entra sem contexto e sem filtro, com base numa frequência que pode ter mudado. O blog oficial da Safirion chama isso de receita para queimar a banca.
+Não é o recomendado. Catalogador que abre operação automática entra sem contexto e sem filtro, com base numa frequência que pode ter mudado. O blog da Safirion chama isso de receita para queimar a banca.
 
-Fonte: Blog oficial: catalogador de opções binárias
+Fonte: Blog: catalogador de opções binárias
 
 #### Catalogador prevê o mercado?
 
@@ -8749,15 +8749,15 @@ Não. Ele mostra o que aconteceu nas velas que já fecharam. O mercado muda de r
 
 Na conta demo, com US$ 10.000 virtuais e sem prazo para acabar. Opere o padrão por 30 dias com valor fixo e anote cada caso na planilha de gerenciamento de banca.
 
-Fonte: Contrato de Conta Demo (PDF oficial)
+Fonte: Contrato de Conta Demo (PDF)
 
 ### Fontes desta página
 
-- Blog oficial: catalogador de opções binárias (o que faz, amostra, sobreajuste, uso e versões grátis)
-- Blog oficial: gestão de banca em opções binárias (martingale e regra do 2%)
-- Blog oficial: Safirion Trade, como funciona a plataforma (conta demo, gráfico e operação)
+- Blog: catalogador de opções binárias (o que faz, amostra, sobreajuste, uso e versões grátis)
+- Blog: gestão de banca em opções binárias (martingale e regra do 2%)
+- Blog: Safirion Trade, como funciona a plataforma (conta demo, gráfico e operação)
 - NIST/SEMATECH e-Handbook of Statistical Methods: intervalo de confiança de proporção (Wilson)
-- Contrato de Conta Demo (PDF oficial: tempo ilimitado)
+- Contrato de Conta Demo (PDF: tempo ilimitado)
 - Cupom WELCOME100: condições segundo a Safirion
 
 ## Planilha de gerenciamento de banca: o modelo pronto
@@ -8786,7 +8786,7 @@ Ficam nas células B1 a B4, e todas as fórmulas leem deles.
 
 Fonte: safirion.com/blog/gestao-de-banca-opcoes-binarias/ · 14/11/2026
 
-Os R$ 500 são só o exemplo desta página: use o valor que você pode perder inteiro sem mexer nas contas do mês. O blog oficial da Safirion recomenda não passar de 2% por operação, parar o dia depois de 3 perdas seguidas e parar o mês ao perder 20% da banca inicial.
+Os R$ 500 são só o exemplo desta página: use o valor que você pode perder inteiro sem mexer nas contas do mês. O blog da Safirion recomenda não passar de 2% por operação, parar o dia depois de 3 perdas seguidas e parar o mês ao perder 20% da banca inicial.
 
 Escreva o risco como percentual (2%, e não 2) para as fórmulas multiplicarem certo. Para mudar uma regra, mude a célula, nunca a fórmula: assim a regra fica sempre à vista.
 
@@ -8851,7 +8851,7 @@ Fonte: conta didática com a sequência do exemplo; martingale como descrito em 
 
 Até a operação 4, o martingale parece melhor: uma entrada de R$ 40 deu certo e o saldo passou de R$ 511. Três perdas depois, ele está em R$ 441,30, com prejuízo quase o dobro do da planilha, e a regra manda entrar com R$ 80. Mais uma perda e a próxima pede R$ 160.
 
-O blog oficial da Safirion faz a conta longa: começando em US$ 10, a oitava entrada depois de 7 perdas seguidas pede US$ 1.280. A planilha existe para que a próxima entrada dependa do saldo, nunca da vontade de recuperar. Outros tropeços parecidos estão em erros de iniciante no day trade.
+O blog da Safirion faz a conta longa: começando em US$ 10, a oitava entrada depois de 7 perdas seguidas pede US$ 1.280. A planilha existe para que a próxima entrada dependa do saldo, nunca da vontade de recuperar. Outros tropeços parecidos estão em erros de iniciante no day trade.
 
 ### Quatro contas no fim do mês
 
@@ -8904,11 +8904,11 @@ Para o sexto passo, abra sua conta na Safirion e preencha a planilha na demo, co
 
 Abra também uma aba Movimentos, para depósitos, saques e taxas. Pelo documento de Taxas Gerais da Safirion, o primeiro saque do mês sai sem comissão e, a partir do segundo, a taxa é de 2%; com câmbio no meio, a conversão pode custar até 3%. Essa aba também ajuda no imposto de renda em corretora no exterior.
 
-Fonte: Taxas Gerais da Safirion (PDF oficial), itens 1.1 e 1.1.a · lido em 31/10/2026
+Fonte: Taxas Gerais da Safirion (PDF), itens 1.1 e 1.1.a · lido em 31/10/2026
 
 ### Da tela da Safirion para a planilha
 
-Onde achar o que vai em cada coluna, no caminho descrito pelo blog oficial.
+Onde achar o que vai em cada coluna, no caminho descrito pelo blog.
 
 #### Saldo e conta
 
@@ -8955,9 +8955,9 @@ Fonte: Microsoft: função SE
 
 #### Quanto arriscar por operação?
 
-A regra mais usada é de 1% a 2% do saldo atual. Com banca de R$ 500 e 2%, a primeira entrada é de R$ 10, e ela encolhe sozinha quando o saldo cai. O blog oficial da Safirion recomenda não passar de 2%.
+A regra mais usada é de 1% a 2% do saldo atual. Com banca de R$ 500 e 2%, a primeira entrada é de R$ 10, e ela encolhe sozinha quando o saldo cai. O blog da Safirion recomenda não passar de 2%.
 
-Fonte: Blog oficial: gestão de banca em opções binárias
+Fonte: Blog: gestão de banca em opções binárias
 
 #### Como colocar stop diário na planilha?
 
@@ -8987,11 +8987,11 @@ Não. Ela limita o tamanho das perdas e mostra se a estratégia paga o próprio 
 
 ### Fontes desta página
 
-- Blog oficial: gestão de banca em opções binárias (regra do 2%, 3 perdas seguidas, 20% no mês e martingale)
-- Blog oficial: Safirion Trade, como funciona a plataforma (saldo, investimento, expiração e histórico)
-- Taxas Gerais da Safirion (PDF oficial: saque e conversão)
+- Blog: gestão de banca em opções binárias (regra do 2%, 3 perdas seguidas, 20% no mês e martingale)
+- Blog: Safirion Trade, como funciona a plataforma (saldo, investimento, expiração e histórico)
+- Taxas Gerais da Safirion (PDF: saque e conversão)
 - Microsoft: função SE no Excel
 - Google Planilhas: função SE
 - Google Planilhas: função CONT.SE (COUNTIF)
-- Contrato de Conta Demo (PDF oficial: tempo ilimitado)
+- Contrato de Conta Demo (PDF: tempo ilimitado)
 - Cupom WELCOME100: condições segundo a Safirion
