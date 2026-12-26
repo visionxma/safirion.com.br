@@ -2,7 +2,7 @@
    Exibe uma vez por SESSAO: reaparece toda vez que o visitante entra de novo
    (aba nova ou navegador reaberto), mas nao repete enquanto ele navega pelo site.
    Dispara no que vier primeiro: 2s de permanencia ou 35% de rolagem.
-   v2: copy da promocao RISKFREE10, CTA para o nosso /cadastro/ (preserva aff e
+   v2: copy do cupom WELCOME100 (o mesmo da /cupom/), CTA para o nosso /cadastro/ (preserva aff e
    rastreio do kv-track) e textos nos 4 idiomas do site. */
 (function () {
   "use strict";
@@ -27,43 +27,43 @@
   var TXT = {
     pt: {
       selo: "Promoção", fechar: "Fechar",
-      tit: "Negociação sem risco de US$ 10",
-      p1: 'Use o código promocional <strong>RISKFREE10</strong> ao depositar para obter uma negociação sem risco.',
-      p2: "Se sua próxima negociação real de Opções resultar em perda, a corretora reembolsa até US$ 10 do seu investimento.",
-      nota: "A primeira negociação aberta após a ativação será considerada livre de risco.",
+      tit: "100% de bônus no depósito",
+      p1: "Informe o código <strong>WELCOME100</strong> na hora do depósito.",
+      p2: "Segundo a Safirion, quem deposita com esse cupom recebe 100% de bônus sobre o valor depositado.",
+      nota: "Depósito mínimo de US$ 10, segundo a corretora.",
       btn: "Criar conta",
       conta: "Já tem conta?", entrar: "Entrar",
-      mini: "Promoção da corretora, sujeita às condições dela. Este é um portal afiliado. Operar produtos alavancados envolve risco de perda."
+      mini: "Promoção da corretora, sujeita às condições dela. Operar produtos alavancados envolve risco de perda."
     },
     en: {
       selo: "Promotion", fechar: "Close",
-      tit: "Risk-free trade of US$ 10",
-      p1: 'Use promo code <strong>RISKFREE10</strong> when you deposit to get a risk-free trade.',
-      p2: "If your next real Options trade results in a loss, we refund up to US$ 10 of your investment.",
-      nota: "The first trade opened after activation is considered risk-free.",
+      tit: "100% deposit bonus",
+      p1: "Enter the code <strong>WELCOME100</strong> when you deposit.",
+      p2: "According to Safirion, deposits made with this code receive a 100% bonus on the amount deposited.",
+      nota: "Minimum deposit of US$ 10, according to the broker.",
       btn: "Create account",
       conta: "Already have an account?", entrar: "Log in",
-      mini: "Subject to the promotion terms. Trading leveraged products involves risk of loss."
+      mini: "Promotion offered by the broker, subject to its terms. Trading leveraged products involves risk of loss."
     },
     es: {
       selo: "Promoción", fechar: "Cerrar",
-      tit: "Operación sin riesgo de US$ 10",
-      p1: 'Usa el código promocional <strong>RISKFREE10</strong> al depositar para obtener una operación sin riesgo.',
-      p2: "Si tu próxima operación real de Opciones resulta en pérdida, reembolsamos hasta US$ 10 de tu inversión.",
-      nota: "La primera operación abierta tras la activación se considera libre de riesgo.",
+      tit: "100% de bono en el depósito",
+      p1: "Escribe el código <strong>WELCOME100</strong> al hacer el depósito.",
+      p2: "Según Safirion, los depósitos hechos con este código reciben un bono del 100% sobre el monto depositado.",
+      nota: "Depósito mínimo de US$ 10, según el bróker.",
       btn: "Crear cuenta",
       conta: "¿Ya tienes cuenta?", entrar: "Entrar",
-      mini: "Sujeto a las condiciones de la promoción. Operar productos apalancados implica riesgo de pérdida."
+      mini: "Promoción del bróker, sujeta a sus condiciones. Operar productos apalancados implica riesgo de pérdida."
     },
     fr: {
       selo: "Promotion", fechar: "Fermer",
-      tit: "Transaction sans risque de 10 US$",
-      p1: 'Utilisez le code promo <strong>RISKFREE10</strong> lors de votre dépôt pour obtenir une transaction sans risque.',
-      p2: "Si votre prochaine transaction réelle d'Options se solde par une perte, nous remboursons jusqu'à 10 US$ de votre investissement.",
-      nota: "La première transaction ouverte après l'activation est considérée sans risque.",
+      tit: "100 % de bonus sur le dépôt",
+      p1: "Saisissez le code <strong>WELCOME100</strong> au moment du dépôt.",
+      p2: "Selon Safirion, les dépôts effectués avec ce code reçoivent un bonus de 100 % sur le montant déposé.",
+      nota: "Dépôt minimum de 10 US$, selon le courtier.",
       btn: "Créer un compte",
       conta: "Déjà un compte ?", entrar: "Connexion",
-      mini: "Soumis aux conditions de la promotion. Trader des produits à effet de levier comporte un risque de perte."
+      mini: "Promotion du courtier, soumise à ses conditions. Trader des produits à effet de levier comporte un risque de perte."
     }
   };
   var lang = (document.documentElement.lang || "pt").slice(0, 2).toLowerCase();

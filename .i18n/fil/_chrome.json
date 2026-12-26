@@ -12,7 +12,7 @@
     "Mag-log in"
   ],
   "ticker": [
-    "<b>Portal na pang-impormasyon at affiliate</b> tungkol sa Safirion.",
+    "Mag-trade ng Forex, stocks, indices at crypto sa <b>Safirion</b>.",
     "Ginagawa ang pag-sign up sa mismong platform.",
     "Ayon sa platform, may <b>130+ asset</b> na puwedeng i-trade.",
     "May <b>2FA</b> ang account, ayon sa broker."
@@ -20,12 +20,12 @@
   "popup": {
     "selo": "Promo",
     "fechar": "Isara",
-    "tit": "Risk-free na trade na US$ 10",
-    "p1": "Gamitin ang promo code na <strong>RISKFREE10</strong> sa pag-deposit para makakuha ng isang risk-free na trade.",
-    "p2": "Kung malugi ang susunod mong totoong Options trade, ire-refund ng broker ang hanggang US$ 10 ng iyong investment.",
-    "nota": "Ang unang trade na bubuksan pagkatapos ng activation ang ituturing na risk-free.",
+    "tit": "100% bonus sa deposit",
+    "p1": "Ilagay ang code na <strong>WELCOME100</strong> kapag nagdeposito.",
+    "p2": "Ayon sa Safirion, ang mga depositong gumamit ng code na ito ay may 100% bonus sa halagang idineposito.",
+    "nota": "Minimum na deposito na US$ 10, ayon sa broker.",
     "btn": "Mag-register",
-    "mini": "Promo ito ng broker. Affiliate portal ang site na ito. Napapailalim sa mga kundisyon ng promo. May panganib na malugi sa pag-trade ng mga leveraged na produkto.",
+    "mini": "Promo ito ng broker at sakop ng mga kundisyon nito. May panganib na malugi sa pag-trade ng mga leveraged na produkto.",
     "conta": "May account ka na?",
     "entrar": "Mag-log in"
   }

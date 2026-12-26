@@ -12,7 +12,7 @@
     "Giriş yapın"
   ],
   "ticker": [
-    "Safirion hakkında <b>bilgilendirme ve ortaklık portalı</b>.",
+    "<b>Safirion</b> ile Forex, hisse, endeks ve kriptoda işlem yapın.",
     "Kayıt, platformun kendi ortamında yapılır.",
     "Platform, işlem için <b>130’dan fazla varlık</b> bildiriyor.",
     "Aracı kuruma göre hesapta <b>2FA</b> var."
@@ -20,12 +20,12 @@
   "popup": {
     "selo": "Kampanya",
     "fechar": "Kapat",
-    "tit": "US$ 10 değerinde risksiz işlem",
-    "p1": "Risksiz bir işlem elde etmek için para yatırırken <strong>RISKFREE10</strong> promosyon kodunu kullanın.",
-    "p2": "Bir sonraki gerçek Opsiyon işleminiz zararla sonuçlanırsa aracı kurum, yatırımınızın US$ 10’a kadar olan kısmını iade eder.",
-    "nota": "Etkinleştirmeden sonra açılan ilk işlem risksiz sayılır.",
+    "tit": "Para yatırmaya %100 bonus",
+    "p1": "Para yatırırken <strong>WELCOME100</strong> kodunu girin.",
+    "p2": "Safirion’a göre bu kodla yapılan yatırımlar, yatırılan tutar üzerinden %100 bonus alır.",
+    "nota": "Aracı kuruma göre en düşük yatırım tutarı US$ 10.",
     "btn": "Hesap oluştur",
-    "mini": "Aracı kurumun kampanyasıdır. Bu site bir ortaklık portalıdır. Kampanya koşullarına tabidir. Kaldıraçlı ürünlerle işlem yapmak zarar riski içerir.",
+    "mini": "Aracı kurumun kampanyasıdır, koşullarına tabidir. Kaldıraçlı ürünlerle işlem yapmak zarar riski içerir.",
     "conta": "Zaten hesabın var mı?",
     "entrar": "Giriş yap"
   }

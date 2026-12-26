@@ -12,7 +12,7 @@
     "Log in"
   ],
   "ticker": [
-    "<b>Informational affiliate portal</b> about Safirion.",
+    "Trade Forex, stocks, indices and crypto on <b>Safirion</b>.",
     "Registration takes place on the platform.",
     "The platform lists <b>130+ assets</b> to trade.",
     "Accounts have <b>2FA</b>, according to the broker."
@@ -20,12 +20,12 @@
   "popup": {
     "selo": "Promotion",
     "fechar": "Close",
-    "tit": "Risk-free trade of US$ 10",
-    "p1": "Use promo code <strong>RISKFREE10</strong> when you deposit to get a risk-free trade.",
-    "p2": "If your next real Options trade results in a loss, the broker refunds up to US$ 10 of your investment.",
-    "nota": "The first trade opened after activation is considered risk-free.",
+    "tit": "100% deposit bonus",
+    "p1": "Enter the code <strong>WELCOME100</strong> when you deposit.",
+    "p2": "According to Safirion, deposits made with this code receive a 100% bonus on the amount deposited.",
+    "nota": "Minimum deposit of US$ 10, according to the broker.",
     "btn": "Create account",
-    "mini": "Promotion offered by the broker. This is an affiliate portal. Subject to the promotion terms. Trading leveraged products involves risk of loss.",
+    "mini": "Promotion offered by the broker, subject to its terms. Trading leveraged products involves risk of loss.",
     "conta": "Already have an account?",
     "entrar": "Log in"
   }

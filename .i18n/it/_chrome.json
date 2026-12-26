@@ -12,7 +12,7 @@
     "Accedi"
   ],
   "ticker": [
-    "<b>Portale informativo e affiliato</b> su Safirion.",
+    "Fai trading su Forex, azioni, indici e cripto con <b>Safirion</b>.",
     "La registrazione avviene nell'ambiente della piattaforma.",
     "La piattaforma indica <b>oltre 130 asset</b> su cui operare.",
     "Il conto ha la <b>2FA</b>, secondo il broker."
@@ -20,12 +20,12 @@
   "popup": {
     "selo": "Promozione",
     "fechar": "Chiudi",
-    "tit": "Operazione senza rischio da US$ 10",
-    "p1": "Usa il codice promozionale <strong>RISKFREE10</strong> al momento del deposito per ottenere un'operazione senza rischio.",
-    "p2": "Se la tua prossima operazione reale su Opzioni si chiude in perdita, il broker rimborsa fino a US$ 10 del tuo investimento.",
-    "nota": "La prima operazione aperta dopo l'attivazione sarà considerata senza rischio.",
+    "tit": "100% di bonus sul deposito",
+    "p1": "Inserisci il codice <strong>WELCOME100</strong> al momento del deposito.",
+    "p2": "Secondo Safirion, i depositi effettuati con questo codice ricevono un bonus del 100% sull’importo versato.",
+    "nota": "Deposito minimo di US$ 10, secondo il broker.",
     "btn": "Apri un conto",
-    "mini": "Promozione del broker. Questo è un portale affiliato. Soggetto alle condizioni della promozione. Operare con prodotti a leva comporta il rischio di perdite.",
+    "mini": "Promozione del broker, soggetta alle sue condizioni. Operare con prodotti a leva comporta il rischio di perdite.",
     "conta": "Hai già un account?",
     "entrar": "Accedi"
   }

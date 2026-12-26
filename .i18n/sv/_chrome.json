@@ -12,7 +12,7 @@
     "Logga in"
   ],
   "ticker": [
-    "<b>Informations- och affiliateportal</b> om Safirion.",
+    "Handla Forex, aktier, index och krypto på <b>Safirion</b>.",
     "Registreringen sker på själva plattformen.",
     "Plattformen uppger <b>över 130 tillgångar</b> att handla.",
     "Kontot har <b>2FA</b>, enligt mäklaren."
@@ -20,12 +20,12 @@
   "popup": {
     "selo": "Kampanj",
     "fechar": "Stäng",
-    "tit": "Riskfri affär på US$ 10",
-    "p1": "Använd kampanjkoden <strong>RISKFREE10</strong> när du gör en insättning för att få en riskfri affär.",
-    "p2": "Om din nästa riktiga optionsaffär slutar med förlust återbetalar mäklaren upp till US$ 10 av din investering.",
-    "nota": "Den första affären som öppnas efter aktiveringen räknas som riskfri.",
+    "tit": "100 % bonus på insättningen",
+    "p1": "Ange koden <strong>WELCOME100</strong> när du gör insättningen.",
+    "p2": "Enligt Safirion får insättningar med koden 100 % bonus på det insatta beloppet.",
+    "nota": "Minsta insättning US$ 10, enligt mäklaren.",
     "btn": "Skapa konto",
-    "mini": "Kampanj från mäklaren. Detta är en affiliateportal. Kampanjvillkor gäller. Handel med hävstångsprodukter innebär risk för förlust.",
+    "mini": "Kampanj från mäklaren, dess villkor gäller. Handel med hävstångsprodukter innebär risk för förlust.",
     "conta": "Har du redan ett konto?",
     "entrar": "Logga in"
   }

@@ -12,7 +12,7 @@
     "Inicia sesión"
   ],
   "ticker": [
-    "<b>Portal informativo y afiliado</b> de Safirion.",
+    "Opera Forex, acciones, índices y cripto en <b>Safirion</b>.",
     "El registro se hace en el entorno de la plataforma.",
     "La plataforma informa <b>más de 130 activos</b> para operar.",
     "La cuenta tiene <b>2FA</b>, según el bróker."
@@ -20,12 +20,12 @@
   "popup": {
     "selo": "Promoción",
     "fechar": "Cerrar",
-    "tit": "Operación sin riesgo de US$ 10",
-    "p1": "Usa el código promocional <strong>RISKFREE10</strong> al depositar para obtener una operación sin riesgo.",
-    "p2": "Si tu próxima operación real de Opciones resulta en pérdida, el bróker reembolsa hasta US$ 10 de tu inversión.",
-    "nota": "La primera operación abierta tras la activación se considera libre de riesgo.",
+    "tit": "100% de bono en el depósito",
+    "p1": "Escribe el código <strong>WELCOME100</strong> al hacer el depósito.",
+    "p2": "Según Safirion, los depósitos hechos con este código reciben un bono del 100% sobre el monto depositado.",
+    "nota": "Depósito mínimo de US$ 10, según el bróker.",
     "btn": "Crear cuenta",
-    "mini": "Promoción del bróker. Este es un portal afiliado. Sujeto a las condiciones de la promoción. Operar productos apalancados implica riesgo de pérdida.",
+    "mini": "Promoción del bróker, sujeta a sus condiciones. Operar productos apalancados implica riesgo de pérdida.",
     "conta": "¿Ya tienes cuenta?",
     "entrar": "Entrar"
   }

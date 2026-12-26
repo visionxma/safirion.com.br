@@ -12,7 +12,7 @@
     "Masuk"
   ],
   "ticker": [
-    "<b>Portal informasi dan afiliasi</b> tentang Safirion.",
+    "Trading Forex, saham, indeks, dan kripto di <b>Safirion</b>.",
     "Pendaftaran dilakukan di dalam platform.",
     "Platform mencantumkan <b>130+ aset</b> untuk ditradingkan.",
     "Akun dilengkapi <b>2FA</b>, menurut broker."
@@ -20,12 +20,12 @@
   "popup": {
     "selo": "Promo",
     "fechar": "Tutup",
-    "tit": "Trading bebas risiko senilai US$ 10",
-    "p1": "Gunakan kode promo <strong>RISKFREE10</strong> saat melakukan deposit untuk mendapatkan satu trading bebas risiko.",
-    "p2": "Jika trading Opsi riil Anda berikutnya berakhir rugi, broker mengembalikan hingga US$ 10 dari investasi Anda.",
-    "nota": "Trading pertama yang dibuka setelah aktivasi akan dianggap bebas risiko.",
+    "tit": "Bonus deposit 100%",
+    "p1": "Masukkan kode <strong>WELCOME100</strong> saat melakukan deposit.",
+    "p2": "Menurut Safirion, deposit dengan kode ini mendapat bonus 100% dari jumlah yang disetorkan.",
+    "nota": "Deposit minimum US$ 10, menurut broker.",
     "btn": "Buat akun",
-    "mini": "Promosi dari broker. Situs ini adalah portal afiliasi. Tunduk pada ketentuan promosi. Trading produk dengan leverage mengandung risiko kerugian.",
+    "mini": "Promosi dari broker, tunduk pada ketentuannya. Trading produk dengan leverage mengandung risiko kerugian.",
     "conta": "Sudah punya akun?",
     "entrar": "Masuk"
   }
