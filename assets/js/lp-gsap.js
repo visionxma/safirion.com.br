@@ -61,12 +61,9 @@
     return io;
   };
 
-  /* números do topo: o "+130" fica FORA do matchMedia (antes, a janela cruzando 1024 px nos primeiros 2 s revertia a
-     contagem e o número ficava em "+0"). À vista na carga ou com menos movimento: fica parado no valor final, sem
-     piscar. Abaixo da dobra (celular): conta uma vez quando chega, com a largura final reservada (nunca empurra a
-     linha). Qualquer interrupção (menos movimento ligado no meio) escreve o valor final */
-  var contadores = [];
-  var semMov = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* números do topo: o "+130" vem pronto do HTML e nunca passa por "+0" (a contagem ficava parada em "+0" com só uma
+     beirada do número à vista, medido em 390x844). Abaixo da dobra ele chega com um pulso curto de escala; à vista na
+     carga ou com menos movimento, fica parado. Fica FORA do matchMedia; uma interrupção devolve o número ao lugar */
   $('#topo .hero__stat dd').forEach(function (dd) {
     var no = dd.firstChild;
     if (!no || no.nodeType !== 3) return;
@@ -74,20 +71,17 @@
     if (!m) return;
     var alvo = +m[2], final = m[1] + alvo + m[3];
     if (alvo < 20) return; /* "US$ 10" fica parado: o contador dele é o do fim da página (v5) */
-    /* só conta o que nasce TODO fora da tela: com uma beirada à vista (390x844: topo a 817 px) o "+0" apareceria parado */
+    /* só pulsa o que nasce fora da tela */
     if (semMov || dd.getBoundingClientRect().top < innerHeight) return;
     var sp = document.createElement('span');
     sp.className = 'lpg-num'; sp.textContent = final;
     dd.replaceChild(sp, no);
-    sp.style.minWidth = sp.getBoundingClientRect().width + 'px';
-    sp.textContent = m[1] + '0' + m[3];
+    sp.style.cssText = 'display:inline-block;transform-origin:0 100%';
     var tw = null, io = null;
-    var fim = function () { if (tw) tw.kill(); tw = null; if (io) io.disconnect(); sp.textContent = final; };
+    var fim = function () { if (tw) tw.kill(); tw = null; if (io) io.disconnect(); sp.style.transform = ''; };
     io = observa([dd], 0.9, function () {
       if (io) io.disconnect();
-      var o = { v: 0 };
-      tw = gsap.to(o, { v: alvo, duration: 1.6, ease: 'power3.out', delay: 0.15,
-        onUpdate: function () { sp.textContent = m[1] + Math.round(o.v) + m[3]; }, onComplete: fim });
+      tw = gsap.fromTo(sp, { scale: 1.22 }, { scale: 1, duration: 0.7, ease: 'power3.out', onComplete: fim });
     });
     contadores.push(fim);
   });
