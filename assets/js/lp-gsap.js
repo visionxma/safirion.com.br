@@ -64,6 +64,8 @@
   /* números do topo: o "+130" vem pronto do HTML e nunca passa por "+0" (a contagem ficava parada em "+0" com só uma
      beirada do número à vista, medido em 390x844). Abaixo da dobra ele chega com um pulso curto de escala; à vista na
      carga ou com menos movimento, fica parado. Fica FORA do matchMedia; uma interrupção devolve o número ao lugar */
+  var contadores = [];
+  var semMov = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   $('#topo .hero__stat dd').forEach(function (dd) {
     var no = dd.firstChild;
     if (!no || no.nodeType !== 3) return;
