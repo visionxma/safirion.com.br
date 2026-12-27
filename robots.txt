@@ -83,6 +83,7 @@ User-agent: YouBot
 Allow: /
 
 Sitemap: https://safirion.com.br/sitemap.xml
+Sitemap: https://safirion.com.br/sitemap-imagens.xml
 
 # Buscadores e assistentes de IA nomeados (lista da alavancagem): mesmas regras do grupo "*".
 User-agent: Googlebot
