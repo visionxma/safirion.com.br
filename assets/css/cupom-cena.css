@@ -14,6 +14,8 @@
 .cq-po{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
 .cq-topo{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;width:min(100%,1320px);margin-inline:auto;padding-inline:var(--gutter);text-align:center}
 .cq-topo .cp-trilha{justify-content:center}
+/* celular: a trilha começa onde o cabeçalho fixo termina (98px); a folga dela embaixo devolve a altura */
+@media (max-width:47.99rem){.cq-hero{padding-top:max(100px,11svh)}.cq-topo .cp-trilha{margin-bottom:-10px}}
 .cq-h1{margin:0;color:var(--ink-strong);font-weight:600;font-size:clamp(35px,11.35vw,58px);line-height:1;letter-spacing:-.045em;text-wrap:balance}
 .cq-h1 span{display:block}
 .cq-lead{margin:14px 0 0;color:var(--muted);font-size:clamp(15.5px,1.4vw,19px);line-height:1.5;max-width:60ch;text-wrap:balance}
@@ -44,7 +46,7 @@
 .cq-rot{margin:0;color:#cfe6fd;font-size:15px;font-weight:500}
 .cq-codigo{margin:4px 0 8px;color:#fff;font-weight:700;font-size:12.6cqi;line-height:1.08;letter-spacing:-.005em;white-space:nowrap;
   text-shadow:0 0 34px rgb(130 197 255 / .55);-webkit-user-select:all;user-select:all}
-.cq-nota{margin:0;color:#c3d6ea;font-size:13px;line-height:1.45}
+.cq-nota{margin:0;color:#f0f7ff;font-size:13px;line-height:1.45}
 .cq-canhoto{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:20px 14px 18px;transform:translateZ(22px)}
 .cq-canhoto .btn,.cq-acoes .btn{min-width:0;min-height:54px;justify-content:center;font-size:16px;padding-inline:10px}
 

@@ -68,7 +68,10 @@
   #topo .chip{display:none}
   #topo .hero__h1-sub{margin:8px 0 0}
   #topo .hero__art{display:block;z-index:1}
-  #topo .touro-palco{width:158vw;right:-5vw;top:auto;bottom:calc(var(--palco)*.36 - 74px)}
+  /* o palco começa na base da linha de apoio: o chifre (17% da largura da arte) fica sempre abaixo dela,
+     em qualquer altura de tela e em qualquer idioma; sobrando altura, o touro desce até o aparelho */
+  #topo .touro-palco{--touro:158vw;width:var(--touro);right:-5vw;bottom:auto;
+    top:max(calc(var(--touro)*-.17 + 10px),calc(var(--palco)*.64 + 74px - var(--touro)*.651))}
   #topo .hero__art>.hero__app{
     width:clamp(236px,calc(var(--palco)*.86),82vw);left:-5vw;bottom:-4px;
     transform:perspective(1300px) rotateY(calc(16deg + var(--hx)*10deg)) rotateX(calc(8deg - var(--hy)*8deg)) rotateZ(-7deg) translate3d(calc(var(--hx)*14px),calc(var(--hy)*8px - var(--hr)*30px),0)}
@@ -90,7 +93,11 @@
 @media (prefers-reduced-motion:reduce){.hc-vidro::before,.hc-desce i::before{animation:none}.hc-corre__luz{display:none}}
 
 @media (orientation:portrait) and (max-width:600px) and (max-height:700px){
-  #topo .touro-palco{width:136vw;right:-6vw}
+  #topo .touro-palco{--touro:min(134vw,calc(var(--palco)*2.55));right:-4vw;margin-top:-6px}
+  /* o chão da cena escurece em degradê reto antes da frase, de borda a borda */
+  #topo .hero__claim{position:relative;z-index:2}
+  #topo .hero__claim::before{content:"";position:absolute;z-index:-1;inset:-26px calc(50% - 50vw) -14px;pointer-events:none;
+    background:linear-gradient(180deg,rgb(3 8 18/0) 0,rgb(3 8 18/.55) 13px,rgb(3 8 18/.84) 27px,rgb(3 8 18/.84) calc(100% - 14px),rgb(3 8 18/0) 100%)}
   #topo .hero__sub,#topo .hero__txt>.hero__kicker{letter-spacing:.06em}
 }
 

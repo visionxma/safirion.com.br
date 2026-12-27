@@ -12,8 +12,15 @@ body[data-assinatura]{--ac-h:calc(100svh / var(--zoom,1));--ac-sai:cubic-bezier(
 .bl-art__img{position:absolute;inset:0 0 auto;height:66%;z-index:-3;border:0;border-radius:0;background:var(--ac-f)}
 .bl-art__img img{height:100%;aspect-ratio:auto;object-position:58% 50%;animation:ac-zoom 16s ease-in-out infinite alternate}
 @keyframes ac-zoom{from{transform:scale(1.04)}to{transform:scale(1.1)}}
-.bl-art::before,.bl-cab::before{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;background:linear-gradient(180deg,rgb(4 9 15/.74) 0,rgb(4 9 15/.14) 22%,rgb(4 9 15/.1) 30%,rgb(4 9 15/.7) 44%,rgb(4 9 15/.86) 56%,var(--ac-f) 65.5%)}
+.bl-art::before,.bl-cab::before{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;background:linear-gradient(180deg,rgb(4 9 15/.58) 0,rgb(4 9 15/.58) 100px,rgb(4 9 15/.26) 140px,rgb(4 9 15/0) 184px),linear-gradient(180deg,rgb(4 9 15/.74) 0,rgb(4 9 15/.14) 22%,rgb(4 9 15/.1) 30%,rgb(4 9 15/.7) 44%,rgb(4 9 15/.86) 56%,var(--ac-f) 65.5%)}
 .ac-luz{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+/* celular: o escuro acompanha o texto, na altura em que ele estiver, por cima da foto e da linha de luz (degradê reto, de borda a borda) */
+@media (max-width:47.99rem){
+  .bl-art .ac-luz,.bl-cab .ac-luz{z-index:-2}
+  .bl-art__col,.bl-cab>.pg-wrap{position:relative}
+  .bl-art__col::before,.bl-cab>.pg-wrap::before{content:"";position:absolute;z-index:-1;inset:-56px calc(50% - 50vw) -90px;pointer-events:none;
+    background:linear-gradient(180deg,rgb(4 9 15/0) 0,rgb(4 9 15/.3) 24px,rgb(4 9 15/.78) 54px,rgb(4 9 15/.78) calc(100% - 90px),rgb(4 9 15/0) 100%)}
+}
 .bl-tema,.bl-cab__eyebrow{margin:0 0 .25rem;font-size:.9375rem;letter-spacing:.01em;text-transform:none;color:var(--ac-b)}
 .bl-art__h1,.bl-cab__h1{max-width:none;font-weight:600;line-height:1.02;letter-spacing:-.035em;font-size:clamp(2.5rem,12.2vw,3.5rem)}
 h1[data-cena-tam=m]{font-size:clamp(2.125rem,10.6vw,3.25rem)}
@@ -176,7 +183,7 @@ html body[data-assinatura] .pg-cta .pg-ctas>.pg-botao--vazio{flex:1 0 100%;borde
   .bl-art__img{height:auto;inset:0}
   .bl-art__col>*,.bl-cab>.pg-wrap>*{max-width:min(100%,47rem)}
   h1.pg-rev[data-cena-tam=l]{max-width:min(100%,54rem)}
-  .bl-art::before,.bl-cab::before{background:linear-gradient(0deg,var(--ac-f) 0,rgb(4 9 15/.5) 13%,rgb(4 9 15/0) 34%),linear-gradient(180deg,rgb(4 9 15/.7) 0,rgb(4 9 15/0) 24%),linear-gradient(90deg,rgb(4 9 15/.95) 0,rgb(4 9 15/.88) 28%,rgb(4 9 15/.7) max(64%,47rem),rgb(4 9 15/0) max(88%,60rem))}
+  .bl-art::before,.bl-cab::before{background:linear-gradient(0deg,var(--ac-f) 0,rgb(4 9 15/.5) 13%,rgb(4 9 15/0) 34%),linear-gradient(180deg,rgb(4 9 15/.72) 0,rgb(4 9 15/.66) 100px,rgb(4 9 15/.3) 150px,rgb(4 9 15/0) 210px),linear-gradient(90deg,rgb(4 9 15/.95) 0,rgb(4 9 15/.88) 28%,rgb(4 9 15/.7) max(64%,47rem),rgb(4 9 15/0) max(88%,60rem))}
   /* as velas passam por cima do véu: sob as letras elas baixam, à direita ficam inteiras */
   .bl-art .ac-luz,.bl-cab .ac-luz{-webkit-mask-image:linear-gradient(90deg,rgb(0 0 0/.25) max(62%,46rem),#000 max(76%,56rem));mask-image:linear-gradient(90deg,rgb(0 0 0/.25) max(62%,46rem),#000 max(76%,56rem))}
   .bl-cab>.pg-wrap>p{max-width:38rem}
