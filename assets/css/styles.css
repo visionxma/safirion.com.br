@@ -215,7 +215,7 @@ strong,b{font-weight:600;color:var(--ink-strong)}
 .ticker{
   position:fixed;inset:0 0 auto 0;z-index:90;height:38px;
   display:flex;align-items:center;justify-content:center;
-  background:linear-gradient(90deg,rgba(35,137,230,.16),rgba(35,137,230,.3) 50%,rgba(35,137,230,.16));
+  background:linear-gradient(90deg,rgba(35,137,230,.16),rgba(35,137,230,.3) 50%,rgba(35,137,230,.16)),linear-gradient(rgba(6,13,23,.9),rgba(6,13,23,.9));-webkit-backdrop-filter:saturate(170%) blur(18px);backdrop-filter:saturate(170%) blur(18px);
   border-bottom:1px solid rgba(130,197,255,.16);
   font-size:13px;letter-spacing:.02em;color:var(--brand-100);
 }

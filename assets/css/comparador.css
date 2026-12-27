@@ -590,6 +590,8 @@
 /* 4 corretoras: 2x2 em toda largura. Na coluna do artigo (~41rem), 4 cartões lado a lado ficavam com ~9rem e
    partiam o total e a pílula "no publica" em duas linhas (medido em 1440, safirion.co, 10/11/2026). */
 .cmp-custo__res .cmp-est { white-space: nowrap; }
+/* dentro do cartão o selo quebra linha: em 320 a 390 px "Não publica" alargava a coluna (26/12/2026) */
+.cmp-custo__cartao .cmp-est { white-space: normal; }
 
 .cmp-custo__cartao {
   display: flex;
@@ -622,6 +624,7 @@
 
 .cmp-custo__linhas {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: .4375rem;
   margin: .1875rem 0 0;
   padding: .4375rem 0 0;
