@@ -44,6 +44,9 @@ h1[data-cena-tam=l]{font-size:clamp(1.875rem,8.8vw,2.75rem)}
 
 /* leitura */
 .ac-fio{position:fixed;inset:0 0 auto;height:3px;z-index:95;pointer-events:none;transform:scaleX(var(--ac-p,0));transform-origin:0 50%;background:linear-gradient(90deg,#1467c8,#6fbcff 80%,#e6f6ff)}
+/* celular: a frase da faixa do topo ocupa duas linhas e o fio encostava nela. Ele corre na borda de baixo da faixa
+   (34 px) e a frase sobe um pouco, com 4 px de respiro; a altura da faixa e de tudo abaixo não muda */
+@media (max-width:47.99rem){.ac-fio{top:34px}.pg-corpo .ticker .ticker__msg{line-height:1.1;transform:translateY(-1px)}}
 .pg-layout{padding-top:1.5rem}
 .pg-sec--art{border:0;padding-block:clamp(2rem,1.4rem + 2.4vw,3.75rem)}
 .pg-sec--art .pg-sec__h2,.bl-corpo .bl-h2{font-size:clamp(1.75rem,1.2rem + 2.3vw,2.875rem);line-height:1.1;letter-spacing:-.025em;font-weight:600}
