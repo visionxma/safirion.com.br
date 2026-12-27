@@ -111,11 +111,11 @@ html:lang(vi) .h-display{font-family:"Mazzard",-apple-system,BlinkMacSystemFont,
 [dir="rtl"] .split>*,[dir="rtl"] .marquee__item{direction:rtl}
 
 /* ---------- Faixa do topo no celular: a frase inteira, em até duas linhas ----------
-   Numa linha só ela cortava com reticências em ar, de, fr, it, ru e vi a 390. A altura (34px) não muda,
+   Numa linha só ela cortava com reticências em ar, de, fr, it, ru e vi a 390. Em 360 e 390 cabe numa linha; a altura (34px) não muda,
    então nada pula quando a frase troca. */
 @media (max-width:640px){
-  .ticker{font-size:13px;letter-spacing:0}
-  .ticker .ticker__link{gap:6px;padding-inline:12px}
+  .ticker{font-size:clamp(12px,3.34vw,13px);letter-spacing:-.012em}
+  .ticker .ticker__link{gap:5px;padding-inline:10px}
   .ticker__msg{white-space:normal;overflow:visible;text-align:center;text-wrap:balance;line-height:1.2}
 }
 
