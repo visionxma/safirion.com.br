@@ -1,7 +1,7 @@
 # Safirion Broker Brasil: texto completo das páginas públicas
 
 Fonte: https://safirion.com.br/
-Última atualização: 2026-12-26
+Última atualização: 2026-12-27
 Idioma: português (Brasil)
 Resumo e índice: https://safirion.com.br/llms.txt
 Páginas: 66
