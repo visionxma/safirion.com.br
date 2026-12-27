@@ -2,8 +2,6 @@
   "use strict";
   var raiz = document.documentElement;
   var corpo = document.body;
-  var decSep = corpo && corpo.getAttribute("data-dec") || ",";
-  var milSep = decSep === "," ? "." : ",";
   var menosMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   raiz.classList.add("pg-js");
   var itens = document.querySelectorAll(".pg-rev");
@@ -25,44 +23,18 @@
     }, { rootMargin: "0px 0px -10% 0px", threshold: 0.08 });
     for (var m = 0; m < itens.length; m++) olho.observe(itens[m]);
   }
-  function formatar(v, dec) {
-    var s2 = dec ? v.toFixed(dec) : String(Math.round(v));
-    var partes = s2.split(".");
-    if (partes[0].length > 4) {
-      partes[0] = partes[0].replace(/\B(?=(\d{3})+(?!\d))/g, milSep);
-    }
-    return partes.length > 1 ? partes[0] + decSep + partes[1] : partes[0];
-  }
   var contadores = document.querySelectorAll("[data-conta]");
-  function rodar(el2) {
-    var alvo = parseFloat(el2.getAttribute("data-conta"));
-    if (isNaN(alvo)) return;
-    var dec = parseInt(el2.getAttribute("data-dec-casas") || "0", 10);
-    var pre = el2.getAttribute("data-pre") || "";
-    var pos2 = el2.getAttribute("data-pos") || "";
-    if (menosMovimento) {
-      el2.textContent = pre + formatar(alvo, dec) + pos2;
-      return;
-    }
-    var inicio = null;
-    var dur = 1100;
-    function quadro(agora) {
-      if (inicio === null) inicio = agora;
-      var t = Math.min((agora - inicio) / dur, 1);
-      var f = 1 - Math.pow(1 - t, 3);
-      el2.textContent = pre + formatar(alvo * f, dec) + pos2;
-      if (t < 1) requestAnimationFrame(quadro);
-      else el2.textContent = pre + formatar(alvo, dec) + pos2;
-    }
-    requestAnimationFrame(quadro);
-  }
-  if (!("IntersectionObserver" in window)) {
-    for (var n = 0; n < contadores.length; n++) rodar(contadores[n]);
-  } else {
+  /* o número vem pronto do HTML e nunca passa por outro valor: ao entrar na tela só dá um pulso curto de escala */
+  var pulsar = function (el) {
+    if (!el.animate) return;
+    if (getComputedStyle(el).display === 'inline') el.style.display = 'inline-block';
+    el.animate({ scale: ['0.92', '1.04', '1'] }, { duration: 320, easing: 'cubic-bezier(.22,1,.36,1)' });
+  };
+  if (!menosMovimento && "IntersectionObserver" in window) {
     var olhoNum = new IntersectionObserver(function(entradas) {
       for (var p = 0; p < entradas.length; p++) {
         if (!entradas[p].isIntersecting) continue;
-        rodar(entradas[p].target);
+        pulsar(entradas[p].target);
         olhoNum.unobserve(entradas[p].target);
       }
     }, { threshold: 0.5 });

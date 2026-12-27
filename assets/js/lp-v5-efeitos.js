@@ -222,32 +222,14 @@
       });
     });
 
-    /* contador: 0 → data-ate em 1,2 s, caixa travada na largura final (CLS 0); com menos movimento, não conta */
+    /* contador: o número vem pronto do HTML e nunca passa por outro valor; ao entrar na tela dá um pulso curto de
+       escala. À vista na carga ou com menos movimento, fica parado */
     cada(raiz, 'contador', function (el) {
-      var ate = parseFloat(el.getAttribute('data-ate'));
-      if (!isFinite(ate) || reduz()) return;
-      var pre = el.getAttribute('data-prefixo') || '';
-      var suf = el.getAttribute('data-sufixo') || '';
-      var casas = (String(el.getAttribute('data-ate')).split('.')[1] || '').length;
-      var original = el.textContent;
-      var fmt = function (v) {
-        return pre + v.toLocaleString('pt-BR', { minimumFractionDigits: casas, maximumFractionDigits: casas }) + suf;
-      };
+      if (reduz() || !el.animate) return;
+      el.style.display = 'inline-block';
+      el.style.whiteSpace = 'nowrap';
       aoEntrar(el, function (ja) {
-        if (ja) return;
-        var larg = el.getBoundingClientRect().width;
-        el.style.minWidth = larg + 'px';
-        el.classList.add('v5-contando');
-        var ini = performance.now(), dur = 1200;
-        var passo = function (agora) {
-          var t = Math.min(1, (agora - ini) / dur);
-          var e = 1 - Math.pow(1 - t, 3);
-          el.textContent = t < 1 ? fmt(ate * e) : original;
-          if (t < 1) RAF(passo);
-          else { el.classList.remove('v5-contando'); el.style.minWidth = ''; }
-        };
-        el.textContent = fmt(0);
-        RAF(passo);
+        if (!ja) el.animate({ scale: ['0.92', '1.04', '1'] }, { duration: 320, easing: 'cubic-bezier(.22,1,.36,1)' });
       });
     });
 

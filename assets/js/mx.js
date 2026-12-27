@@ -2,8 +2,6 @@
   "use strict";
   var raiz = document.documentElement;
   var corpo = document.body;
-  var decSep = corpo && corpo.getAttribute("data-dec") || ",";
-  var milSep = decSep === "," ? "." : ",";
   var menos = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   raiz.classList.add("mx-js");
   var itens = document.querySelectorAll(".mx-raiz .mx-rev");
@@ -24,36 +22,18 @@
     }, { rootMargin: "0px 0px -8% 0px", threshold: 0.06 });
     for (var m = 0; m < itens.length; m++) olho.observe(itens[m]);
   }
-  function formatar(v, dec) {
-    var s = dec ? v.toFixed(dec) : String(Math.round(v));
-    var p = s.split(".");
-    if (p[0].length > 4) p[0] = p[0].replace(/\B(?=(\d{3})+(?!\d))/g, milSep);
-    return p.length > 1 ? p[0] + decSep + p[1] : p[0];
-  }
   var contadores = document.querySelectorAll(".mx-raiz [data-conta]");
-  function contar(el2) {
-    var alvo = parseFloat(el2.getAttribute("data-conta"));
-    var dec = parseInt(el2.getAttribute("data-dec-casas") || "0", 10);
-    var pre = el2.getAttribute("data-pre") || "";
-    var pos = el2.getAttribute("data-pos") || "";
-    var final = el2.textContent;
-    if (menos || !isFinite(alvo)) return;
-    var t0 = null, dur = 1100;
-    function passo(t2) {
-      if (t0 === null) t0 = t2;
-      var f = Math.min(1, (t2 - t0) / dur);
-      var e = 1 - Math.pow(1 - f, 3);
-      el2.textContent = pre + formatar(alvo * e, dec) + pos;
-      if (f < 1) requestAnimationFrame(passo);
-      else el2.textContent = final;
-    }
-    requestAnimationFrame(passo);
-  }
-  if ("IntersectionObserver" in window && contadores.length) {
+  /* o número vem pronto do HTML e nunca passa por outro valor: ao entrar na tela só dá um pulso curto de escala */
+  var pulsar = function (el) {
+    if (!el.animate) return;
+    if (getComputedStyle(el).display === 'inline') el.style.display = 'inline-block';
+    el.animate({ scale: ['0.92', '1.04', '1'] }, { duration: 320, easing: 'cubic-bezier(.22,1,.36,1)' });
+  };
+  if (!menos && "IntersectionObserver" in window && contadores.length) {
     var olhoN = new IntersectionObserver(function(es) {
       for (var k = 0; k < es.length; k++) {
         if (!es[k].isIntersecting) continue;
-        contar(es[k].target);
+        pulsar(es[k].target);
         olhoN.unobserve(es[k].target);
       }
     }, { threshold: 0.4 });

@@ -5,7 +5,7 @@
    1. "Copiar cupom": área de transferência; se o navegador recusar, cai no execCommand e, por
       último, seleciona o código para a pessoa copiar à mão. O aviso sai num role="status".
    2. (saiu em 24/11/2026: o "ver mais" das perguntas mora no main.js, nas 17 línguas.)
-   3. "100%" conta de 0 a 100 quando entra na tela (desligado em "menos movimento"). */
+   3. "100%" nasce pronto e só dá um pulso quando entra na tela (desligado em "menos movimento"). */
 (function () {
   'use strict';
 
@@ -62,29 +62,22 @@
   // "Ver mais perguntas (+17)" ao lado do da página, e o portão do FAQ reprovava por dois
   // controles. O controle único, nas 17 línguas, mora no main.js.
 
-  // ---------------------------------------------------------------- 3. contador do bônus
+  // ---------------------------------------------------------------- 3. pulso do número do bônus
   var calmo = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (calmo || !('IntersectionObserver' in window) || !window.requestAnimationFrame) return;
   var numeros = [].slice.call(document.querySelectorAll('[data-contar]'));
-  function anima(el) {
-    var fim = +el.getAttribute('data-contar'), suf = el.getAttribute('data-sufixo') || '', t0 = 0, dur = 1100;
-    function passo(t) {
-      if (!t0) t0 = t;
-      var p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3);
-      el.textContent = Math.round(fim * e) + suf;
-      if (p < 1) requestAnimationFrame(passo);
-    }
-    requestAnimationFrame(passo);
-  }
+  /* o número vem pronto do HTML e nunca passa por outro valor: ao entrar na tela só dá um pulso curto de escala */
+  var pulsar = function (el) {
+    if (!el.animate) return;
+    if (getComputedStyle(el).display === 'inline') el.style.display = 'inline-block';
+    el.animate({ scale: ['0.92', '1.04', '1'] }, { duration: 320, easing: 'cubic-bezier(.22,1,.36,1)' });
+  };
   var io = new IntersectionObserver(function (es) {
     es.forEach(function (e) {
       if (!e.isIntersecting) return;
       io.unobserve(e.target);
-      anima(e.target);
+      pulsar(e.target);
     });
   }, { threshold: 0.6 });
-  numeros.forEach(function (n) {
-    n.textContent = '0' + (n.getAttribute('data-sufixo') || '');
-    io.observe(n);
-  });
+  numeros.forEach(function (n) { io.observe(n); });
 })();
