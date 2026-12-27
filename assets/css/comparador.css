@@ -641,7 +641,23 @@
 
 .cmp-custo__fontes { display: flex; flex-wrap: wrap; align-items: center; gap: 0 .125rem; margin: auto 0 -.125rem; color: var(--pg-muted); font-size: max(13px, .8125rem); }
 .cmp-custo__fontes > span { margin-right: .25rem; }
-@media (max-width: 47.99rem) { .cmp-custo__fontes > span { flex-basis: 100%; } }
+/* celular: uma faixa por corretora, com o nome e o total na mesma linha e cada custo ao lado do seu rótulo. Em três
+   colunas de 77 a 98 px o total passava do cartão e os valores partiam no meio (medido em 320, 360 e 390, 26/12/2026) */
+@media (max-width: 47.99rem) {
+  /* o campo de saques leva dois botões de 44 px: em partes iguais sobravam 22 px e o número sumia em 320 */
+  .cmp-custo__entrada { grid-template-columns: minmax(0, .75fr) minmax(0, 1fr); }
+  .cmp-custo--viva .cmp-custo__passos input { padding-inline: 0; text-align: center; }
+  .cmp-custo__res[data-n] { grid-template-columns: minmax(0, 1fr); }
+  .cmp-custo__res[data-n] > li:nth-child(n) { grid-column: auto; }
+  .cmp-custo__cartao { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: .375rem .75rem; }
+  .cmp-custo__cartao > .cmp-custo__linhas,
+  .cmp-custo__cartao > .cmp-custo__fontes { grid-column: 1 / -1; }
+  .cmp-custo__nome { font-size: 1.0625rem; }
+  .cmp-custo__total { justify-content: flex-end; text-align: right; }
+  .cmp-custo__cartao .cmp-est { white-space: nowrap; }
+  .cmp-custo__linhas > li { display: grid; grid-template-columns: 6.25rem minmax(0, 1fr); gap: 0 .75rem; align-items: baseline; }
+  .cmp-custo__linhas > li > :not(.cmp-custo__rot) { grid-column: 2; justify-self: start; }
+}
 
 .cmp-custo__nota {
   margin: 0;
