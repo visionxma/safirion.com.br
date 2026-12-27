@@ -1355,7 +1355,7 @@ Como pedir saque na Safirion: conta verificada por KYC, mesmo método do depósi
 
 #### Conta demo da Safirion
 
-Conta demo da Safirion: como abrir, o que ela mostra dos +130 ativos e as seis coisas que a demonstração não ensina. Guia de afiliado, lido em 29/10/2026.
+Conta demo da Safirion: como abrir, o que ela mostra dos +130 ativos e as seis coisas que a demonstração não ensina. Dados lidos em 29/10/2026.
 
 10 perguntas
 
@@ -3945,7 +3945,7 @@ Ler o guia
 
 Na plataforma, em trade.safirion.com, com o e-mail e a senha do cadastro. O mesmo acesso vale no aplicativo Android.
 
-Confira o endereço na barra do navegador antes de digitar a senha. Este site é de afiliado e não tem tela de login.
+Confira o endereço na barra do navegador antes de digitar a senha.
 
 Fonte: Site da corretora
 
@@ -5850,7 +5850,7 @@ FAQ
 
 #### Qual é melhor: Safirion, Olymp Trade, Pocket Option, Exnova ou Stockity?
 
-Nenhuma serve a todos. Pocket Option e Stockity declaram que não atendem residentes do Brasil. Das outras, a Olymp Trade ganha em licença declarada e saque sem taxa; a Safirion, no Pix. Este site é afiliado da Safirion.
+Nenhuma serve a todos. Pocket Option e Stockity declaram que não atendem residentes do Brasil. Das outras, a Olymp Trade ganha em licença declarada e saque sem taxa; a Safirion, no Pix.
 
 #### A Pocket Option atende quem mora no Brasil?
 
@@ -7587,7 +7587,7 @@ Pela lei, aposta de quota fixa é a feita em evento esportivo real ou em jogo on
 
 Investimento, no sentido de ser dono de um pedaço de algo que pode crescer, também não é: ninguém fica com o ativo. O que se compra é o direito a um pagamento fixo se a direção estiver certa.
 
-### Três riscos que se somam
+### Quatro riscos que se somam
 
 Mercado, produto e plataforma. O golpe vem por fora dos três.
 

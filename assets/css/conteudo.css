@@ -697,6 +697,7 @@ main#conteudo {
 .pg-naoe > li {
   border-left: 3px solid var(--pg-nao);
 }
+.pg-naoe > li:has(.pg-icone--info) { border-left-color: var(--pg-marca-400); }
 .pg-passos {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
