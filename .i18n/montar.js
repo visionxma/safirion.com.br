@@ -68,8 +68,8 @@ function rodapeIdiomas(atual) {
 function comSeletor(html, atual) {
   html = html.replace(/\s*<!--idiomas-->[\s\S]*?<!--\/idiomas-->/g, '');
   if (prontos.length < 2) return html;
-  // o rodapé de idiomas entra logo ACIMA da base do rodapé (logo + © ano | assinatura da
-  // VisionX, bloco .ft__base). A declaração de independência saiu a pedido do cliente
+  // o rodapé de idiomas entra logo ACIMA da base do rodapé (logo + © ano,
+  // bloco .ft__base). A declaração de independência saiu a pedido do cliente
   // (23/11/2026) e não volta.
   const a = '<div class="hdr__side">', b = '<div class="wrap ft__base">';
   if (!html.includes(a) || !html.includes(b)) throw new Error('não achei onde pôr o seletor de idioma');

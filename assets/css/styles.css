@@ -799,10 +799,8 @@ html[lang="pt-BR"] #hero-titulo .pal{text-transform:uppercase}
   border-top:1px solid var(--line-soft);padding-block:22px 32px;
   color:var(--muted-2);font-size:12.8px;display:flex;gap:8px;flex-wrap:wrap;
 }
-/* Base do rodapé: as duas marcas, uma em cada lado (doutrina, seção 10).
-   Produto: logo oficial (o arquivo do cabeçalho) + "© <ano> Safirion. Todos os direitos reservados."
-   VisionX: ícone X + "© <ano> VisionX · Todos os direitos reservados.", link para visionxma.com,
-   sem CNPJ. O ano vem escrito no HTML e o main.js atualiza pelo relógio ([data-ano]). */
+/* Base do rodapé: logo oficial (o arquivo do cabeçalho) + "© <ano>".
+   O ano vem escrito no HTML e o main.js atualiza pelo relógio ([data-ano]). */
 .ft__base{
   border-top:1px solid var(--line-soft);padding-block:22px 32px;
   display:flex;align-items:center;justify-content:space-between;gap:14px 28px;flex-wrap:wrap;
@@ -810,17 +808,11 @@ html[lang="pt-BR"] #hero-titulo .pal{text-transform:uppercase}
 }
 .ft__produto{display:flex;align-items:center;gap:12px;min-width:0}
 .ft__produto img{height:20px;width:auto;flex:none}
-.ft__visionx{display:inline-flex;align-items:center;gap:8px;min-width:0;color:var(--muted-2);
-  transition:color .25s var(--ease)}
-.ft__visionx svg{width:13px;height:13px;flex:none;color:var(--ink);transition:transform .25s var(--ease)}
-.ft__visionx:hover{color:var(--ink)}
-.ft__visionx:hover svg{transform:rotate(90deg)}
-/* o botão redondo de voltar ao topo (fixo, 44px a 20px do canto direito) não pode cobrir a
-   assinatura: até a largura em que a grade se afasta da borda, reserva o canto dele */
+/* o botão redondo de voltar ao topo (fixo, 44px a 20px do canto direito) não pode cobrir o
+   texto: até a largura em que a grade se afasta da borda, reserva o canto dele */
 @media (min-width:601px) and (max-width:1279px){
   .ft__base,.ft__copy{padding-right:max(var(--gutter),76px)}
 }
-@media (prefers-reduced-motion:reduce){.ft__visionx:hover svg{transform:none}}
 
 /* ==========================================================================
    Revelação + botão de topo
@@ -1000,7 +992,6 @@ html[lang="pt-BR"] #hero-titulo .pal{text-transform:uppercase}
   .ft__social svg{width:44px;height:44px}
   .ft__col li+li{margin-top:0}
   .ft__col a{display:flex;align-items:center;min-height:44px;padding-block:5px;line-height:1.25}
-  .ft__visionx{min-height:44px}
   /* footer.ft vence o .pg-corpo .ft__cols do conteudo.css (2 colunas), que carrega depois */
   footer.ft .ft__cols{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(16px,3vw,40px)}
 }
@@ -1026,10 +1017,9 @@ html[lang="pt-BR"] #hero-titulo .pal{text-transform:uppercase}
     font-size:13px;background:rgba(35,137,230,.1)}
 
   /* as duas marcas continuam em dois lados; o fundo fica livre para o botão de topo */
-  .ft__base{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:16px;
+  .ft__base{display:grid;grid-template-columns:minmax(0,1fr);align-items:start;gap:16px;
     font-size:12.5px;padding-block:22px calc(84px + env(safe-area-inset-bottom))}
   .ft__produto{flex-direction:column;align-items:flex-start;gap:8px}
-  .ft__visionx{flex-direction:column;align-items:flex-end;gap:9px;text-align:end}
   .ft__copy{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
 }
 /* chinês: "保留所有权利" não se parte entre dois ideogramas do mesmo termo; quebra só na pontuação */
